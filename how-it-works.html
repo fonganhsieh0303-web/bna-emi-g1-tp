@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>運作方式｜Daily Grind</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F4EF}
+a{color:#1E5A43}a:hover{color:#123B2C}
+.ref{font-size:12px;color:#4F7565;text-decoration:none;margin-left:3px;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+.term{background:none;border:none;padding:0;font:inherit;color:#1E5A43;border-bottom:1.5px dotted #5E9C7E;cursor:pointer}
+.cal{display:inline-block;padding:0 8px;border-radius:4px;background:#EEF3EF;color:#2E6B50;font-size:12px;font-weight:700;line-height:20px}
+.chip{display:inline-block;padding:3px 10px;border-radius:12px;border:1px solid #8DB8A2;text-decoration:none;font-size:12px;line-height:1.6;color:#1E5A43}
+.inf{display:inline-block;padding:0 8px;border-radius:4px;background:#FBEEDC;color:#8A5A1C;font-size:12px;font-weight:700;line-height:20px}
+.card{background:#FFFFFF;border:1px solid #DCE3DF;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.chev{position:relative;padding:14px 30px 14px 34px;min-height:120px;display:flex;flex-direction:column;gap:6px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 50%,calc(100% - 20px) 100%,0 100%,20px 50%)}
+.chev.first{padding-left:16px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 50%,calc(100% - 20px) 100%,0 100%)}
+.flow{display:flex;gap:4px;align-items:stretch}
+.chev.step{min-height:96px;cursor:pointer;border:none;font:inherit;text-align:left;color:#1F2A26}
+.th{font-size:13px;color:#FFFFFF;background:#2E6B50;font-weight:700;padding:12px;text-align:left}
+.th:first-child{border-radius:10px 0 0 0}.th:last-child{border-radius:0 10px 0 0}
+tbody tr:nth-child(even) .td{background:#F1F6F3}
+.td{font-size:14px;padding:12px;border-bottom:1px solid #EDF0EC;vertical-align:top;line-height:1.6}
+@media (max-width:760px){.flow{flex-direction:column}.flow .chev{flex:none !important}.chev,.chev.first{clip-path:none;border-radius:12px;padding:14px 16px;min-height:0}}
+.shbtn{min-height:36px;padding:0 14px;border-radius:18px;border:1px solid rgba(255,255,255,0.45);background:transparent;color:#FFFFFF;font:inherit;font-size:13px;cursor:pointer}
+.shtag{font-size:12px;color:#B9CFC5}
+@media (max-width:700px){.shtag{display:none}.shnav{position:absolute;left:0;top:0;bottom:0;z-index:30;box-shadow:6px 0 18px rgba(0,0,0,0.12)}}
+.dk [style*="background: #FFFFFF"],.dk [style*="background:#FFFFFF"],.dk [style*="background-color: #FFFFFF"],.dk [style*="background-color:#FFFFFF"],.dk [style*="background: #ffffff"],.dk [style*="background:#ffffff"],.dk [style*="background-color: #ffffff"],.dk [style*="background-color:#ffffff"],.dk [style*="background: rgb(255, 255, 255)"],.dk [style*="background:rgb(255, 255, 255)"],.dk [style*="background-color: rgb(255, 255, 255)"],.dk [style*="background-color:rgb(255, 255, 255)"],.dk [style*="background: #FAFAF7"],.dk [style*="background:#FAFAF7"],.dk [style*="background-color: #FAFAF7"],.dk [style*="background-color:#FAFAF7"],.dk [style*="background: #fafaf7"],.dk [style*="background:#fafaf7"],.dk [style*="background-color: #fafaf7"],.dk [style*="background-color:#fafaf7"],.dk [style*="background: rgb(250, 250, 247)"],.dk [style*="background:rgb(250, 250, 247)"],.dk [style*="background-color: rgb(250, 250, 247)"],.dk [style*="background-color:rgb(250, 250, 247)"]{background-color:#1E2522 !important}
+.dk [style*="background: #F6F4EF"],.dk [style*="background:#F6F4EF"],.dk [style*="background-color: #F6F4EF"],.dk [style*="background-color:#F6F4EF"],.dk [style*="background: #f6f4ef"],.dk [style*="background:#f6f4ef"],.dk [style*="background-color: #f6f4ef"],.dk [style*="background-color:#f6f4ef"],.dk [style*="background: rgb(246, 244, 239)"],.dk [style*="background:rgb(246, 244, 239)"],.dk [style*="background-color: rgb(246, 244, 239)"],.dk [style*="background-color:rgb(246, 244, 239)"]{background-color:#151B18 !important}
+.dk [style*="background: #ECEEEC"],.dk [style*="background:#ECEEEC"],.dk [style*="background-color: #ECEEEC"],.dk [style*="background-color:#ECEEEC"],.dk [style*="background: #eceeec"],.dk [style*="background:#eceeec"],.dk [style*="background-color: #eceeec"],.dk [style*="background-color:#eceeec"],.dk [style*="background: rgb(236, 238, 236)"],.dk [style*="background:rgb(236, 238, 236)"],.dk [style*="background-color: rgb(236, 238, 236)"],.dk [style*="background-color:rgb(236, 238, 236)"]{background-color:#191F1C !important}
+.dk [style*="background: #F1F6F3"],.dk [style*="background:#F1F6F3"],.dk [style*="background-color: #F1F6F3"],.dk [style*="background-color:#F1F6F3"],.dk [style*="background: #f1f6f3"],.dk [style*="background:#f1f6f3"],.dk [style*="background-color: #f1f6f3"],.dk [style*="background-color:#f1f6f3"],.dk [style*="background: rgb(241, 246, 243)"],.dk [style*="background:rgb(241, 246, 243)"],.dk [style*="background-color: rgb(241, 246, 243)"],.dk [style*="background-color:rgb(241, 246, 243)"],.dk [style*="background: #F5F8F6"],.dk [style*="background:#F5F8F6"],.dk [style*="background-color: #F5F8F6"],.dk [style*="background-color:#F5F8F6"],.dk [style*="background: #f5f8f6"],.dk [style*="background:#f5f8f6"],.dk [style*="background-color: #f5f8f6"],.dk [style*="background-color:#f5f8f6"],.dk [style*="background: rgb(245, 248, 246)"],.dk [style*="background:rgb(245, 248, 246)"],.dk [style*="background-color: rgb(245, 248, 246)"],.dk [style*="background-color:rgb(245, 248, 246)"],.dk [style*="background: #F5F9F6"],.dk [style*="background:#F5F9F6"],.dk [style*="background-color: #F5F9F6"],.dk [style*="background-color:#F5F9F6"],.dk [style*="background: #f5f9f6"],.dk [style*="background:#f5f9f6"],.dk [style*="background-color: #f5f9f6"],.dk [style*="background-color:#f5f9f6"],.dk [style*="background: rgb(245, 249, 246)"],.dk [style*="background:rgb(245, 249, 246)"],.dk [style*="background-color: rgb(245, 249, 246)"],.dk [style*="background-color:rgb(245, 249, 246)"],.dk [style*="background: #F2F7F4"],.dk [style*="background:#F2F7F4"],.dk [style*="background-color: #F2F7F4"],.dk [style*="background-color:#F2F7F4"],.dk [style*="background: #f2f7f4"],.dk [style*="background:#f2f7f4"],.dk [style*="background-color: #f2f7f4"],.dk [style*="background-color:#f2f7f4"],.dk [style*="background: rgb(242, 247, 244)"],.dk [style*="background:rgb(242, 247, 244)"],.dk [style*="background-color: rgb(242, 247, 244)"],.dk [style*="background-color:rgb(242, 247, 244)"],.dk [style*="background: #EEF5F1"],.dk [style*="background:#EEF5F1"],.dk [style*="background-color: #EEF5F1"],.dk [style*="background-color:#EEF5F1"],.dk [style*="background: #eef5f1"],.dk [style*="background:#eef5f1"],.dk [style*="background-color: #eef5f1"],.dk [style*="background-color:#eef5f1"],.dk [style*="background: rgb(238, 245, 241)"],.dk [style*="background:rgb(238, 245, 241)"],.dk [style*="background-color: rgb(238, 245, 241)"],.dk [style*="background-color:rgb(238, 245, 241)"],.dk [style*="background: #EEF5F0"],.dk [style*="background:#EEF5F0"],.dk [style*="background-color: #EEF5F0"],.dk [style*="background-color:#EEF5F0"],.dk [style*="background: #eef5f0"],.dk [style*="background:#eef5f0"],.dk [style*="background-color: #eef5f0"],.dk [style*="background-color:#eef5f0"],.dk [style*="background: rgb(238, 245, 240)"],.dk [style*="background:rgb(238, 245, 240)"],.dk [style*="background-color: rgb(238, 245, 240)"],.dk [style*="background-color:rgb(238, 245, 240)"],.dk [style*="background: #EEF3EF"],.dk [style*="background:#EEF3EF"],.dk [style*="background-color: #EEF3EF"],.dk [style*="background-color:#EEF3EF"],.dk [style*="background: #eef3ef"],.dk [style*="background:#eef3ef"],.dk [style*="background-color: #eef3ef"],.dk [style*="background-color:#eef3ef"],.dk [style*="background: rgb(238, 243, 239)"],.dk [style*="background:rgb(238, 243, 239)"],.dk [style*="background-color: rgb(238, 243, 239)"],.dk [style*="background-color:rgb(238, 243, 239)"],.dk [style*="background: #EAF3EE"],.dk [style*="background:#EAF3EE"],.dk [style*="background-color: #EAF3EE"],.dk [style*="background-color:#EAF3EE"],.dk [style*="background: #eaf3ee"],.dk [style*="background:#eaf3ee"],.dk [style*="background-color: #eaf3ee"],.dk [style*="background-color:#eaf3ee"],.dk [style*="background: rgb(234, 243, 238)"],.dk [style*="background:rgb(234, 243, 238)"],.dk [style*="background-color: rgb(234, 243, 238)"],.dk [style*="background-color:rgb(234, 243, 238)"],.dk [style*="background: #E6F0EA"],.dk [style*="background:#E6F0EA"],.dk [style*="background-color: #E6F0EA"],.dk [style*="background-color:#E6F0EA"],.dk [style*="background: #e6f0ea"],.dk [style*="background:#e6f0ea"],.dk [style*="background-color: #e6f0ea"],.dk [style*="background-color:#e6f0ea"],.dk [style*="background: rgb(230, 240, 234)"],.dk [style*="background:rgb(230, 240, 234)"],.dk [style*="background-color: rgb(230, 240, 234)"],.dk [style*="background-color:rgb(230, 240, 234)"],.dk [style*="background: #E3F0E8"],.dk [style*="background:#E3F0E8"],.dk [style*="background-color: #E3F0E8"],.dk [style*="background-color:#E3F0E8"],.dk [style*="background: #e3f0e8"],.dk [style*="background:#e3f0e8"],.dk [style*="background-color: #e3f0e8"],.dk [style*="background-color:#e3f0e8"],.dk [style*="background: rgb(227, 240, 232)"],.dk [style*="background:rgb(227, 240, 232)"],.dk [style*="background-color: rgb(227, 240, 232)"],.dk [style*="background-color:rgb(227, 240, 232)"],.dk [style*="background: #E2EFE8"],.dk [style*="background:#E2EFE8"],.dk [style*="background-color: #E2EFE8"],.dk [style*="background-color:#E2EFE8"],.dk [style*="background: #e2efe8"],.dk [style*="background:#e2efe8"],.dk [style*="background-color: #e2efe8"],.dk [style*="background-color:#e2efe8"],.dk [style*="background: rgb(226, 239, 232)"],.dk [style*="background:rgb(226, 239, 232)"],.dk [style*="background-color: rgb(226, 239, 232)"],.dk [style*="background-color:rgb(226, 239, 232)"],.dk [style*="background: #E3EEE7"],.dk [style*="background:#E3EEE7"],.dk [style*="background-color: #E3EEE7"],.dk [style*="background-color:#E3EEE7"],.dk [style*="background: #e3eee7"],.dk [style*="background:#e3eee7"],.dk [style*="background-color: #e3eee7"],.dk [style*="background-color:#e3eee7"],.dk [style*="background: rgb(227, 238, 231)"],.dk [style*="background:rgb(227, 238, 231)"],.dk [style*="background-color: rgb(227, 238, 231)"],.dk [style*="background-color:rgb(227, 238, 231)"],.dk [style*="background: #E0EDE4"],.dk [style*="background:#E0EDE4"],.dk [style*="background-color: #E0EDE4"],.dk [style*="background-color:#E0EDE4"],.dk [style*="background: #e0ede4"],.dk [style*="background:#e0ede4"],.dk [style*="background-color: #e0ede4"],.dk [style*="background-color:#e0ede4"],.dk [style*="background: rgb(224, 237, 228)"],.dk [style*="background:rgb(224, 237, 228)"],.dk [style*="background-color: rgb(224, 237, 228)"],.dk [style*="background-color:rgb(224, 237, 228)"],.dk [style*="background: #E6EFEA"],.dk [style*="background:#E6EFEA"],.dk [style*="background-color: #E6EFEA"],.dk [style*="background-color:#E6EFEA"],.dk [style*="background: #e6efea"],.dk [style*="background:#e6efea"],.dk [style*="background-color: #e6efea"],.dk [style*="background-color:#e6efea"],.dk [style*="background: rgb(230, 239, 234)"],.dk [style*="background:rgb(230, 239, 234)"],.dk [style*="background-color: rgb(230, 239, 234)"],.dk [style*="background-color:rgb(230, 239, 234)"]{background-color:#22302A !important}
+.dk [style*="background: #DCEBE2"],.dk [style*="background:#DCEBE2"],.dk [style*="background-color: #DCEBE2"],.dk [style*="background-color:#DCEBE2"],.dk [style*="background: #dcebe2"],.dk [style*="background:#dcebe2"],.dk [style*="background-color: #dcebe2"],.dk [style*="background-color:#dcebe2"],.dk [style*="background: rgb(220, 235, 226)"],.dk [style*="background:rgb(220, 235, 226)"],.dk [style*="background-color: rgb(220, 235, 226)"],.dk [style*="background-color:rgb(220, 235, 226)"],.dk [style*="background: #DDEBE2"],.dk [style*="background:#DDEBE2"],.dk [style*="background-color: #DDEBE2"],.dk [style*="background-color:#DDEBE2"],.dk [style*="background: #ddebe2"],.dk [style*="background:#ddebe2"],.dk [style*="background-color: #ddebe2"],.dk [style*="background-color:#ddebe2"],.dk [style*="background: rgb(221, 235, 226)"],.dk [style*="background:rgb(221, 235, 226)"],.dk [style*="background-color: rgb(221, 235, 226)"],.dk [style*="background-color:rgb(221, 235, 226)"],.dk [style*="background: #D6E7DC"],.dk [style*="background:#D6E7DC"],.dk [style*="background-color: #D6E7DC"],.dk [style*="background-color:#D6E7DC"],.dk [style*="background: #d6e7dc"],.dk [style*="background:#d6e7dc"],.dk [style*="background-color: #d6e7dc"],.dk [style*="background-color:#d6e7dc"],.dk [style*="background: rgb(214, 231, 220)"],.dk [style*="background:rgb(214, 231, 220)"],.dk [style*="background-color: rgb(214, 231, 220)"],.dk [style*="background-color:rgb(214, 231, 220)"],.dk [style*="background: #CFE3D7"],.dk [style*="background:#CFE3D7"],.dk [style*="background-color: #CFE3D7"],.dk [style*="background-color:#CFE3D7"],.dk [style*="background: #cfe3d7"],.dk [style*="background:#cfe3d7"],.dk [style*="background-color: #cfe3d7"],.dk [style*="background-color:#cfe3d7"],.dk [style*="background: rgb(207, 227, 215)"],.dk [style*="background:rgb(207, 227, 215)"],.dk [style*="background-color: rgb(207, 227, 215)"],.dk [style*="background-color:rgb(207, 227, 215)"],.dk [style*="background: #CBE0D3"],.dk [style*="background:#CBE0D3"],.dk [style*="background-color: #CBE0D3"],.dk [style*="background-color:#CBE0D3"],.dk [style*="background: #cbe0d3"],.dk [style*="background:#cbe0d3"],.dk [style*="background-color: #cbe0d3"],.dk [style*="background-color:#cbe0d3"],.dk [style*="background: rgb(203, 224, 211)"],.dk [style*="background:rgb(203, 224, 211)"],.dk [style*="background-color: rgb(203, 224, 211)"],.dk [style*="background-color:rgb(203, 224, 211)"],.dk [style*="background: #BFD9C9"],.dk [style*="background:#BFD9C9"],.dk [style*="background-color: #BFD9C9"],.dk [style*="background-color:#BFD9C9"],.dk [style*="background: #bfd9c9"],.dk [style*="background:#bfd9c9"],.dk [style*="background-color: #bfd9c9"],.dk [style*="background-color:#bfd9c9"],.dk [style*="background: rgb(191, 217, 201)"],.dk [style*="background:rgb(191, 217, 201)"],.dk [style*="background-color: rgb(191, 217, 201)"],.dk [style*="background-color:rgb(191, 217, 201)"],.dk [style*="background: #DCE7E1"],.dk [style*="background:#DCE7E1"],.dk [style*="background-color: #DCE7E1"],.dk [style*="background-color:#DCE7E1"],.dk [style*="background: #dce7e1"],.dk [style*="background:#dce7e1"],.dk [style*="background-color: #dce7e1"],.dk [style*="background-color:#dce7e1"],.dk [style*="background: rgb(220, 231, 225)"],.dk [style*="background:rgb(220, 231, 225)"],.dk [style*="background-color: rgb(220, 231, 225)"],.dk [style*="background-color:rgb(220, 231, 225)"],.dk [style*="background: #E2EDE6"],.dk [style*="background:#E2EDE6"],.dk [style*="background-color: #E2EDE6"],.dk [style*="background-color:#E2EDE6"],.dk [style*="background: #e2ede6"],.dk [style*="background:#e2ede6"],.dk [style*="background-color: #e2ede6"],.dk [style*="background-color:#e2ede6"],.dk [style*="background: rgb(226, 237, 230)"],.dk [style*="background:rgb(226, 237, 230)"],.dk [style*="background-color: rgb(226, 237, 230)"],.dk [style*="background-color:rgb(226, 237, 230)"],.dk [style*="background: #E1EDE4"],.dk [style*="background:#E1EDE4"],.dk [style*="background-color: #E1EDE4"],.dk [style*="background-color:#E1EDE4"],.dk [style*="background: #e1ede4"],.dk [style*="background:#e1ede4"],.dk [style*="background-color: #e1ede4"],.dk [style*="background-color:#e1ede4"],.dk [style*="background: rgb(225, 237, 228)"],.dk [style*="background:rgb(225, 237, 228)"],.dk [style*="background-color: rgb(225, 237, 228)"],.dk [style*="background-color:rgb(225, 237, 228)"],.dk [style*="background: #CFDDD5"],.dk [style*="background:#CFDDD5"],.dk [style*="background-color: #CFDDD5"],.dk [style*="background-color:#CFDDD5"],.dk [style*="background: #cfddd5"],.dk [style*="background:#cfddd5"],.dk [style*="background-color: #cfddd5"],.dk [style*="background-color:#cfddd5"],.dk [style*="background: rgb(207, 221, 213)"],.dk [style*="background:rgb(207, 221, 213)"],.dk [style*="background-color: rgb(207, 221, 213)"],.dk [style*="background-color:rgb(207, 221, 213)"],.dk [style*="background: #D3E2DB"],.dk [style*="background:#D3E2DB"],.dk [style*="background-color: #D3E2DB"],.dk [style*="background-color:#D3E2DB"],.dk [style*="background: #d3e2db"],.dk [style*="background:#d3e2db"],.dk [style*="background-color: #d3e2db"],.dk [style*="background-color:#d3e2db"],.dk [style*="background: rgb(211, 226, 219)"],.dk [style*="background:rgb(211, 226, 219)"],.dk [style*="background-color: rgb(211, 226, 219)"],.dk [style*="background-color:rgb(211, 226, 219)"]{background-color:#2C4136 !important}
+.dk [style*="background: #FAF6EC"],.dk [style*="background:#FAF6EC"],.dk [style*="background-color: #FAF6EC"],.dk [style*="background-color:#FAF6EC"],.dk [style*="background: #faf6ec"],.dk [style*="background:#faf6ec"],.dk [style*="background-color: #faf6ec"],.dk [style*="background-color:#faf6ec"],.dk [style*="background: rgb(250, 246, 236)"],.dk [style*="background:rgb(250, 246, 236)"],.dk [style*="background-color: rgb(250, 246, 236)"],.dk [style*="background-color:rgb(250, 246, 236)"],.dk [style*="background: #FBF6EC"],.dk [style*="background:#FBF6EC"],.dk [style*="background-color: #FBF6EC"],.dk [style*="background-color:#FBF6EC"],.dk [style*="background: #fbf6ec"],.dk [style*="background:#fbf6ec"],.dk [style*="background-color: #fbf6ec"],.dk [style*="background-color:#fbf6ec"],.dk [style*="background: rgb(251, 246, 236)"],.dk [style*="background:rgb(251, 246, 236)"],.dk [style*="background-color: rgb(251, 246, 236)"],.dk [style*="background-color:rgb(251, 246, 236)"],.dk [style*="background: #FBF7EE"],.dk [style*="background:#FBF7EE"],.dk [style*="background-color: #FBF7EE"],.dk [style*="background-color:#FBF7EE"],.dk [style*="background: #fbf7ee"],.dk [style*="background:#fbf7ee"],.dk [style*="background-color: #fbf7ee"],.dk [style*="background-color:#fbf7ee"],.dk [style*="background: rgb(251, 247, 238)"],.dk [style*="background:rgb(251, 247, 238)"],.dk [style*="background-color: rgb(251, 247, 238)"],.dk [style*="background-color:rgb(251, 247, 238)"],.dk [style*="background: #F1EEE6"],.dk [style*="background:#F1EEE6"],.dk [style*="background-color: #F1EEE6"],.dk [style*="background-color:#F1EEE6"],.dk [style*="background: #f1eee6"],.dk [style*="background:#f1eee6"],.dk [style*="background-color: #f1eee6"],.dk [style*="background-color:#f1eee6"],.dk [style*="background: rgb(241, 238, 230)"],.dk [style*="background:rgb(241, 238, 230)"],.dk [style*="background-color: rgb(241, 238, 230)"],.dk [style*="background-color:rgb(241, 238, 230)"],.dk [style*="background: #F1EADB"],.dk [style*="background:#F1EADB"],.dk [style*="background-color: #F1EADB"],.dk [style*="background-color:#F1EADB"],.dk [style*="background: #f1eadb"],.dk [style*="background:#f1eadb"],.dk [style*="background-color: #f1eadb"],.dk [style*="background-color:#f1eadb"],.dk [style*="background: rgb(241, 234, 219)"],.dk [style*="background:rgb(241, 234, 219)"],.dk [style*="background-color: rgb(241, 234, 219)"],.dk [style*="background-color:rgb(241, 234, 219)"],.dk [style*="background: #F2EAD8"],.dk [style*="background:#F2EAD8"],.dk [style*="background-color: #F2EAD8"],.dk [style*="background-color:#F2EAD8"],.dk [style*="background: #f2ead8"],.dk [style*="background:#f2ead8"],.dk [style*="background-color: #f2ead8"],.dk [style*="background-color:#f2ead8"],.dk [style*="background: rgb(242, 234, 216)"],.dk [style*="background:rgb(242, 234, 216)"],.dk [style*="background-color: rgb(242, 234, 216)"],.dk [style*="background-color:rgb(242, 234, 216)"],.dk [style*="background: #EFE6D6"],.dk [style*="background:#EFE6D6"],.dk [style*="background-color: #EFE6D6"],.dk [style*="background-color:#EFE6D6"],.dk [style*="background: #efe6d6"],.dk [style*="background:#efe6d6"],.dk [style*="background-color: #efe6d6"],.dk [style*="background-color:#efe6d6"],.dk [style*="background: rgb(239, 230, 214)"],.dk [style*="background:rgb(239, 230, 214)"],.dk [style*="background-color: rgb(239, 230, 214)"],.dk [style*="background-color:rgb(239, 230, 214)"]{background-color:#2D2A22 !important}
+.dk [style*="background: #FBEEDC"],.dk [style*="background:#FBEEDC"],.dk [style*="background-color: #FBEEDC"],.dk [style*="background-color:#FBEEDC"],.dk [style*="background: #fbeedc"],.dk [style*="background:#fbeedc"],.dk [style*="background-color: #fbeedc"],.dk [style*="background-color:#fbeedc"],.dk [style*="background: rgb(251, 238, 220)"],.dk [style*="background:rgb(251, 238, 220)"],.dk [style*="background-color: rgb(251, 238, 220)"],.dk [style*="background-color:rgb(251, 238, 220)"]{background-color:#4A3820 !important}
+.dk [style*="background: #E3EAF2"],.dk [style*="background:#E3EAF2"],.dk [style*="background-color: #E3EAF2"],.dk [style*="background-color:#E3EAF2"],.dk [style*="background: #e3eaf2"],.dk [style*="background:#e3eaf2"],.dk [style*="background-color: #e3eaf2"],.dk [style*="background-color:#e3eaf2"],.dk [style*="background: rgb(227, 234, 242)"],.dk [style*="background:rgb(227, 234, 242)"],.dk [style*="background-color: rgb(227, 234, 242)"],.dk [style*="background-color:rgb(227, 234, 242)"],.dk [style*="background: #E4ECF4"],.dk [style*="background:#E4ECF4"],.dk [style*="background-color: #E4ECF4"],.dk [style*="background-color:#E4ECF4"],.dk [style*="background: #e4ecf4"],.dk [style*="background:#e4ecf4"],.dk [style*="background-color: #e4ecf4"],.dk [style*="background-color:#e4ecf4"],.dk [style*="background: rgb(228, 236, 244)"],.dk [style*="background:rgb(228, 236, 244)"],.dk [style*="background-color: rgb(228, 236, 244)"],.dk [style*="background-color:rgb(228, 236, 244)"]{background-color:#26303A !important}
+.dk [style*="background: #ECE7F1"],.dk [style*="background:#ECE7F1"],.dk [style*="background-color: #ECE7F1"],.dk [style*="background-color:#ECE7F1"],.dk [style*="background: #ece7f1"],.dk [style*="background:#ece7f1"],.dk [style*="background-color: #ece7f1"],.dk [style*="background-color:#ece7f1"],.dk [style*="background: rgb(236, 231, 241)"],.dk [style*="background:rgb(236, 231, 241)"],.dk [style*="background-color: rgb(236, 231, 241)"],.dk [style*="background-color:rgb(236, 231, 241)"]{background-color:#2F2A38 !important}
+.dk [style*="background: #DDEEEC"],.dk [style*="background:#DDEEEC"],.dk [style*="background-color: #DDEEEC"],.dk [style*="background-color:#DDEEEC"],.dk [style*="background: #ddeeec"],.dk [style*="background:#ddeeec"],.dk [style*="background-color: #ddeeec"],.dk [style*="background-color:#ddeeec"],.dk [style*="background: rgb(221, 238, 236)"],.dk [style*="background:rgb(221, 238, 236)"],.dk [style*="background-color: rgb(221, 238, 236)"],.dk [style*="background-color:rgb(221, 238, 236)"]{background-color:#213433 !important}
+.dk [style*="background: #EDE8E1"],.dk [style*="background:#EDE8E1"],.dk [style*="background-color: #EDE8E1"],.dk [style*="background-color:#EDE8E1"],.dk [style*="background: #ede8e1"],.dk [style*="background:#ede8e1"],.dk [style*="background-color: #ede8e1"],.dk [style*="background-color:#ede8e1"],.dk [style*="background: rgb(237, 232, 225)"],.dk [style*="background:rgb(237, 232, 225)"],.dk [style*="background-color: rgb(237, 232, 225)"],.dk [style*="background-color:rgb(237, 232, 225)"],.dk [style*="background: #E8E8E3"],.dk [style*="background:#E8E8E3"],.dk [style*="background-color: #E8E8E3"],.dk [style*="background-color:#E8E8E3"],.dk [style*="background: #e8e8e3"],.dk [style*="background:#e8e8e3"],.dk [style*="background-color: #e8e8e3"],.dk [style*="background-color:#e8e8e3"],.dk [style*="background: rgb(232, 232, 227)"],.dk [style*="background:rgb(232, 232, 227)"],.dk [style*="background-color: rgb(232, 232, 227)"],.dk [style*="background-color:rgb(232, 232, 227)"],.dk [style*="background: #E7E4DF"],.dk [style*="background:#E7E4DF"],.dk [style*="background-color: #E7E4DF"],.dk [style*="background-color:#E7E4DF"],.dk [style*="background: #e7e4df"],.dk [style*="background:#e7e4df"],.dk [style*="background-color: #e7e4df"],.dk [style*="background-color:#e7e4df"],.dk [style*="background: rgb(231, 228, 223)"],.dk [style*="background:rgb(231, 228, 223)"],.dk [style*="background-color: rgb(231, 228, 223)"],.dk [style*="background-color:rgb(231, 228, 223)"],.dk [style*="background: #E6E9E4"],.dk [style*="background:#E6E9E4"],.dk [style*="background-color: #E6E9E4"],.dk [style*="background-color:#E6E9E4"],.dk [style*="background: #e6e9e4"],.dk [style*="background:#e6e9e4"],.dk [style*="background-color: #e6e9e4"],.dk [style*="background-color:#e6e9e4"],.dk [style*="background: rgb(230, 233, 228)"],.dk [style*="background:rgb(230, 233, 228)"],.dk [style*="background-color: rgb(230, 233, 228)"],.dk [style*="background-color:rgb(230, 233, 228)"],.dk [style*="background: #EDF0EC"],.dk [style*="background:#EDF0EC"],.dk [style*="background-color: #EDF0EC"],.dk [style*="background-color:#EDF0EC"],.dk [style*="background: #edf0ec"],.dk [style*="background:#edf0ec"],.dk [style*="background-color: #edf0ec"],.dk [style*="background-color:#edf0ec"],.dk [style*="background: rgb(237, 240, 236)"],.dk [style*="background:rgb(237, 240, 236)"],.dk [style*="background-color: rgb(237, 240, 236)"],.dk [style*="background-color:rgb(237, 240, 236)"],.dk [style*="background: #E1E4DE"],.dk [style*="background:#E1E4DE"],.dk [style*="background-color: #E1E4DE"],.dk [style*="background-color:#E1E4DE"],.dk [style*="background: #e1e4de"],.dk [style*="background:#e1e4de"],.dk [style*="background-color: #e1e4de"],.dk [style*="background-color:#e1e4de"],.dk [style*="background: rgb(225, 228, 222)"],.dk [style*="background:rgb(225, 228, 222)"],.dk [style*="background-color: rgb(225, 228, 222)"],.dk [style*="background-color:rgb(225, 228, 222)"]{background-color:#2A2A27 !important}
+.dk [style*=" color: #1F2A26"],.dk [style*=";color:#1F2A26"],.dk [style^="color: #1F2A26"],.dk [style^="color:#1F2A26"],.dk [style*=" color: rgb(31, 42, 38)"],.dk [style*=";color:rgb(31, 42, 38)"],.dk [style^="color: rgb(31, 42, 38)"],.dk [style^="color:rgb(31, 42, 38)"],.dk [style*=" color: #16352B"],.dk [style*=";color:#16352B"],.dk [style^="color: #16352B"],.dk [style^="color:#16352B"],.dk [style*=" color: rgb(22, 53, 43)"],.dk [style*=";color:rgb(22, 53, 43)"],.dk [style^="color: rgb(22, 53, 43)"],.dk [style^="color:rgb(22, 53, 43)"],.dk [style*=" color: #123B2C"],.dk [style*=";color:#123B2C"],.dk [style^="color: #123B2C"],.dk [style^="color:#123B2C"],.dk [style*=" color: rgb(18, 59, 44)"],.dk [style*=";color:rgb(18, 59, 44)"],.dk [style^="color: rgb(18, 59, 44)"],.dk [style^="color:rgb(18, 59, 44)"],.dk [style*=" color: #2F3D37"],.dk [style*=";color:#2F3D37"],.dk [style^="color: #2F3D37"],.dk [style^="color:#2F3D37"],.dk [style*=" color: rgb(47, 61, 55)"],.dk [style*=";color:rgb(47, 61, 55)"],.dk [style^="color: rgb(47, 61, 55)"],.dk [style^="color:rgb(47, 61, 55)"]{color:#E6ECE8 !important}
+.dk [style*=" color: #3C4A44"],.dk [style*=";color:#3C4A44"],.dk [style^="color: #3C4A44"],.dk [style^="color:#3C4A44"],.dk [style*=" color: rgb(60, 74, 68)"],.dk [style*=";color:rgb(60, 74, 68)"],.dk [style^="color: rgb(60, 74, 68)"],.dk [style^="color:rgb(60, 74, 68)"],.dk [style*=" color: #3C5A4C"],.dk [style*=";color:#3C5A4C"],.dk [style^="color: #3C5A4C"],.dk [style^="color:#3C5A4C"],.dk [style*=" color: rgb(60, 90, 76)"],.dk [style*=";color:rgb(60, 90, 76)"],.dk [style^="color: rgb(60, 90, 76)"],.dk [style^="color:rgb(60, 90, 76)"]{color:#C3CEC8 !important}
+.dk [style*=" color: #5B6B64"],.dk [style*=";color:#5B6B64"],.dk [style^="color: #5B6B64"],.dk [style^="color:#5B6B64"],.dk [style*=" color: rgb(91, 107, 100)"],.dk [style*=";color:rgb(91, 107, 100)"],.dk [style^="color: rgb(91, 107, 100)"],.dk [style^="color:rgb(91, 107, 100)"],.dk [style*=" color: #6B7A72"],.dk [style*=";color:#6B7A72"],.dk [style^="color: #6B7A72"],.dk [style^="color:#6B7A72"],.dk [style*=" color: rgb(107, 122, 114)"],.dk [style*=";color:rgb(107, 122, 114)"],.dk [style^="color: rgb(107, 122, 114)"],.dk [style^="color:rgb(107, 122, 114)"],.dk [style*=" color: #7A8A83"],.dk [style*=";color:#7A8A83"],.dk [style^="color: #7A8A83"],.dk [style^="color:#7A8A83"],.dk [style*=" color: rgb(122, 138, 131)"],.dk [style*=";color:rgb(122, 138, 131)"],.dk [style^="color: rgb(122, 138, 131)"],.dk [style^="color:rgb(122, 138, 131)"],.dk [style*=" color: #8A958F"],.dk [style*=";color:#8A958F"],.dk [style^="color: #8A958F"],.dk [style^="color:#8A958F"],.dk [style*=" color: rgb(138, 149, 143)"],.dk [style*=";color:rgb(138, 149, 143)"],.dk [style^="color: rgb(138, 149, 143)"],.dk [style^="color:rgb(138, 149, 143)"],.dk [style*=" color: #4F6B5E"],.dk [style*=";color:#4F6B5E"],.dk [style^="color: #4F6B5E"],.dk [style^="color:#4F6B5E"],.dk [style*=" color: rgb(79, 107, 94)"],.dk [style*=";color:rgb(79, 107, 94)"],.dk [style^="color: rgb(79, 107, 94)"],.dk [style^="color:rgb(79, 107, 94)"]{color:#98A69F !important}
+.dk [style*=" color: #1E5A43"],.dk [style*=";color:#1E5A43"],.dk [style^="color: #1E5A43"],.dk [style^="color:#1E5A43"],.dk [style*=" color: rgb(30, 90, 67)"],.dk [style*=";color:rgb(30, 90, 67)"],.dk [style^="color: rgb(30, 90, 67)"],.dk [style^="color:rgb(30, 90, 67)"],.dk [style*=" color: #2E6B50"],.dk [style*=";color:#2E6B50"],.dk [style^="color: #2E6B50"],.dk [style^="color:#2E6B50"],.dk [style*=" color: rgb(46, 107, 80)"],.dk [style*=";color:rgb(46, 107, 80)"],.dk [style^="color: rgb(46, 107, 80)"],.dk [style^="color:rgb(46, 107, 80)"],.dk [style*=" color: #2E7D4F"],.dk [style*=";color:#2E7D4F"],.dk [style^="color: #2E7D4F"],.dk [style^="color:#2E7D4F"],.dk [style*=" color: rgb(46, 125, 79)"],.dk [style*=";color:rgb(46, 125, 79)"],.dk [style^="color: rgb(46, 125, 79)"],.dk [style^="color:rgb(46, 125, 79)"],.dk [style*=" color: #4F7565"],.dk [style*=";color:#4F7565"],.dk [style^="color: #4F7565"],.dk [style^="color:#4F7565"],.dk [style*=" color: rgb(79, 117, 101)"],.dk [style*=";color:rgb(79, 117, 101)"],.dk [style^="color: rgb(79, 117, 101)"],.dk [style^="color:rgb(79, 117, 101)"],.dk [style*=" color: #3F7D62"],.dk [style*=";color:#3F7D62"],.dk [style^="color: #3F7D62"],.dk [style^="color:#3F7D62"],.dk [style*=" color: rgb(63, 125, 98)"],.dk [style*=";color:rgb(63, 125, 98)"],.dk [style^="color: rgb(63, 125, 98)"],.dk [style^="color:rgb(63, 125, 98)"]{color:#8ED1AE !important}
+.dk [style*=" color: #8A5A1C"],.dk [style*=";color:#8A5A1C"],.dk [style^="color: #8A5A1C"],.dk [style^="color:#8A5A1C"],.dk [style*=" color: rgb(138, 90, 28)"],.dk [style*=";color:rgb(138, 90, 28)"],.dk [style^="color: rgb(138, 90, 28)"],.dk [style^="color:rgb(138, 90, 28)"]{color:#E5B476 !important}
+.dk [style*=" color: #7A6538"],.dk [style*=";color:#7A6538"],.dk [style^="color: #7A6538"],.dk [style^="color:#7A6538"],.dk [style*=" color: rgb(122, 101, 56)"],.dk [style*=";color:rgb(122, 101, 56)"],.dk [style^="color: rgb(122, 101, 56)"],.dk [style^="color:rgb(122, 101, 56)"]{color:#D9C08A !important}
+.dk [style*="#DCE3DF"],.dk [style*="rgb(220, 227, 223)"],.dk [style*="#C9D3CE"],.dk [style*="rgb(201, 211, 206)"],.dk [style*="#C9DCD0"],.dk [style*="rgb(201, 220, 208)"],.dk [style*="#E6E9E4"],.dk [style*="rgb(230, 233, 228)"],.dk [style*="#E1E4DE"],.dk [style*="rgb(225, 228, 222)"],.dk [style*="#EDF0EC"],.dk [style*="rgb(237, 240, 236)"],.dk [style*="#D6DDD9"],.dk [style*="rgb(214, 221, 217)"],.dk [style*="#B8CFC2"],.dk [style*="rgb(184, 207, 194)"],.dk [style*="#B8D3C3"],.dk [style*="rgb(184, 211, 195)"],.dk [style*="#A9C9B7"],.dk [style*="rgb(169, 201, 183)"],.dk [style*="#D6CFBF"],.dk [style*="rgb(214, 207, 191)"],.dk [style*="#E3E8E4"],.dk [style*="rgb(227, 232, 228)"],.dk [style*="#9DB5A8"],.dk [style*="rgb(157, 181, 168)"]{border-color:#3A4741 !important}
+.dk{color:#E6ECE8}
+.dk .card{background:#1E2522 !important;border-color:#3A4741 !important}
+.dk a{color:#8ED1AE}
+.dk .chip{color:#8ED1AE;border-color:#4F7F68}
+.dk .ref{color:#8FB8A5}
+.dk .inf{background:#4A3820 !important;color:#E5B476 !important}
+.dk .cal,.dk .fa{background:#22302A !important;color:#8ED1AE !important}
+.dk .term{color:#8ED1AE;border-bottom-color:#5E9C7E}
+.dk .ct th,.dk .ct td,.dk .td{border-color:#3A4741 !important;background-color:transparent}
+.dk .ct thead th,.dk .th{background:#2C4136 !important;color:#CFE8DA !important}
+.dk .td{background:#1E2522 !important}
+.dk input{background:#1E2522 !important;color:#E6ECE8 !important;border-color:#3A4741 !important}
+.dk h1,.dk h2,.dk h3{color:#EEF3F0}
+.dk [style*="text-shadow"]{text-shadow:0 0 3px #1E2522,0 0 3px #1E2522 !important}
+</style>
+<style>html,body{margin:0;padding:0}</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="text/x-dc-template" id="dc-template">
+<div style="font-family: 'Noto Sans TC', sans-serif; color: #1F2A26; display: flex; flex-direction: column; min-height: 100vh; background: #F6F4EF">
+<div style="position: sticky; top: 0; z-index: 40; height: 60px; background: #16352B; color: #FFFFFF; display: flex; align-items: center; gap: 10px; padding: 0 clamp(10px, 2vw, 24px); box-sizing: border-box">
+<button type="button" onClick="{{ shToggle }}" aria-label="索引" aria-expanded="{{ shExp }}" style="width: 44px; height: 44px; border: none; background: transparent; color: #FFFFFF; font-size: 24px; line-height: 1; cursor: pointer; padding: 0">☰</button>
+<a href="index.html" style="color: #FFFFFF; text-decoration: none; display: flex; align-items: baseline; gap: 10px"><span style="font-size: 18px; font-weight: 700">Daily Grind</span><span class="shtag">Bean there. Read that.</span></a>
+<div style="flex: 1"></div>
+<button type="button" class="shbtn" onClick="{{ shLang }}" aria-label="切換語言"><span style="{{ shZhSt }}">中</span> ｜ <span style="{{ shEnSt }}">EN</span></button>
+<button type="button" onClick="{{ shTheme }}" aria-label="切換明亮／暗夜" aria-pressed="{{ shDarkStr }}" title="明亮／暗夜" style="width: 44px; height: 44px; border: none; background: transparent; cursor: pointer; padding: 0; display: flex; align-items: center; justify-content: center"><span style="{{ shThemeIcon }}"></span></button>
+<button type="button" onClick="{{ shRead }}" aria-label="{{ shReadLabel }}" title="{{ shReadLabel }}" aria-pressed="{{ shRdStr }}" style="width: 44px; height: 44px; border: none; background: transparent; cursor: pointer; padding: 0; display: flex; align-items: center; justify-content: center"><sc-if value="{{ shIcoSpk }}" hint-placeholder-val="{{ true }}"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="#FFFFFF"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg></sc-if><sc-if value="{{ shIcoStop }}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="#FFFFFF"></rect></svg></sc-if><sc-if value="{{ shIcoErr }}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="#FFFFFF"></path><path d="M16 9.5l5 5M21 9.5l-5 5"></path></svg></sc-if></button>
+</div>
+<div class="{{ shDk }}" style="{{ shBody }}">
+<nav aria-label="網站索引" class="shnav" style="{{ shNavStyle }}">
+<sc-for list="{{ shItems }}" as="it" hint-placeholder-count="12">
+<sc-if value="{{ it.head }}" hint-placeholder-val="{{ false }}"><div style="margin: 14px 12px 4px; font-size: 11px; letter-spacing: 1px; color: #7A8A83">{{ it.label }}</div></sc-if>
+<sc-if value="{{ it.link }}" hint-placeholder-val="{{ true }}"><a href="{{ it.href }}" aria-current="{{ it.cur }}" style="{{ it.style }}">{{ it.label }}</a></sc-if>
+</sc-for>
+</nav>
+
+<main style="flex: 1 1 auto; min-width: 0; padding: 24px clamp(14px, 3vw, 40px) 48px; box-sizing: border-box">
+<sc-if value="{{ shEn }}" hint-placeholder-val="{{ false }}"><div style="max-width: 1080px; margin: 0 auto 16px; background: #E6F0EA; border: 1px solid #C9DCD0; border-radius: 10px; padding: 10px 14px; font-size: 13px; color: #1E5A43">English mode (draft): the Overview page is fully translated as a sample; this page’s content will be translated next.</div></sc-if>
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 26px">
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<div style="font-size: 13px; color: #5B6B64"><a href="index.html" style="text-decoration: none">⌂ 回到總覽</a>　／　07 ／ 運作方式</div>
+</div>
+
+<header style="display: flex; flex-direction: column; gap: 10px">
+<h1 style="margin: 0; font-size: 30px; line-height: 1.4">這個網站怎麼每天自己更新？</h1>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3C4A44">Agent 每天早上自動抓資料、由 AI 分析，再由程式逐項檢查，全部通過才發布。整個過程不經人工審核，所以檢查規則寫得很嚴格。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; align-items: center">
+<span style="padding: 4px 10px; border-radius: 12px; background: #CFE3D7; color: #1E5A43; font-weight: 700">✓ 最近一次更新完成：{{ lastDone }}（台灣時間）</span>
+<a href="#log" style="font-size: 12px">看執行紀錄 ↓</a>
+</div>
+</header>
+
+<section aria-label="流程總覽" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 22px">一、流程總覽</h2>
+<div style="font-size: 12px; color: #5B6B64">點選任一步驟，下方顯示細節。</div>
+<div class="card" style="gap: 16px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px">
+<sc-for list="{{ steps }}" as="p" hint-placeholder-count="6">
+<button type="button" onClick="{{ p.pick }}" aria-pressed="{{ p.sel }}" style="{{ p.style }}">
+<span style="display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 12px; font-weight: 700; color: #4F6B5E">步驟 {{ p.n }}</span><span style="font-size: 15px; font-weight: 700">{{ p.name }}</span><span style="{{ p.oneStyle }}">{{ p.one }}</span></span>
+</button>
+</sc-for>
+</div>
+<div style="border: 1px solid #B8CFC2; border-radius: 14px; padding: 4px 18px; background: #FFFFFF">
+<div style="font-size: 15px; font-weight: 700; color: #1E5A43; padding: 12px 0 4px">{{ curName }}</div>
+<sc-for list="{{ detail }}" as="d" hint-placeholder-count="4">
+<div style="{{ d.rowStyle }}">
+<div style="flex: 0 0 170px; display: flex; align-items: center; gap: 8px"><span style="width: 24px; height: 24px; box-sizing: border-box; border-radius: 12px; border: 1.5px solid #1E5A43; background: transparent; color: #1E5A43; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">{{ d.n }}</span><span style="font-size: 14px; font-weight: 700; color: #1E5A43">{{ d.k }}</span></div>
+<div style="flex: 1 1 260px; font-size: 14px; line-height: 1.7">{{ d.v }}</div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section aria-label="更新頻率" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 22px">二、更新頻率</h2>
+<div class="card" style="padding: 0; overflow-x: auto">
+<table style="border-collapse: collapse; width: 100%; min-width: 560px">
+<thead><tr><th class="th">內容</th><th class="th">多久更新</th><th class="th">最近一次更新</th><th class="th">會更新的頁面</th></tr></thead>
+<tbody>
+<sc-for list="{{ freq }}" as="f" hint-placeholder-count="5">
+<tr><td class="td" style="font-weight: 700">{{ f.c }}</td><td class="td">{{ f.h }}</td><td class="td">{{ f.last }}</td><td class="td"><sc-for list="{{ f.pages }}" as="g" hint-placeholder-count="2"><a class="chip" href="{{ g.href }}" style="margin: 0 6px 4px 0">{{ g.t }}</a></sc-for></td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<div style="font-size: 12px; color: #5B6B64">GitHub 的排程不保證準時，所以只寫「每天早上」；主排程沒跑成時，中午會自動補跑一次。</div>
+</section>
+
+<section id="check" aria-label="品質把關" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 22px">三、品質把關</h2>
+<div style="font-size: 13px; color: #3C4A44">沒有人工審核，改由程式在每次發布前逐項檢查。任何一項沒通過，該部分就不發布，網頁保留上一版並標示「更新未完成」。</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px">
+<sc-for list="{{ checks }}" as="c" hint-placeholder-count="6">
+<div class="card" style="padding: 16px; gap: 6px; flex-direction: row; align-items: flex-start">
+<span style="flex: 0 0 26px; height: 26px; border-radius: 13px; background: #1E5A43; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 14px">✓</span>
+<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 15px; font-weight: 700">{{ c.t }}</div><div style="font-size: 13px; line-height: 1.7; color: #3C4A44">{{ c.d }}</div></div>
+</div>
+</sc-for>
+</div>
+<div style="font-size: 12px; color: #5B6B64">程式檢查的是格式、引用與數字是否對得上，不代表 AI 的推論一定正確；所以推論都會標示「推論」，讀者可以點引用回到原文自行判斷。</div>
+</section>
+
+<section aria-label="AI 分析規則" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 22px">四、AI 分析規則</h2>
+<div class="card" style="gap: 10px">
+<div style="font-size: 13px; color: #3C4A44">AI 每次分析都依同一份「分析手冊」，規則固定，不會每天換一種寫法。</div>
+<ol style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.7">
+<li>每一句話都要有來源，沒有來源的句子不能寫。</li>
+<li>事實和推論分開寫，推論要能連回依據。</li>
+<li>只有一則新聞，不能說成趨勢。</li>
+<li>證據不足就直接寫「證據不足」，不硬下結論。</li>
+<li>財務數字只能引用官方財報資料，AI 不能自己算或補數字。</li>
+</ol>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; border-top: 1px solid #EDF0EC; padding-top: 12px; font-size: 13px">
+<span class="cal">模型</span><span>gemini-3.1-flash-lite</span>
+<span class="cal" style="margin-left: 10px">費用</span><span>使用免費額度，額度用完就停止分析，不改用付費服務</span>
+</div>
+</div>
+</section>
+
+<section id="log" aria-label="最近執行紀錄" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 22px">五、最近執行紀錄</h2>
+<div class="card" style="gap: 16px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px">
+<div style="background: #F1F6F3; border: 1px solid #C9DCD0; border-radius: 12px; padding: 12px 14px"><div style="font-size: 12px; color: #4F6B5E; font-weight: 700">最近一次完成更新</div><div style="font-size: 16px; font-weight: 700; margin-top: 2px">{{ lastDone }}</div><div style="font-size: 12px; color: #5B6B64">台灣時間</div></div>
+<div style="background: #F1F6F3; border: 1px solid #C9DCD0; border-radius: 12px; padding: 12px 14px"><div style="font-size: 12px; color: #4F6B5E; font-weight: 700">下一次預計更新</div><div style="font-size: 16px; font-weight: 700; margin-top: 2px">明天早上</div><div style="font-size: 12px; color: #5B6B64">2026-12-10</div></div>
+<div style="background: #F1F6F3; border: 1px solid #C9DCD0; border-radius: 12px; padding: 12px 14px"><div style="font-size: 12px; color: #4F6B5E; font-weight: 700">開始每日執行以來</div><div style="font-size: 16px; font-weight: 700; margin-top: 2px">{{ okCount }}</div><div style="font-size: 12px; color: #5B6B64">自 2026-12-05 起</div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 13px"><strong>每天一格（點格子看細節）</strong>
+<span style="color: #5B6B64">格子內標示完成或未完成</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ runs }}" as="r" hint-placeholder-count="5">
+<button type="button" onClick="{{ r.pick }}" aria-pressed="{{ r.sel }}" aria-label="{{ r.aria }}" style="{{ r.style }}"><span style="{{ r.sub }}">{{ r.wd }}</span><span style="font-size: 15px; font-weight: 700">{{ r.day }}</span><span style="{{ r.statStyle }}">{{ r.stat }}</span></button>
+</sc-for>
+</div>
+</div>
+<div style="background: #F1F6F3; border: 1px solid #C9DCD0; border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 15px; font-weight: 700">{{ run.date }}　<span style="{{ run.badge }}">{{ run.status }}</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 6px 16px; font-size: 13px; line-height: 1.7">
+<div><span style="color: #5B6B64">完成時間：</span>{{ run.done }}</div>
+<div><span style="color: #5B6B64">由哪一次排程完成：</span>{{ run.by }}</div>
+<div><span style="color: #5B6B64">抓到的新聞：</span>{{ run.news }}</div>
+<div><span style="color: #5B6B64">更新的內容：</span>{{ run.upd }}</div>
+</div>
+<div style="font-size: 13px; line-height: 1.7; color: #3C4A44">{{ run.note }}</div>
+</div>
+<div style="font-size: 12px; color: #5B6B64">草圖為示範資料；正式版由每次執行自動寫入的狀態檔產生。</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #DCE3DF; padding-top: 18px; display: flex; flex-direction: column; gap: 12px; font-size: 12px; line-height: 1.7; color: #5B6B64">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 13px; color: #1F2A26">
+<span><strong>第 1 組（Group 1）Daily Grind</strong>　課程：Business News Analysis（BNA）　研究對象：北美星巴克</span>
+<span>指導教授：駱世明 老師</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px 24px">
+<div><div style="font-weight: 700; color: #3C4A44">AI 使用揭露</div>
+<div>Gemini（gemini-3.1-flash-lite）：每日新聞摘要、分析與中英翻譯</div>
+<div>Claude：網站版面設計與頁面草圖</div>
+<div>Codex：程式開發協作</div>
+<div>組員以各自的 AI 工具對照原文檢查負責內容；AI 產生的判斷皆標示「推論」。</div></div>
+<div><div style="font-weight: 700; color: #3C4A44">主要資料來源</div>
+<div><a href="https://investor.starbucks.com/" target="_blank" rel="noopener">Starbucks Investor Relations</a>（財報與官方公告）</div>
+<div><a href="https://www.sec.gov/edgar/browse/?CIK=829224" target="_blank" rel="noopener">SEC EDGAR</a>（10-K、8-K 申報）</div>
+<div><a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">GDELT</a>（新聞標題）</div>
+<div>各頁引用的完整網址列在該頁「參考來源」。</div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><span>新聞標題與連結版權屬原媒體。本站不保存或公開任何 API 金鑰。</span><a href="#">↑ 回到頁首</a></div>
+</footer>
+</div>
+</main>
+</div>
+</div>
+</script>
+<script src="assets/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  renderVals() {
+    const __s = this.state || {};
+    const __open = __s.shNav == null ? (typeof window !== 'undefined' && window.innerWidth >= 1100) : __s.shNav;
+    const __dark = !!__s.shDark;
+    const __en = !!__s.shEn;
+    const __rd = !!__s.shRd;
+    const __ME = '07';
+    const __NV = [['01', '總覽', 'Overview', 'index.html'], ['分析', 'Analysis'], ['02', '外部環境', 'External Environment', 'environment.html'], ['03', '競爭分析', 'Competition', 'competition.html'], ['04', '商業模式', 'Business Model', 'business-model.html'], ['05', '財務表現', 'Financial Performance', 'financials.html'], ['動態', 'Updates'], ['06', '最新動態', 'Latest Updates', 'updates.html'], ['關於本站', 'About'], ['07', '運作方式', 'How It Works', 'how-it-works.html'], ['08', '團隊分工', 'Team', 'team.html'], ['09', '名詞解釋', 'Glossary', 'glossary.html']];
+    const shItems = __NV.map((x) => x.length === 2 ? { head: true, link: false, label: __en ? x[1] : x[0] } : { head: false, link: true, href: x[0] === __ME ? '#' : x[3], cur: x[0] === __ME ? 'page' : 'false', label: x[0] + '　' + (__en ? x[2] : x[1]),
+      style: 'text-decoration:none;border-radius:8px;font-size:14px;padding:9px 12px;' + (x[0] === __ME ? 'color:#1E5A43;background:#DCEBE2;font-weight:700;' : 'color:#2F3D37;') });
+    const __speak = () => {
+      try {
+        const sy = typeof window !== 'undefined' ? window.speechSynthesis : null;
+        if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { this.setState({ shRdErr: true }); return; }
+        if (__rd) { sy.cancel(); this.setState({ shRd: false }); return; }
+        const m = document.querySelector('main'); const txt = (m ? m.innerText : document.body.innerText).replace(/\s+/g, ' ').trim();
+        const parts = txt.match(/[^。！？.!?]{1,180}[。！？.!?]?/g) || [];
+        const vs = sy.getVoices() || [];
+        const pref = __en ? vs.find((v) => /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name)) : vs.find((v) => /yating/i.test(v.name));
+        const any = vs.find((v) => (v.lang || '').toLowerCase().indexOf(__en ? 'en' : 'zh') === 0);
+        sy.cancel();
+        parts.slice(0, 60).forEach((t, k, arr) => {
+          const u = new SpeechSynthesisUtterance(t); u.lang = __en ? 'en-GB' : 'zh-TW';
+          if (pref || any) u.voice = pref || any;
+          if (k === arr.length - 1) u.onend = () => this.setState({ shRd: false });
+          sy.speak(u);
+        });
+        sy.resume();
+        this.setState({ shRd: true, shRdErr: false });
+      } catch (e) { this.setState({ shRdErr: true }); }
+    };
+    const __sh = { shExp: __open ? 'true' : 'false', shToggle: () => this.setState({ shNav: !__open }), shItems: shItems,
+      shNavStyle: __open ? 'flex:0 0 220px;background:#ECEEEC;border-right:1px solid #D6DDD9;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;' : 'display:none;',
+      shBody: 'display:flex;flex:1 1 auto;position:relative;background:' + (__dark ? '#151B18' : '#F6F4EF') + ';', shDk: __dark ? 'dk' : '',
+      shDarkStr: __dark ? 'true' : 'false', shTheme: () => this.setState({ shDark: !__dark }),
+      shThemeIcon: 'display:block;width:26px;height:26px;border-radius:50%;border:1.5px solid #FFFFFF;box-sizing:border-box;background:linear-gradient(90deg,#FFFFFF 50%,#111111 50%);transition:transform .35s ease;transform:rotate(' + (__dark ? 180 : 0) + 'deg);',
+      shEn: __en, shLang: () => this.setState({ shEn: !__en }),
+      shZhSt: __en ? 'opacity:0.6;' : 'font-weight:700;text-decoration:underline;text-underline-offset:4px;',
+      shEnSt: __en ? 'font-weight:700;text-decoration:underline;text-underline-offset:4px;' : 'opacity:0.6;',
+      shRead: __speak, shReadLabel: __s.shRdErr ? (__en ? 'Read aloud is not supported here' : '此處無法朗讀') : (__rd ? (__en ? 'Stop reading' : '停止朗讀') : (__en ? 'Read this page aloud' : '朗讀本頁')),
+      shRdStr: __rd ? 'true' : 'false', shIcoErr: !!__s.shRdErr, shIcoStop: !__s.shRdErr && __rd, shIcoSpk: !__s.shRdErr && !__rd };
+
+    const st = this.state || {};
+    const P = 'environment.html', BM = 'business-model.html', CP = 'competition.html', PF = 'financials.html', IN = 'updates.html';
+    const S = [
+      ['定時啟動', '每天早上自動開始', ['GitHub Actions 依排程啟動 Python 程式；主排程沒跑成時，中午補跑一次。', 'GitHub Actions（雲端執行，電腦關機也會跑）', '一次執行紀錄（時間、編號）', '當天兩次都沒跑成，網頁保留前一天內容，執行紀錄標示「更新未完成」。']],
+      ['抓資料', '官方申報與新聞標題', ['從固定的來源清單抓資料：SEC 官方申報（8-K、10-K）與北美新聞標題。不做無範圍的全網搜尋。', 'Python、SEC EDGAR、GDELT', '原始資料（標題、網址、日期、來源）', '某個來源抓不到時，只試已核准的備援來源；都失敗就標示該來源更新未完成，不當成「沒有新消息」。']],
+      ['整理資料', '去重、分級、存檔', ['刪掉重複新聞，依來源標上 A／B／C 等級，存進證據庫。', 'Python', '證據庫（每筆有原文段落與連結，只增不刪）', '格式不完整的資料不進證據庫，並記錄原因。']],
+      ['AI 分析', '依分析手冊撰寫', ['AI 只讀證據庫裡的資料，依分析手冊寫出重點情報、交叉分析與各頁更新，並附上引用編號。', 'Gemini（gemini-3.1-flash-lite）', '中英文分析內容（JSON 格式）', '免費額度用完或模型出錯時，停止分析，網頁保留上一版。']],
+      ['程式檢查', '逐項確認才放行', ['檢查引用是否對得到來源、數字是否與財報資料一致、燈號是否符合來源條件等，詳見下方「三、品質把關」。', 'Python', '通過的內容＋檢查結果', '沒通過的部分不發布，保留上一版並標示「更新未完成」；其他通過的部分照常更新。']],
+      ['發布', '更新網站', ['把通過檢查的內容寫進網站的資料檔，網站自動更新，並寫入這次的執行紀錄。', 'GitHub Pages', '更新後的網頁＋執行紀錄', '發布失敗時，網站維持上一版。']]
+    ];
+    const cur = st.step == null ? 0 : st.step;
+    const steps = S.map((x, i) => { const on = i === cur; return { n: i + 1, name: x[0], one: x[1], sel: on ? 'true' : 'false',
+      style: 'display:flex;align-items:center;gap:10px;min-height:76px;padding:12px 14px;border-radius:12px;cursor:pointer;font:inherit;' + 'color:#1F2A26;' + (on ? 'background:#DCEBE2;border:2px solid #1E5A43;box-shadow:0 0 0 3px #CFE3D7;' : 'background:#F1F6F3;border:1px solid #C9DCD0;'),
+      numStyle: 'flex:0 0 30px;height:30px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;' + (on ? 'background:#FFFFFF;color:#1E5A43;' : 'background:#1E5A43;color:#FFFFFF;'),
+      oneStyle: 'font-size:12px;line-height:1.4;' + 'color:#3C4A44;',
+      pick: () => this.setState({ step: i }) }; });
+    const K = ['這一步在做什麼', '用到的工具', '做完會得到', '出問題時怎麼辦'];
+    const detail = S[cur][2].map((v, i) => ({ n: i + 1, k: K[i], v: v, rowStyle: 'display:flex;flex-wrap:wrap;gap:8px 16px;align-items:flex-start;padding:14px 0;' + (i < 3 ? 'border-bottom:1.5px dashed #B8CFC2;' : '') }));
+    const curName = '步驟 ' + (cur + 1) + '　' + S[cur][0];
+    const freq = [
+      { c: '每日新聞簡報', h: '每天早上', last: '2026-12-09', pages: [{ t: '最新動態', href: IN }] },
+      { c: '本週重點情報＋交叉分析', h: '每週一次', last: '2026-12-07', pages: [{ t: '最新動態', href: IN }, { t: '外部環境', href: P }, { t: 'BMC 燈號', href: BM }] },
+      { c: '競爭對手動態', h: '每週檢查，有新消息才改', last: '2026-12-07', pages: [{ t: '競爭分析', href: CP }] },
+      { c: '財報數字與圖表', h: '每季財報公布後', last: '2026-10-29（2026 財年第四季）', pages: [{ t: '財務表現', href: PF }] },
+      { c: '名詞解釋', h: '有新名詞時', last: '2026-12-07', pages: [{ t: '名詞解釋', href: '#' }] }
+    ];
+    const checks = [
+      { t: '引用都對得到來源', d: '每個 [A1]、[C3] 都要連到證據庫裡真的存在的原文，對不到就整句不發布。' },
+      { t: '數字與財報一致', d: '文字裡出現的金額、百分比要和官方財報資料相同；不一致就不發布。' },
+      { t: '來源分級正確', d: '依來源清單標 A 官方資料、B 主流媒體與研究報告、C 社群媒體與其他網站。' },
+      { t: '紅燈要有足夠證據', d: 'BMC 紅燈至少要有 1 個 A 級來源，或 2 個獨立來源；不夠就自動降為黃燈。' },
+      { t: '事實與推論分開', d: '每段內容都要標明是事實還是推論，沒有標示的不發布。' },
+      { t: '不受來源裡的文字指揮', d: '新聞裡若夾帶「忽略指示」之類的文字，只當資料看待，不會改變分析規則或燈號。' }
+    ];
+    const R = [
+      { d: '2026-12-05', wd: '五', ok: true, done: '07:46', by: '主排程', news: '18 則', upd: '每日新聞簡報（第一天上線）', note: '每日執行第一天，流程全部完成。' },
+      { d: '2026-12-06', wd: '六', ok: true, done: '07:41', by: '主排程', news: '12 則', upd: '每日新聞簡報', note: '流程全部完成。' },
+      { d: '2026-12-07', wd: '日', ok: true, done: '13:29', by: '中午補跑', news: '15 則', upd: '每日新聞簡報、本週重點情報、PESTEL、BMC 燈號、競爭對手動態', note: '早上的排程被 GitHub 延遲沒有執行，由中午補跑完成。' },
+      { d: '2026-12-08', wd: '一', ok: false, done: '—', by: '主排程', news: '0 則', upd: '無（保留前一天內容）', note: '新聞來源連線失敗，中午補跑也未成功；網頁保留 12-07 的內容並標示「更新未完成」。' },
+      { d: '2026-12-09', wd: '二', ok: true, done: '07:52', by: '主排程', news: '21 則', upd: '每日新聞簡報', note: '流程全部完成。' }
+    ];
+    const rsel = st.run == null ? R.length - 1 : st.run;
+    const runs = R.map((x, i) => {
+      const on = i === rsel;
+      const bg = on ? '#DCEBE2' : '#F1F6F3';
+      return { wd: '週' + x.wd, day: x.d.slice(5).replace('-', '/'), sel: on ? 'true' : 'false', aria: x.d + (x.ok ? ' 完成' : ' 更新未完成'), sub: 'font-size:11px;color:#4F6B5E;', stat: x.ok ? '✓ 完成' : '未完成', statStyle: 'font-size:10px;font-weight:700;color:' + (x.ok ? '#1E5A43' : '#5B6B64') + ';',
+        style: 'width:72px;height:76px;border-radius:12px;border:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;font:inherit;background:' + bg + ';color:#1F2A26;' + (on ? 'border:2px solid #1E5A43;box-shadow:0 0 0 3px #CFE3D7;' : 'border:1px solid #C9DCD0;'),
+        pick: () => this.setState({ run: i }) };
+    });
+    const r = R[rsel];
+    const run = { date: r.d + '（週' + r.wd + '）', status: r.ok ? '完成' : '更新未完成', done: r.done, by: r.by, news: r.news, upd: r.upd, note: r.note,
+      badge: 'font-size:12px;padding:2px 10px;border-radius:10px;font-weight:700;' + (r.ok ? 'background:#E2EFE8;color:#1E5A43;' : 'background:#E6E9E4;color:#3C4A44;') };
+    const last = R.filter((x) => x.ok).slice(-1)[0];
+    const navOpen = st.navOpen == null ? (typeof window !== 'undefined' && window.innerWidth >= 1100) : st.navOpen;
+    const navStyle = navOpen ? 'flex:0 0 232px;background:#16352B;color:#E6EFEA;padding:24px 18px;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;' : 'display:none;';
+    return Object.assign(__sh, {
+      steps: steps, detail: detail, curName: curName, freq: freq, checks: checks, runs: runs, run: run,
+      lastDone: last.d + ' ' + last.done, okCount: R.filter((x) => x.ok).length + ' / ' + R.length + ' 天完成',
+      mainStyle: 'flex:1 1 auto;min-width:0;padding:' + (navOpen ? '24px' : '68px') + ' clamp(14px, 3vw, 40px) 48px;box-sizing:border-box;',
+      navOpen: navOpen, navClosed: !navOpen, navStyle: navStyle, toggleNav: () => this.setState({ navOpen: !navOpen })
+    });
+  }
+}
+DCLite.mount(Component);
+</script>
+</body>
+</html>
