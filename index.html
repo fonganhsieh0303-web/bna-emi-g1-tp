@@ -1528,20 +1528,15 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 <input type="search" value="{{ kw }}" onInput="{{ setKw }}" placeholder="例如：財報、工會、關店、Dutch Bros、financial report" style="min-height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid #C9D3CE; font: inherit; font-size: 15px; background: #FFFFFF; color: #1F2A26">
 </label>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px"><span style="color: #5B6B64; width: 64px">日期</span>
-<sc-for list="{{ dates }}" as="d" hint-placeholder-count="4"><button type="button" onClick="{{ d.pick }}" aria-pressed="{{ d.sel }}" style="{{ d.style }}">{{ d.label }}</button></sc-for>
+<sc-for list="{{ dates }}" as="d" hint-placeholder-count="3"><button type="button" onClick="{{ d.pick }}" aria-pressed="{{ d.sel }}" style="{{ d.style }}">{{ d.label }}</button></sc-for>
+<sc-if value="{{ custom }}" hint-placeholder-val="{{ false }}"><span style="display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px">從 <input type="date" aria-label="開始日期" value="{{ dFrom }}" onInput="{{ setFrom }}" style="min-height: 34px; padding: 0 8px; border-radius: 8px; border: 1px solid #C9D3CE; font: inherit; font-size: 13px; background: #FFFFFF; color: #1F2A26"> 到 <input type="date" aria-label="結束日期" value="{{ dTo }}" onInput="{{ setTo }}" style="min-height: 34px; padding: 0 8px; border-radius: 8px; border: 1px solid #C9D3CE; font: inherit; font-size: 13px; background: #FFFFFF; color: #1F2A26"></span></sc-if>
 </div>
 <sc-for list="{{ groups }}" as="g" hint-placeholder-count="3">
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px"><span style="color: #5B6B64; width: 64px">{{ g.name }}</span>
 <sc-for list="{{ g.tags }}" as="t" hint-placeholder-count="3"><button type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.sel }}" style="{{ t.style }}">{{ t.label }}</button></sc-for>
 </div>
 </sc-for>
-<div style="border-top: 1px solid #E6E9E4; padding-top: 12px; display: flex; flex-direction: column; gap: 6px">
-<div style="display: flex; justify-content: space-between; font-size: 13px"><strong>符合的新聞：{{ count }} 則</strong><span style="color: #5B6B64">每季則數</span></div>
-<div style="display: flex; align-items: flex-end; gap: 10px; height: 80px; border-bottom: 1px solid #8A958F; padding: 0 4px">
-<sc-for list="{{ qbars }}" as="b" hint-placeholder-count="5"><div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 2px"><span style="font-size: 10px; color: #3C4A44">{{ b.n }}</span><span style="{{ b.style }}"></span></div></sc-for>
-</div>
-<div style="display: flex; gap: 10px; padding: 0 4px; font-size: 10px; color: #5B6B64"><sc-for list="{{ qbars }}" as="b" hint-placeholder-count="5"><span style="flex: 1; text-align: center">{{ b.q }}</span></sc-for></div>
-</div>
+<div style="border-top: 1px solid #E6E9E4; padding-top: 12px; font-size: 13px"><strong>符合的新聞：{{ count }} 則</strong></div>
 <div style="display: flex; flex-direction: column">
 <sc-for list="{{ results }}" as="r" hint-placeholder-count="5">
 <div style="padding: 12px 0; border-bottom: 1px dashed #E1E4DE; display: flex; flex-direction: column; gap: 4px">
@@ -1558,6 +1553,27 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 <div style="font-size: 12px; color: #5B6B64">會開啟新分頁，結果來自外部網站，未經本站分級與程式檢查。</div>
 </div>
 <div style="font-size: 12px; color: #5B6B64">上方結果搜尋的是 Agent 已保存的新聞資料；標題與連結來自原媒體，版權屬原作者。草圖以 15 則示範資料呈現。</div>
+</div>
+</section>
+
+<section aria-label="每季趨勢" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 22px">三、每季趨勢</h2>
+<div style="font-size: 12px; color: #5B6B64">每則新聞依「主要影響星巴克生意的哪一部分」歸入一個類別；看這一季大家在討論什麼，以及跟上一季比的變化。</div>
+<div class="card" style="gap: 14px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ qtabs }}" as="t" hint-placeholder-count="5"><button type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.sel }}" style="{{ t.style }}">{{ t.label }}</button></sc-for>
+</div>
+<div style="background: #F1F6F3; border-left: 4px solid #5E9C7E; border-radius: 0 10px 10px 0; padding: 10px 14px; font-size: 14px; line-height: 1.7"><span class="inf">推論</span> <strong>本季趨勢：</strong>{{ tr.insight }}</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{ tr.rows }}" as="r" hint-placeholder-count="8">
+<div style="display: grid; grid-template-columns: minmax(120px, 170px) 1fr 92px; gap: 10px; align-items: center; font-size: 13px">
+<span>{{ r.name }}</span>
+<span style="height: 18px; background: #EEF3EF; border-radius: 4px; overflow: hidden; display: block"><span style="{{ r.bar }}"></span></span>
+<span style="font-variant-numeric: tabular-nums"><strong>{{ r.n }} 則</strong> <span style="{{ r.dStyle }}">{{ r.delta }}</span></span>
+</div>
+</sc-for>
+</div>
+<div style="font-size: 12px; color: #5B6B64">{{ tr.note }}</div>
 </div>
 </section>
 
@@ -3073,33 +3089,39 @@ PAGES["updates"].Comp = class extends DCLogic {
     const kw = st.kw || '';
     const dr = st.dr || 'all';
     const sel = st.sel || {};
-    const DATES = [['7d', '近 7 天', '2026-12-02'], ['3m', '近 3 個月', '2026-09-09'], ['12m', '近 12 個月', '2025-12-09'], ['all', '全部', '0000']];
+    const DATES = [['7d', '近 7 天'], ['all', '全部'], ['custom', '自訂日期']];
+    const TODAY = '2026-12-09';
+    const dFrom = st.dFrom || '2025-10-01', dTo = st.dTo || TODAY;
     const pill = (on) => 'min-height:34px;padding:0 12px;border-radius:17px;font:inherit;font-size:12px;cursor:pointer;' + (on ? 'background:#1E5A43;color:#FFFFFF;border:1px solid #1E5A43;' : 'background:#FFFFFF;color:#1F2A26;border:1px solid #C9D3CE;');
     const dates = DATES.map((d) => ({ label: d[1], sel: dr === d[0] ? 'true' : 'false', style: pill(dr === d[0]), pick: () => this.setState({ dr: d[0] }) }));
-    const G = [['對象', 'o', ['星巴克', '競爭者', '產業']], ['主題', 'tp', ['財報與業績', '員工與工會', '產品與菜單', '關店與重組', '數位與會員', '高層與策略', '政策法規']], ['來源等級', 'tier', ['A', 'B', 'C']]];
+    const CATS = ['財報與業績', '門市營運', '員工與工會', '產品、菜單與價格', '數位與會員', '高層與策略', '經濟與政策', '競爭者動態'];
+    const CM = { '財報與業績': '財報與業績', '關店與重組': '門市營運', '員工與工會': '員工與工會', '產品與菜單': '產品、菜單與價格', '數位與會員': '數位與會員', '高層與策略': '高層與策略', '政策法規': '經濟與政策' };
+    NEWS.forEach((n) => { const m = n.tp.map((t) => CM[t] || '其他'); n.c = n.o === '競爭者' ? '競爭者動態' : (m[0] || '其他'); n.s = m.filter((x) => x !== n.c); });
+    const G = [['類別', 'c', CATS], ['來源等級', 'tier', ['A', 'B', 'C']]];
     const toggle = (key) => () => { const n = Object.assign({}, sel); n[key] = !n[key]; this.setState({ sel: n }); };
     const groups = G.map((g) => ({ name: g[0], tags: g[2].map((t) => { const key = g[1] + ':' + t; return { label: t, sel: sel[key] ? 'true' : 'false', style: pill(!!sel[key]), pick: toggle(key) }; }) }));
-    const since = DATES.find((d) => d[0] === dr)[2];
+    const lo = dr === '7d' ? '2026-12-02' : dr === 'custom' ? (dFrom || '0000') : '0000';
+    const hi = dr === 'custom' ? (dTo || '9999') : '9999';
     const active = (field) => G.find((g) => g[1] === field)[2].filter((t) => sel[field + ':' + t]);
-    const ao = active('o'), at = active('tp'), ar = active('tier');
+    const ac = active('c'), ar = active('tier');
     const k = kw.trim().toLowerCase();
     const SYN = [
       ['財報', '財務', '業績', '營收', '獲利', '利潤', 'earnings', 'financial', 'finance', 'results', 'report', 'revenue', 'profit', 'quarterly', '財報與業績'],
       ['工會', '罷工', '員工', '勞工', '抗議', 'union', 'strike', 'workers', 'worker', 'labor', 'protest', 'barista', '員工與工會'],
-      ['關店', '關閉', '重組', '裁員', '展店', 'close', 'closes', 'closed', 'closing', 'closure', 'shutter', 'layoff', 'restructuring', '關店與重組'],
-      ['菜單', '產品', '飲品', '新品', 'menu', 'drink', 'drinks', 'product', 'beverage', '產品與菜單'],
+      ['關店', '關閉', '重組', '裁員', '展店', 'close', 'closes', 'closed', 'closing', 'closure', 'shutter', 'layoff', 'restructuring', '門市', '關店與重組', '門市營運'],
+      ['菜單', '產品', '飲品', '新品', 'menu', 'drink', 'drinks', 'product', 'beverage', '價格', '漲價', 'price', '產品與菜單', '產品、菜單與價格'],
       ['會員', '數位', 'app', 'rewards', 'digital', 'mobile', '數位與會員'],
       ['高層', '執行長', '人事', '策略', '改革', 'ceo', 'cto', 'chief', 'executive', 'niccol', 'strategy', 'back to starbucks', '高層與策略'],
-      ['政策', '法規', '關稅', '政府', 'policy', 'tariff', 'regulation', 'law', '政策法規'],
+      ['政策', '法規', '關稅', '政府', 'policy', 'tariff', 'regulation', 'law', '經濟', '通膨', '咖啡豆', 'inflation', 'economy', 'coffee prices', '政策法規', '經濟與政策'],
       ['股票', '股價', '股息', '投資', 'stock', 'shares', 'dividend', 'invest'],
-      ['競爭', '競爭者', '對手', 'competitor', 'competition', 'rival', '競爭者'],
+      ['競爭', '競爭者', '對手', 'competitor', 'competition', 'rival', '競爭者', '競爭者動態'],
       ['星巴克', 'starbucks', 'sbux'],
       ['唐恩', 'dunkin'], ['提姆', 'tim hortons', 'tims'], ['麥當勞', 'mcdonald', 'mccafé', 'mccafe'], ['瑞幸', 'luckin'], ['荷蘭兄弟', 'dutch bros']
     ];
     const toks = k ? k.split(/[\s,，、]+/).filter(Boolean) : [];
     const alts = (t) => { const out = [t]; SYN.forEach((g) => { if (g.some((w) => w.indexOf(t) >= 0 || t.indexOf(w) >= 0)) g.forEach((w) => out.push(w)); }); return out; };
     const TOK = toks.map(alts);
-    const hay = (n) => (n.title + ' ' + n.site + ' ' + n.o + ' ' + n.tp.join(' ')).toLowerCase();
+    const hay = (n) => (n.title + ' ' + n.site + ' ' + n.o + ' ' + n.tp.join(' ') + ' ' + n.c + ' ' + n.s.join(' ')).toLowerCase();
     const kwHit = (n) => { const h = hay(n); return TOK.every((a) => a.some((w) => h.indexOf(w) >= 0)); };
     const q = kw.trim() ? (/(starbucks|星巴克|dunkin|tim hortons|dutch bros|mcdonald|mccaf|luckin|瑞幸|唐恩|麥當勞)/i.test(kw) ? kw.trim() : 'Starbucks ' + kw.trim()) : 'Starbucks North America';
     const webLinks = [
@@ -3107,19 +3129,33 @@ PAGES["updates"].Comp = class extends DCLogic {
       { t: 'Google 搜尋', href: 'https://www.google.com/search?q=' + encodeURIComponent(q) },
       { t: 'Google 新聞（英文）', href: 'https://news.google.com/search?q=' + encodeURIComponent(q) + '&hl=en-US&gl=US&ceid=US:en' }
     ];
-    const hits = NEWS.filter((n) => n.d >= since && (!k || kwHit(n))
-      && (!ao.length || ao.includes(n.o)) && (!at.length || n.tp.some((t) => at.includes(t))) && (!ar.length || ar.includes(n.tier)));
-    const QS = ['2025Q4', '2026Q1', '2026Q2', '2026Q3', '2026Q4'];
-    const qOf = (d) => { const y = +d.slice(0, 4), m = +d.slice(5, 7); const fy = m >= 10 ? y + 1 : y; const q = m >= 10 ? 1 : m >= 7 ? 4 : m >= 4 ? 3 : 2; return { fy: fy, q: q }; };
+    const hits = NEWS.filter((n) => n.d >= lo && n.d <= hi && (!k || kwHit(n))
+      && (!ac.length || ac.includes(n.c) || n.s.some((t) => ac.includes(t))) && (!ar.length || ar.includes(n.tier)));
     const cal = (d) => d.slice(0, 4) + 'Q' + Math.ceil(+d.slice(5, 7) / 3);
-    const counts = QS.map((q) => hits.filter((n) => cal(n.d) === q).length);
-    const mx = Math.max(1, ...counts);
-    const qbars = QS.map((q, i) => ({ q: q, n: counts[i], style: 'width:60%;height:' + (counts[i] / mx * 56) + 'px;background:#7FB39A;border-radius:3px 3px 0 0;display:block;' }));
-    const results = hits.map((n) => ({ date: n.d, site: n.site, tier: n.tier, title: n.title, url: n.url, tags: [{ t: n.o }].concat(n.tp.map((t) => ({ t: t }))) }));
+    const QL = Array.from(new Set(NEWS.map((n) => cal(n.d)))).sort();
+    const allQ = []; if (QL.length) { let y = +QL[0].slice(0, 4), qq = +QL[0].slice(5); const ey = +QL[QL.length - 1].slice(0, 4), eq = +QL[QL.length - 1].slice(5); while (y < ey || (y === ey && qq <= eq)) { allQ.push(y + 'Q' + qq); qq++; if (qq > 4) { qq = 1; y++; } } }
+    const curQ = st.tq && allQ.includes(st.tq) ? st.tq : allQ[allQ.length - 1];
+    const qLabel = (x) => x.slice(0, 4) + ' 年第 ' + x.slice(5) + ' 季';
+    const qtabs = allQ.map((x) => ({ label: qLabel(x), sel: x === curQ ? 'true' : 'false', style: pill(x === curQ), pick: () => this.setState({ tq: x }) }));
+    const qi = allQ.indexOf(curQ), prevQ = qi > 0 ? allQ[qi - 1] : null;
+    const cnt = (x, c) => NEWS.filter((n) => cal(n.d) === x && n.c === c).length;
+    const shown = CATS.concat(NEWS.some((n) => n.c === '其他') ? ['其他'] : []);
+    const nowC = shown.map((c) => ({ c: c, n: cnt(curQ, c), p: prevQ ? cnt(prevQ, c) : null }));
+    const mxC = Math.max(1, ...nowC.map((x) => x.n));
+    const rows = nowC.slice().sort((a, b) => b.n - a.n).map((x) => { const d = x.p == null ? null : x.n - x.p;
+      return { name: x.c, n: x.n, bar: 'display:block;height:100%;width:' + (x.n / mxC * 100) + '%;background:#7FB39A;border-radius:4px;',
+        delta: d == null ? '' : d > 0 ? '▲ ' + d : d < 0 ? '▼ ' + (-d) : '－', dStyle: 'font-size:12px;color:' + (d > 0 ? '#2E6B50' : '#5B6B64') + ';' }; });
+    const tot = nowC.reduce((t, x) => t + x.n, 0);
+    const top = nowC.filter((x) => x.n > 0).sort((a, b) => b.n - a.n).slice(0, 2).map((x) => x.c);
+    const ups = prevQ ? nowC.filter((x) => x.n - x.p > 0).sort((a, b) => (b.n - b.p) - (a.n - a.p)) : [];
+    const downs = prevQ ? nowC.filter((x) => x.n - x.p < 0).sort((a, b) => (a.n - a.p) - (b.n - b.p)) : [];
+    const insight = tot === 0 ? '本季沒有已保存的新聞。' : '本季共 ' + tot + ' 則，焦點在「' + top.join('」與「') + '」' + (ups.length ? '；比上季增加最多的是「' + ups[0].c + '」' : '') + (downs.length ? '，「' + downs[0].c + '」則減少' : '') + '。';
+    const tr = { rows: rows, insight: insight, note: (prevQ ? '▲▼ 為與上一季（' + qLabel(prevQ) + '）相比的則數變化。' : '這是第一季資料，沒有上一季可比較。') + '草圖以 15 則示範資料計算；正式版由 Agent 依全部保存的新聞計算，並由 AI 寫出本季趨勢說明。' };
+    const results = hits.map((n) => ({ date: n.d, site: n.site, tier: n.tier, title: n.title, url: n.url, tags: [{ t: n.c }].concat(n.s.map((t) => ({ t: t }))) }));
     const navOpen = st.navOpen == null ? (typeof window !== 'undefined' && window.innerWidth >= 1100) : st.navOpen;
     const navStyle = navOpen ? 'flex:0 0 232px;background:#16352B;color:#E6EFEA;padding:24px 18px;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;' : 'display:none;';
     return Object.assign(__sh, {
-      intel: intel, rp: rp, kw: kw, setKw: (e) => this.setState({ kw: e.target.value }), dates: dates, groups: groups, qbars: qbars,
+      intel: intel, rp: rp, kw: kw, setKw: (e) => this.setState({ kw: e.target.value }), dates: dates, groups: groups, custom: dr === 'custom', dFrom: dFrom, dTo: dTo, setFrom: (e) => this.setState({ dFrom: e.target.value }), setTo: (e) => this.setState({ dTo: e.target.value }), qtabs: qtabs, tr: tr,
       results: results, count: hits.length, noResult: hits.length === 0, webLinks: webLinks, webQ: q,
       mainStyle: 'flex:1 1 auto;min-width:0;padding:' + (navOpen ? '24px' : '68px') + ' clamp(14px, 3vw, 40px) 48px;box-sizing:border-box;',
       navOpen: navOpen, navClosed: !navOpen, navStyle: navStyle, toggleNav: () => this.setState({ navOpen: !navOpen })
