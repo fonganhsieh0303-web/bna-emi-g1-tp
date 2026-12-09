@@ -6,7 +6,12 @@
 <title>Daily Grind｜每天讀懂北美的星巴克</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
-<style>html,body{margin:0;padding:0}</style>
+<style>html,body{margin:0;padding:0}
+.fitwrap{container-type:inline-size;overflow:hidden}
+@container (max-width:720px){.fitwrap table{font-size:12px !important}.fitwrap th,.fitwrap td{padding:8px 5px !important}.tmx thead th{word-break:keep-all}}
+.bmcwrap{container-type:inline-size}
+@container (max-width:760px){.bmchd{display:none !important}.bmcg{grid-template-columns:1fr 1fr !important}.bmcg>button{grid-column:auto !important;grid-row:auto !important;min-height:0 !important}.bmcg>button:nth-last-child(-n+2){grid-column:1 / -1 !important}}
+@media (pointer:coarse){a.ref{display:inline-block;padding:10px 6px;margin:-10px -4px}}</style>
 <style id="page-style"></style>
 </head>
 <body>
@@ -135,7 +140,7 @@
 <section aria-label="參考來源" style="display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #DCE3DF; padding-top: 18px">
 <h2 style="margin: 0; font-size: 18px">參考來源</h2>
 <div style="font-size: 13px; color: #3C4A44">[A1] <a href="https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2026-Results/default.aspx" target="_blank" rel="noopener">Starbucks Reports Q4 and Full Fiscal Year 2026 Results</a>　[A2] <a href="https://investor.starbucks.com/" target="_blank" rel="noopener">Starbucks Investor Relations：FY2024 全年財報</a></div>
-<div style="font-size: 13px; color: #3C4A44">來源等級：A 官方資料 ・ B 主流媒體與研究報告 ・ C 社群媒體與其他網站（僅供參考）</div>
+<div style="font-size: 13px; color: #3C4A44">來源等級：A 星巴克官方資料 ・ B 主流媒體、研究報告與對手官網 ・ C 社群媒體與其他網站（僅供參考）</div>
 </section>
 
 <footer style="border-top: 1px solid #DCE3DF; padding-top: 18px; display: flex; flex-direction: column; gap: 12px; font-size: 12px; line-height: 1.7; color: #5B6B64">
@@ -454,7 +459,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 </div>
 </sc-if>
 <sc-if value="{{ cur.noNews }}" hint-placeholder-val="{{ false }}">
-<div style="background: #F6F4EF; border-radius: 10px; padding: 12px 14px; font-size: 14px; color: #5B6B64">本週沒有與這個面向相關的新動態。</div>
+<div style="background: #F6F4EF; border-radius: 10px; padding: 12px 14px; font-size: 14px; color: #5B6B64">近 7 天沒有與這個面向相關的新動態；較早的消息請看「最新動態」頁。</div>
 </sc-if>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 12px; color: #5B6B64"><span>這裡只列與本面向有關的新聞。</span><a href="#" style="font-size: 13px">看全部每日動態 →</a></div>
 </div>
@@ -462,7 +467,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 
 <section aria-label="參考來源" style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #DCE3DF; padding-top: 18px">
 <h2 style="margin: 0; font-size: 18px">參考來源</h2>
-<div style="font-size: 13px; line-height: 1.7; color: #3C4A44">來源等級：A 官方資料 ・ B 主流媒體與研究報告 ・ C 社群媒體與其他網站（僅供參考）<a href="#" style="margin-left: 8px; font-size: 12px">怎麼分級？→</a></div>
+<div style="font-size: 13px; line-height: 1.7; color: #3C4A44">來源等級：A 星巴克官方資料 ・ B 主流媒體、研究報告與對手官網 ・ C 社群媒體與其他網站（僅供參考）<a href="#" style="margin-left: 8px; font-size: 12px">怎麼分級？→</a></div>
 <div style="display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.9; color: #3C4A44">
 <div>[A1] <a href="https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm" target="_blank" rel="noopener">Starbucks FY2026 Form 10-K</a> ・ SEC EDGAR ・ 2026-11</div>
 <div>[A2] <a href="https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm" target="_blank" rel="noopener">Starbucks FY2026 第三季財報新聞稿</a> ・ SEC EDGAR ・ 2026-07</div>
@@ -581,12 +586,12 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline; margin-bottom: -12px">
 <h2 style="margin: 0; font-size: 22px">一、競爭者分析</h2>
-<span style="font-size: 12px; color: #5B6B64">草圖內容為示意，正式內容由 Agent 依來源產生</span>
+<span style="font-size: 12px; color: #5B6B64">內容由 Agent 依來源整理</span>
 </div>
 <section aria-label="競爭者分析" style="background: #FFFFFF; border: 1px solid #DCE3DF; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
 
-<div style="overflow-x: auto">
-<table class="ct" style="width: 100%; min-width: 820px; border-collapse: collapse; font-size: 14px; line-height: 1.6">
+<div class="fitwrap">
+<table class="ct" style="width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.6">
 <thead>
 <tr style="font-size: 14px">
 <th style="width: 120px">競爭對手</th>
@@ -654,7 +659,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 </div>
 <details style="font-size: 13px; color: #3C4A44; line-height: 1.7">
 <summary style="cursor: pointer; color: #1E5A43">位置怎麼判斷？</summary>
-價格：依中杯熱拿鐵排序，以 $5 為左右分界。空間體驗：每符合一項加 1 分，以 2 分為上下分界，並以「典型門市」為準：① 有內用座位 ② 座位區占門市主要空間 ③ 提供免費 Wi-Fi 或插座 ④ 品牌主打可以久坐或社交。草圖分數為預估，正式分數由 Agent 依官網或年報逐項查證。
+價格：依中杯熱拿鐵排序，以 $5 為左右分界。空間體驗：每符合一項加 1 分，以 2 分為上下分界，並以「典型門市」為準：① 有內用座位 ② 座位區占門市主要空間 ③ 提供免費 Wi-Fi 或插座 ④ 品牌主打可以久坐或社交。分數由 Agent 依官網或年報逐項查證。
 </details>
 </section>
 
@@ -673,7 +678,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 
 <section aria-label="參考來源" style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #DCE3DF; padding-top: 18px">
 <h2 style="margin: 0; font-size: 18px">參考來源</h2>
-<div style="font-size: 13px; color: #3C4A44">來源等級：A 官方資料 ・ B 主流媒體與研究報告 ・ C 社群媒體與其他網站（僅供參考）<a href="#" style="margin-left: 8px; font-size: 12px">怎麼分級？→</a></div>
+<div style="font-size: 13px; color: #3C4A44">來源等級：A 星巴克官方資料 ・ B 主流媒體、研究報告與對手官網 ・ C 社群媒體與其他網站（僅供參考）<a href="#" style="margin-left: 8px; font-size: 12px">怎麼分級？→</a></div>
 <div style="font-size: 13px; line-height: 1.9; color: #3C4A44">
 <div>[A1] <a href="https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm" target="_blank" rel="noopener">Starbucks FY2026 Form 10-K</a> ・ SEC EDGAR</div>
 <div>[A2] <a href="https://www.sec.gov/Archives/edgar/data/0001866581/000186658126000178/a2026-q3_ex991.htm" target="_blank" rel="noopener">Dutch Bros 2026 第三季財報新聞稿</a> ・ SEC EDGAR</div>
@@ -809,13 +814,13 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 </div>
 </div>
 
-<div style="overflow-x: auto; padding-bottom: 4px">
-<div style="min-width: 840px; display: flex; flex-direction: column; gap: 6px">
-<div style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); font-size: 12px; color: #5B6B64">
+<div class="bmcwrap" style="padding-bottom: 4px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div class="bmchd" style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); font-size: 12px; color: #5B6B64">
 <div style="grid-column: 1 / 6; text-align: center; border-bottom: 1px solid #DCE3DF; padding-bottom: 4px">◀ 價值創造 Value Creation</div>
 <div style="grid-column: 6 / 11; text-align: center; border-bottom: 1px solid #DCE3DF; padding-bottom: 4px">價值傳遞 Value Delivery ▶</div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 8px">
+<div class="bmcg" style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 8px">
 
 <button type="button" onClick="{{ c.KP.pick }}" aria-pressed="{{ c.KP.pressed }}" style="{{ c.KP.style }}">
 <span style="display: flex; justify-content: space-between; align-items: center; gap: 6px; width: 100%; box-sizing: border-box; background: #EEF3EF; border-radius: 6px; padding: 4px 8px"><span style="display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 13px">關鍵合作夥伴（KP）</span><span style="{{ c.KP.lightStyle }}">{{ c.KP.light }}</span></span>
@@ -1004,7 +1009,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 
 <section aria-label="參考來源" style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #DCE3DF; padding-top: 18px">
 <h2 style="margin: 0; font-size: 18px">參考來源</h2>
-<div style="font-size: 13px; color: #3C4A44">來源等級：A 官方資料 ・ B 主流媒體與研究報告 ・ C 社群媒體與其他網站（僅供參考）<a href="#" style="margin-left: 8px; font-size: 12px">怎麼分級？→</a></div>
+<div style="font-size: 13px; color: #3C4A44">來源等級：A 星巴克官方資料 ・ B 主流媒體、研究報告與對手官網 ・ C 社群媒體與其他網站（僅供參考）<a href="#" style="margin-left: 8px; font-size: 12px">怎麼分級？→</a></div>
 <div style="font-size: 13px; line-height: 1.9; color: #3C4A44">
 <div>[A1] <a href="https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm" target="_blank" rel="noopener">Starbucks FY2026 Form 10-K</a> ・ SEC EDGAR</div>
 <div>[A2] <a href="https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm" target="_blank" rel="noopener">Starbucks FY2026 第四季財報新聞稿</a> ・ SEC EDGAR</div>
@@ -1385,7 +1390,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 
 <section aria-label="參考來源" style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #DCE3DF; padding-top: 18px">
 <h2 style="margin: 0; font-size: 18px">參考來源</h2>
-<div style="font-size: 13px; color: #3C4A44">來源等級：A 官方資料 ・ B 主流媒體與研究報告 ・ C 社群媒體與其他網站（僅供參考）</div>
+<div style="font-size: 13px; color: #3C4A44">來源等級：A 星巴克官方資料 ・ B 主流媒體、研究報告與對手官網 ・ C 社群媒體與其他網站（僅供參考）</div>
 <div style="font-size: 13px; line-height: 1.9; color: #3C4A44"><div>[10-K] <a href="https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm" target="_blank" rel="noopener">Starbucks FY2026 Form 10-K</a> ・ SEC EDGAR</div><sc-for list="{{ annual }}" as="f" hint-placeholder-count="5"><div>[{{ f.id }}] <a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.title }}</a> ・ Starbucks Investor Relations</div></sc-for></div>
 </section>
 
@@ -1501,7 +1506,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 
 <section aria-label="本週重點情報" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 22px">一、本週重點情報</h2>
-<div style="font-size: 12px; color: #5B6B64">每週最多 5 則，依「與北美門市的關聯、對營運的影響、證據充分程度」選出。點選一則，下方顯示它影響到的分析頁面。草圖以近期事件示範。</div>
+<div style="font-size: 12px; color: #5B6B64">每週最多 5 則，依「與北美門市的關聯、對營運的影響、證據充分程度」選出。點選一則，下方顯示它影響到的分析頁面。</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px">
 <sc-for list="{{ intel }}" as="e" hint-placeholder-count="3">
 <div class="card" style="{{ e.cardStyle }}">
@@ -1572,13 +1577,13 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 <div style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{ webLinks }}" as="w" hint-placeholder-count="3"><a class="chip" href="{{ w.href }}" target="_blank" rel="noopener">{{ w.t }} ↗</a></sc-for></div>
 <div style="font-size: 12px; color: #5B6B64">會開啟新分頁，結果來自外部網站，未經本站分級與程式檢查。</div>
 </div>
-<div style="font-size: 12px; color: #5B6B64">上方結果搜尋的是 Agent 已保存的新聞資料；標題與連結來自原媒體，版權屬原作者。草圖以 15 則示範資料呈現。</div>
+<div style="font-size: 12px; color: #5B6B64">上方結果搜尋的是 Agent 已保存的新聞資料；標題與連結來自原媒體，版權屬原作者。只收與北美星巴克經營相關的新聞，股價與投資理財類文章不收。</div>
 </div>
 </section>
 
 <section aria-label="每季趨勢" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 22px">三、每季趨勢</h2>
-<div style="font-size: 12px; color: #5B6B64">每則新聞依「主要影響星巴克生意的哪一部分」歸入一個類別；看這一季大家在討論什麼，以及跟上一季比的變化。</div>
+<div style="font-size: 12px; color: #5B6B64">每則新聞依「主要影響星巴克生意的哪一部分」歸入一個類別；看這一季大家在討論什麼，以及跟上一季比的變化。季度以日曆年計算（第 4 季＝10–12 月）。</div>
 <div class="card" style="gap: 14px">
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <sc-for list="{{ qtabs }}" as="t" hint-placeholder-count="5"><button type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.sel }}" style="{{ t.style }}">{{ t.label }}</button></sc-for>
@@ -1593,13 +1598,15 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 </div>
 </sc-for>
 </div>
+<sc-if value="{{ tr.hasZero }}"><div style="font-size: 12px; color: #5B6B64">{{ tr.zeroMsg }}</div></sc-if>
+<sc-if value="{{ tr.few }}"><div style="font-size: 12px; color: #8A6A1E">{{ tr.fewMsg }}</div></sc-if>
 <div style="font-size: 12px; color: #5B6B64">{{ tr.note }}</div>
 </div>
 </section>
 
 <section aria-label="參考來源" style="display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #DCE3DF; padding-top: 18px">
 <h2 style="margin: 0; font-size: 18px">參考來源</h2>
-<div style="font-size: 13px; color: #3C4A44">來源等級：A 官方資料 ・ B 主流媒體與研究報告 ・ C 社群媒體與其他網站（僅供參考）</div>
+<div style="font-size: 13px; color: #3C4A44">來源等級：A 星巴克官方資料 ・ B 主流媒體、研究報告與對手官網 ・ C 社群媒體與其他網站（僅供參考）</div>
 <div style="font-size: 13px; color: #3C4A44">新聞標題：GDELT DOC 2.0 API ・ 官方公告：SEC EDGAR（8-K）</div>
 </section>
 
@@ -1743,8 +1750,8 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 
 <section aria-label="更新頻率" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 22px">二、更新頻率</h2>
-<div class="card" style="padding: 0; overflow-x: auto">
-<table style="border-collapse: collapse; width: 100%; min-width: 560px">
+<div class="card fitwrap" style="padding: 0">
+<table style="border-collapse: collapse; width: 100%">
 <thead><tr><th class="th">內容</th><th class="th">多久更新</th><th class="th">最近一次更新</th><th class="th">會更新的頁面</th></tr></thead>
 <tbody>
 <sc-for list="{{ freq }}" as="f" hint-placeholder-count="5">
@@ -1780,6 +1787,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 <li>只有一則新聞，不能說成趨勢。</li>
 <li>證據不足就直接寫「證據不足」，不硬下結論。</li>
 <li>財務數字只能引用官方財報資料，AI 不能自己算或補數字。</li>
+<li>只收與北美星巴克經營相關的新聞；股價、投資理財類文章不收。</li>
 </ol>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; border-top: 1px solid #EDF0EC; padding-top: 12px; font-size: 13px">
 <span class="cal">模型</span><span>gemini-3.1-flash-lite</span>
@@ -1815,7 +1823,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 </div>
 <div style="font-size: 13px; line-height: 1.7; color: #3C4A44">{{ run.note }}</div>
 </div>
-<div style="font-size: 12px; color: #5B6B64">草圖為示範資料；正式版由每次執行自動寫入的狀態檔產生。</div>
+<div style="font-size: 12px; color: #5B6B64">以上紀錄由每次執行自動寫入。</div>
 </div>
 </section>
 
@@ -1973,8 +1981,8 @@ tbody tr:nth-child(even) .td{background:#F1F6F3}
 <section aria-label="分工對照表" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 22px">二、分工對照表</h2>
 <div style="font-size: 12px; color: #5B6B64">依工作類型分成五類，負責的人打勾。目前先留白，待小組討論後填入。</div>
-<div class="card" style="padding: 0; overflow-x: auto">
-<table style="border-collapse: collapse; width: 100%; min-width: 760px">
+<div class="card fitwrap" style="padding: 0">
+<table class="tmx" style="border-collapse: collapse; width: 100%">
 <thead><tr><th class="th">類別</th><th class="th">工作內容</th><sc-for list="{{ heads }}" as="h" hint-placeholder-count="5"><th class="th" style="text-align: center">{{ h }}</th></sc-for></tr></thead>
 <tbody>
 <sc-for list="{{ matrix }}" as="r" hint-placeholder-count="9">
@@ -2233,14 +2241,1054 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 
 </script>
 <script>
-window.DG_EN = {" / 4 分（": " / 4 pts (", " ・ 來源等級 ": " · Source tier ", " ・ 北美（部分證據為全公司範圍）": " · North America (some evidence is company-wide)", " 個百分點": " percentage points", " 則，焦點在「": " items, focused on “", " 天完成": " days completed", " 年北美營收": " North America revenue", " 年增率": " growth rate", " 年成本結構": " cost structure", " 年收入來源": " revenue streams", " 年第 ": " Q", " 更新未完成": " Update incomplete", "% → 2026 年 ": "% → 2026: ", "0 則": "0 items", "01 總覽": "01 Overview", "02 外部環境": "02 External Environment", "03 競爭分析": "03 Competition", "04 商業模式": "04 Business Model", "05 財務表現": "05 Financial Performance", "06 最新動態": "06 Latest Updates", "07 運作方式": "07 How It Works", "08 團隊分工": "08 Team", "09 名詞解釋": "09 Glossary", "10,902 家": "10,902 stores", "10-K 是美國上市公司的年報；8-K 是發生重大事件時要即時申報的公告，例如財報發布、關店重組。": "A 10-K is a U.S. listed company's annual report; an 8-K is a filing required promptly after a major event, such as an earnings release or store closures and restructuring.", "100 bps ＝ 1 個百分點": "100 bps = 1 percentage point", "12 則": "12 items", "15 則": "15 items", "18 則": "18 items", "2 分鐘介紹影片": "2-Minute Introduction Video", "2022 → 2026 年：19.2% → 12.0%": "2022 → 2026: 19.2% → 12.0%", "2024–2025 年來客數下滑，營收只靠客單價撐住，所以幾乎沒有成長；2026 年來客回升，營收成長才加速。這和 Back to Starbucks 改革的時間點一致，但同時發生不代表就是因果。": "In 2024–2025 transactions fell and revenue was held up only by average ticket, so growth was nearly flat; in 2026 transactions recovered and revenue growth picked up. This lines up with the timing of the Back to Starbucks turnaround, but happening at the same time does not prove cause and effect.", "2025 → 2026 年：11.5% → 12.0%": "2025 → 2026: 11.5% → 12.0%", "2025 年 2.4% → 2026 年 1.7%": "2.4% in 2025 → 1.7% in 2026", "2025 年 6 月起在紐約開店，目前規模還小，暫不列入比較表與定位圖。它以 App 點餐、小型快取店為主，作為「低空間成本、高數位效率」模式的對照。": "Opened stores in New York from June 2025; still small, so it is not yet in the comparison table or positioning map. Its model is app ordering and small pickup stores, a contrast case of “low space cost, high digital efficiency.”", "2025 財年 51.0% → 2026 財年 51.5%。": "51.0% in FY2025 → 51.5% in FY2026.", "2026 年 51.5%，仍在高點": "51.5% in 2026, still high", "2026 財年 +6.6% ≈ 來客數 +3.6% ＋ 客單價 +3.0%。": "FY2026 +6.6% ≈ transactions +3.6% + average ticket +3.0%.", "2026 財年北美來客數 +3.6%。": "FY2026 North America transactions +3.6%.", "2026 財年北美客單價 +3.0%。": "FY2026 North America average ticket +3.0%.", "2026 財年北美授權門市 7,274 家。": "7,274 licensed stores in North America in FY2026.", "2026 財年北美營收 $28,897.8M。": "FY2026 North America revenue $28,897.8M.", "2026 財年北美營業利益 $3,454.2M。": "FY2026 North America operating income $3,454.2M.", "2026 財年北美自營門市 10,902 家。": "10,902 company-operated stores in North America in FY2026.", "2026 財年自營門市收入 $26,363.9M，占 91.2%。": "FY2026 company-operated store revenue $26,363.9M, 91.2% of the total.", "2026-10-29（2026 財年第四季）": "2026-10-29 (FY2026 Q4)", "21 則": "21 items", "4.5% → 12.3%（與去年同季比）": "4.5% → 12.3% (vs. same quarter last year)", "A 官方資料、B 主流媒體與研究報告、C 社群媒體與其他網站（僅供參考）。引用編號的字母就是等級。": "A Official sources, B Mainstream media & research, C Social media & other sites (for reference only). The letter in each citation is its tier.", "AI 使用揭露": "AI-use disclosure", "AI 分析": "AI analysis", "AI 分析規則": "AI Analysis Rules", "AI 只讀證據庫裡的資料，依分析手冊寫出重點情報、交叉分析與各頁更新，並附上引用編號。": "The AI reads only what is in the evidence store and, following the analysis manual, writes the key updates, cross-analysis and page updates with citation numbers.", "AI 每次分析都依同一份「分析手冊」，規則固定，不會每天換一種寫法。": "Every analysis follows the same “analysis manual”; the rules are fixed and do not change day to day.", "AI 產生・程式已檢查・未經人工審核": "AI-generated · checked by program · not human-reviewed", "AI 產生（gemini-3.1-flash-lite）・程式已檢查引用・未經人工審核": "AI-generated (gemini-3.1-flash-lite) · citations checked by program · not human-reviewed", "AI 自動分析・程式已檢查・未經人工審核": "AI analysis · checked by program · not human-reviewed", "AI 與網站技術": "AI & web technology", "AI 起草": "AI drafts", "Agent 先抓資料、建立證據庫，由 AI 依分析手冊起草各頁內容。": "The Agent collects data and builds the evidence store; the AI drafts each page following the analysis manual.", "Agent 每天早上自動抓資料、由 AI 分析，再由程式逐項檢查，全部通過才發布。整個過程不經人工審核，所以檢查規則寫得很嚴格。": "Every morning the Agent collects data, the AI analyzes it, and a program checks it item by item; only content that passes every check is published. Nothing is reviewed by hand, so the checks are strict.", "Agent 每天早上讀取北美新聞與官方公告，挑出重點，並追蹤它們對外部環境、商業模式與財務的影響。": "Every morning the Agent reads North American news and official announcements, picks out what matters, and traces the effects on the external environment, business model and financials.", "Agent 每季自動從 SEC EDGAR 與投資人關係網站更新": "Updated automatically each quarter from SEC EDGAR and Investor Relations", "Agent 自動整理": "Compiled by the Agent", "Agent 自動整理・近 7 天": "Compiled by the Agent · last 7 days", "Agent 解讀：": "Agent interpretation: ", "Agent、整合、網站、部署": "Agent, integration, website, deployment", "App 與 AI 是成長工具，也帶來系統與資安風險。": "The app and AI drive growth but also bring system and security risks.", "App 讓顧客免排隊並累積會員回饋 → 提高回購 → 支撐來客。": "The app lets customers skip the line and earn rewards → more repeat visits → supports traffic.", "App 預先點餐；Green Apron 服務模式增加人力": "Order ahead in the app; the Green Apron service model adds staff", "BMC 商業模式圖": "BMC (Business Model Canvas)", "BMC 格子角落的圓點，表示這一格最近因新消息而更新，以及更新的重要程度；燈號不代表好壞。": "The dot in a BMC block's corner shows that the block was recently updated because of news, and how significant the update is; it does not mean good or bad.", "BMC 燈號": "BMC status lights", "BMC 紅燈至少要有 1 個 A 級來源，或 2 個獨立來源；不夠就自動降為黃燈。": "A red BMC light needs at least 1 tier-A source or 2 independent sources; otherwise it is automatically downgraded to yellow.", "BMC：成本結構（CS）→": "BMC: Cost Structure (CS) →", "BMC：收入來源（RS）→": "BMC: Revenue Streams (RS) →", "BMC：收入來源（RS）・一般": "BMC: Revenue Streams (RS) · routine", "BMC：自營／授權切換 →": "BMC: company-operated / licensed →", "BMC：關鍵活動（KA）→": "BMC: Key Activities (KA) →", "BMC：關鍵資源（KR）": "BMC: Key Resources (KR)", "BMC：關鍵資源（KR）→": "BMC: Key Resources (KR) →", "BMC：關鍵資源（KR）・重大": "BMC: Key Resources (KR) · major", "CCPA 等州隱私法要求持續投入合規。": "State privacy laws such as the CCPA require ongoing compliance spending.", "Claude：網站版面設計與頁面草圖": "Claude: site layout design and page drafts", "Codex：程式開發協作": "Codex: coding assistance", "Dutch Bros 2026 第三季財報新聞稿": "Dutch Bros 2026 Q3 earnings release", "FY2022 只揭露產品與配送、門市營運兩項，其餘合併為「其他費用合計」[A1][A5]。": "FY2022 only disclosed product & distribution and store operating expenses; the rest were combined as “other expenses” [A1][A5].", "FY2022 第四季與全年財報": "FY2022 Q4 and full-year results", "FY2023 第四季與全年財報": "FY2023 Q4 and full-year results", "FY2024 第四季與全年財報": "FY2024 Q4 and full-year results", "FY2025 第一季財報（8-K）": "FY2025 Q1 results (8-K)", "FY2025 第三季財報（8-K）": "FY2025 Q3 results (8-K)", "FY2025 第二季財報（8-K）": "FY2025 Q2 results (8-K)", "FY2025 第四季與全年財報": "FY2025 Q4 and full-year results", "FY2025 第四季財報：重組成本、營收不足造成的負槓桿，以及 Back to Starbucks 的人力投資壓低了利益率。": "FY2025 Q4 results: restructuring costs, deleverage from weak sales, and Back to Starbucks labor investment pushed margins down.", "FY2026 北美營業利益率 12.0%，人力投資約 180 bps 部分抵銷營收槓桿。": "FY2026 North America operating margin 12.0%; labor investment of about 180 bps partly offset sales leverage.", "FY2026 年報：營收槓桿帶來約 290 bps 的改善，被 Back to Starbucks 的人力投資約 180 bps 部分抵銷。": "FY2026 10-K: sales leverage added about 290 bps, partly offset by about 180 bps of Back to Starbucks labor investment.", "FY2026 第一季財報（8-K）": "FY2026 Q1 results (8-K)", "FY2026 第三季財報（8-K）": "FY2026 Q3 results (8-K)", "FY2026 第二季財報（8-K）": "FY2026 Q2 results (8-K)", "FY2026 第四季與全年財報": "FY2026 Q4 and full-year results", "Gemini（gemini-3.1-flash-lite）：每日新聞摘要、分析與中英翻譯": "Gemini (gemini-3.1-flash-lite): daily news summaries, analysis and Chinese–English translation", "GitHub Actions 依排程啟動 Python 程式；主排程沒跑成時，中午補跑一次。": "GitHub Actions starts the Python program on schedule; if the main run fails, a backup run happens at noon.", "GitHub Actions 負責定時執行程式；GitHub Pages 負責把網站放上網路。": "GitHub Actions runs the program on a schedule; GitHub Pages hosts the website.", "GitHub Actions（雲端執行，電腦關機也會跑）": "GitHub Actions (runs in the cloud, even when computers are off)", "GitHub 的排程不保證準時，所以只寫「每天早上」；主排程沒跑成時，中午會自動補跑一次。": "GitHub schedules are not guaranteed to run on time, so we only say “every morning”; if the main run fails, a backup run happens at noon.", "Google 搜尋": "Google Search", "Google 新聞": "Google News", "Google 新聞（英文）": "Google News (English)", "Google 的 AI 模型，本站使用 gemini-3.1-flash-lite 負責分析與撰寫。": "Google's AI model; this site uses gemini-3.1-flash-lite for analysis and writing.", "KPI 儀表板、PESTEL 經濟": "KPI dashboard, PESTEL economic", "KPI 指標與圖表": "KPIs and Charts", "KPI 總覽 ・ FY2026（括號為前一年）": "KPI overview · FY2026 (prior year in brackets)", "PESTEL：政治（關稅）→": "PESTEL: Political (tariffs) →", "PESTEL：法律（勞動法）→": "PESTEL: Legal (labor law) →", "PESTEL：環境（咖啡價格）→": "PESTEL: Environmental (coffee prices) →", "PESTEL：社會": "PESTEL: Social", "PESTEL：社會（工會）→": "PESTEL: Social (unions) →", "PESTEL：經濟（顧客更在意價格）→": "PESTEL: Economic (price-sensitive customers) →", "Rewards 改為三級會員制。": "Rewards moved to a three-tier membership.", "Rewards 改為分級制，會員仍是成長主力。": "Rewards became tiered; members remain the main growth driver.", "Rewards 於 FY2026 第二季改為分級制（Green、Gold、Reserve），包括美國與加拿大。": "In FY2026 Q2 Rewards became tiered (Green, Gold, Reserve) in both the U.S. and Canada.", "Starbucks 8-K：FY2026 第四季與全年財報": "Starbucks 8-K: FY2026 Q4 and full-year results", "Starbucks 8-K：關店與重組": "Starbucks 8-K: store closures and restructuring", "Starbucks 8-K：關店與重組（2026-09-24）": "Starbucks 8-K: store closures and restructuring (2026-09-24)", "Starbucks FY2026 Form 10-K（A 官方資料）": "Starbucks FY2026 Form 10-K (A official)", "Starbucks FY2026 第三季財報新聞稿": "Starbucks FY2026 Q3 earnings release", "Starbucks FY2026 第三季財報新聞稿（A 官方資料）": "Starbucks FY2026 Q3 earnings release (A official)", "Starbucks FY2026 第四季財報新聞稿": "Starbucks FY2026 Q4 earnings release", "[A] Starbucks FY2026 第四季與全年財報": "[A] Starbucks FY2026 Q4 and full-year results", "[C6] starbucksmenuprice.us ・ [C7] dountsmenu.com ・ [C8] alltimhortonsmenu.com ・ [C9] DoorDash（外送價）・ [C10] dutch-bros-menu.com ・ [C11] mcdomenuusa.com": "[C6] starbucksmenuprice.us · [C7] dountsmenu.com · [C8] alltimhortonsmenu.com · [C9] DoorDash (delivery price) · [C10] dutch-bros-menu.com · [C11] mcdomenuusa.com", "wibailoutpeople.org（C 社群媒體與其他網站）": "wibailoutpeople.org (C social media & other sites)", "← 價格低": "← Lower price", "↑ 回到頁首": "↑ Back to top", "→ 加拿大市場的平價咖啡競爭可能加劇。": "→ Low-price coffee competition in Canada may intensify.", "→ 對應": "→ Links to", "→ 展店速度快，冰飲客群的競爭會更激烈。": "→ Fast expansion will intensify competition for iced-drink customers.", "→ 平價咖啡品質升級，可能吸走部分價格敏感客。": "→ Better low-price coffee may pull away some price-sensitive customers.", "⌂ 回到總覽": "⌂ Back to Overview", "① 北美營收與": "① North America revenue and", "① 想喝咖啡": "① Wants coffee", "① 採購咖啡生豆": "① Sourcing green coffee", "① 營收與年增率": "① Revenue & growth", "② App 點餐": "② Orders in the app", "② 毛利率、營業費用率、營業利益率": "② Gross margin, opex ratio, operating margin", "② 烘焙與製造": "② Roasting & manufacturing", "③ 倉儲與配送": "③ Warehousing & distribution", "③ 利益率變動拆解": "③ Margin bridge", "③ 等候": "③ Waits", "④ 取餐／內用": "④ Picks up / stays", "④ 成本結構（CS）": "④ Cost Structure (CS)", "④ 門市營運": "④ Store operations", "⑤ App、得來速、外送": "⑤ App, drive-thru, delivery", "⑤ 回購": "⑤ Comes back", "⑤ 收入來源（RS）": "⑤ Revenue Streams (RS)", "▲▼ 為與上一季（": "▲▼ = change vs. the previous quarter (", "◀ 價值創造": "◀ Value creation", "◀ 價值創造 Value Creation": "◀ Value Creation", "◀ 壓低利益率": "◀ Lowers margin", "● 一般": "● Routine", "● 特定": "● Specific", "● 重大": "● Major", "✓ 完成": "✓ Done", "✓ 已檢查，內容無變更": "✓ Checked, no change", "✓ 最近一次更新完成：": "✓ Last completed update: ", "✓ 本次有更新": "✓ Updated this run", "✓ 每天早上自動更新": "✓ Updated automatically every morning", "。App 與外送的費用包含在門市營運與其他費用中。": ". App and delivery costs are included in store operating and other expenses.", "。② 改變的是細節還是核心？只改一項細節 →": ". ② Is it a detail or the core? Only one detail changes →", "。③ 改變這一格的核心，或同時影響 3 格以上 →": ". ③ Changes the core of this block, or affects 3+ blocks →", "。數字變動 10% 以上至少是特定變化；重大事件需要至少一個 A 級來源或兩個以上獨立來源，否則降為特定變化。燈號維持到該格下一次變更，並顯示日期。": ". A change of 10% or more counts as at least specific; a major event needs at least one tier-A source or two independent sources, otherwise it is downgraded to specific. The light stays until the block changes again and shows the date.", "」則減少": "” decreased", "」與「": "” and “", "・ 來源等級": " · Source tier", "・參加分級 Rewards，累積星星": "· Member of tiered Rewards, collects Stars", "・用 App 點餐、付款": "· Orders and pays in the app", "・重組與減損占營收比例從 9.1% 降到 3.7%（去年同季的大筆重組費用不再出現）": "· Restructuring and impairment fell from 9.1% to 3.7% of revenue (last year's large restructuring charge did not recur)", "・重視第三空間的體驗": "· Values the “third place” experience", "・門市營運費用占比從 51.2% 降到 49.3%": "· Store operating expenses fell from 51.2% to 49.3% of revenue", "一、本期最大變化": "1. Biggest Change This Period", "一、本週重點情報": "1. This Week's Key Updates", "一、流程總覽": "1. Process Overview", "一、競爭者分析": "1. Competitor Analysis", "一、組員": "1. Members", "一次執行紀錄（時間、編號）": "One run record (time, ID)", "一段期間內的交易筆數，可以看出有多少顧客上門。": "The number of transactions in a period; shows how many customers came in.", "一段期間內賣出商品與服務的總收入。北美營收包含自營門市、授權門市與其他收入。": "Total income from goods and services sold in a period. North America revenue includes company-operated stores, licensed stores and other revenue.", "一段期間內，北美部門賣出飲品、餐點和其他商品，加上授權收入的總額。": "Total sales of drinks, food and other goods by the North America segment in a period, plus licensing revenue.", "一般及行政": "General & administrative", "一般更新": "Routine update", "三、KPI 指標與圖表": "3. KPIs and Charts", "三、協作方式": "3. How We Work Together", "三、品質把關": "3. Quality Checks", "三、每季趨勢": "3. Quarterly Trends", "上方結果搜尋的是 Agent 已保存的新聞資料；標題與連結來自原媒體，版權屬原作者。草圖以 15 則示範資料呈現。": "Results above come from news the Agent has saved; headlines and links belong to the original publishers. This draft uses 15 sample items.", "下一次預計更新": "Next scheduled update", "不受來源裡的文字指揮": "Not steered by text inside sources", "不想排隊、等太久": "Doesn't want to queue or wait long", "中午補跑": "Noon backup run", "中杯熱拿鐵（美國）": "Medium hot latte (U.S.)", "中英文分析內容（JSON 格式）": "Chinese & English analysis (JSON)", "主打「第三空間」的門市氛圍、客製化精品飲品與會員體驗，用空間和品質撐起較高的價格。": "Focuses on the “third place” store atmosphere, customized premium drinks and membership experience, using space and quality to justify higher prices.", "主打久坐": "Built for staying", "主打早晨通勤的速度與早餐組合，價格是五家中最低。": "Focuses on speed for the morning commute and breakfast combos; the lowest price of the five.", "主排程": "Main schedule", "主要工作": "Main work", "主要消費情境": "Main occasion", "主要資料來源": "Main data sources", "事件": "Event", "事實": "Fact", "事實和推論分開寫，推論要能連回依據。": "Facts and inferences are written separately; every inference must link back to its basis.", "事實是來源直接寫出的內容；推論是根據事實做出的判斷，本站會標示「推論」。": "A fact is what a source states directly; an inference is a judgment based on facts, and this site labels it “Inference.”", "事實與推論": "Facts and inferences", "事實與推論分開": "Facts kept separate from inferences", "二、價值鏈：錢花在哪一段？": "2. Value Chain: Where Does the Money Go?", "二、分工對照表": "2. Task Matrix", "二、市場定位圖": "2. Market Positioning Map", "二、新聞搜尋": "2. News Search", "二、更新頻率": "2. Update Frequency", "五、最近執行紀錄": "5. Recent Run Log", "交付成果": "Deliverables", "交叉分析：": "Cross-analysis: ", "交叉對照": "Cross-links", "交接回報": "Hand-off report", "人事": "Personnel", "人力成本上升": "Rising labor costs", "人才與訓練是維持服務一致的關鍵。": "Talent and training are key to consistent service.", "今年營收比去年多了百分之幾。看的是「長高了多少」，數字變小代表成長變慢，不代表營收減少。": "How much higher revenue is than last year, in percent. It measures “how much it grew”; a smaller number means slower growth, not lower revenue.", "今年營收比去年多了百分之幾，看的是「長高了多少」，不是「有多高」。數字變小代表營收增加得比較少，不代表營收減少。": "How much higher revenue is than last year, in percent: it measures “how much it grew,” not “how big it is.” A smaller number means revenue grew less, not that it fell.", "代表人物・由年報歸納": "Representative customer · derived from annual reports", "以 Rewards 會員為核心、重視便利與門市體驗的常客": "Regulars centered on Rewards members who value convenience and the store experience", "以星巴克北美為例": "Starbucks North America example", "位置怎麼判斷？": "How are positions decided?", "低價 × 低空間體驗": "Low price × low space experience", "低價 × 高空間體驗": "Low price × high space experience", "使用免費額度，額度用完就停止分析，不改用付費服務": "Uses the free quota; when it runs out, analysis stops and no paid service is used", "使用者旅程": "Customer journey", "來客數": "Transactions", "來客數 2024 年 −5%、2025 年 −4%，2026 年 +3.6%。": "Transactions −5% in 2024, −4% in 2025, +3.6% in 2026.", "來客數連續回升，利益率比去年同季大幅改善，是改革成效最直接的官方數據。": "Transactions keep recovering and margin improved sharply vs. the same quarter last year: the most direct official evidence of the turnaround.", "來源分級正確": "Source tiers are correct", "來源等級": "Source tier", "來源等級（A／B／C）": "Source tiers (A/B/C)", "來源等級：A 官方資料 ・ B 主流媒體與研究報告 ・ C 社群媒體與其他網站（僅供參考）": "Source tiers: A Official · B Mainstream media & research · C Social media & other sites (for reference only)", "例如：利益率、BMC、同店銷售": "e.g. margin, BMC, comparable sales", "例如：財報、工會、關店、Dutch Bros、financial report": "e.g. earnings, union, closures, Dutch Bros", "例行更新": "Routine update", "供應商穩住原料品質，但關稅與氣候讓採購成本難以預測。": "Suppliers keep ingredient quality stable, but tariffs and climate make sourcing costs hard to predict.", "供應鏈可能需要耗時調整": "The supply chain may take time to adjust", "供應鏈同時供應自營與授權門市。": "The supply chain serves both company-operated and licensed stores.", "供應鏈活動包含採購、製造、倉儲與運輸，供應自營、授權門市與通路事業。": "Supply-chain activities include sourcing, manufacturing, warehousing and transport, serving company-operated stores, licensed stores and channel businesses.", "依來源清單標 A 官方資料、B 主流媒體與研究報告、C 社群媒體與其他網站。": "Tiered from the source list: A Official, B Mainstream media & research, C Social media & other sites.", "依分析手冊撰寫": "Written by the manual", "依工作類型分成五類，負責的人打勾。目前先留白，待小組討論後填入。": "Five categories of work; whoever is responsible gets a check. Left blank for now until the group decides.", "依序回答三個問題：① 這一格的做法或內容有改變嗎？沒有，只是數字更新或新證據支持原內容 →": "Answer three questions in order: ① Did this block's approach or content change? No, only updated numbers or new evidence supporting it →", "依附麥當勞門市，讓顧客點餐時順便加購咖啡。": "Sits inside McDonald's restaurants so customers add a coffee when they order.", "保存原文段落與連結的資料庫。AI 只能根據證據庫裡的內容寫作，並附上引用。": "A store of original passages and links. The AI may only write from what is in it, with citations.", "個名詞": " terms", "做完會得到": "What it produces", "停止朗讀": "Stop reading", "健康、養生偏好改變，若產品未能調整，會形成需求風險。": "Shifting health and wellness preferences become a demand risk if products don't adapt.", "健康偏好改變與工會化，同時影響需求與人力成本。": "Changing health preferences and unionization affect both demand and labor costs.", "價值主張": "Value Proposition", "價值主張（VP）": "Value Proposition (VP)", "價值傳遞 Value Delivery ▶": "Value Delivery ▶", "價值傳遞 ▶": "Value delivery ▶", "價值鏈": "Value chain", "價值鏈與競爭、PESTEL 政治與法律": "Value chain and competition, PESTEL political & legal", "價值鏈：門市營運 ↑": "Value chain: store operations ↑", "價格": "Price", "價格低、據點多": "Low price, many locations", "價格依中杯熱拿鐵由高到低排序。價格為第三方網站整理的全國估計價，各地門市可能不同，只用來比較相對高低。": "Ranked by medium hot latte price, high to low. Prices are national estimates from third-party sites and vary by store; use them only to compare relative levels.", "價格接近星巴克，但幾乎都是純得來速小店，用服務和冷飲吸引年輕客。": "Priced close to Starbucks, but almost all small drive-thru-only stores, attracting young customers with service and cold drinks.", "價格敏感的日常咖啡客": "Price-sensitive everyday coffee drinkers", "價格最接近星巴克的是 Dutch Bros，但它幾乎沒有座位；沒有一家對手提供同等的「第三空間」。其餘三家以低價和速度取勝。": "Dutch Bros is closest to Starbucks on price but has almost no seating; no rival offers an equivalent “third place.” The other three compete on low price and speed.", "價格高 →": "Higher price →", "價格（中杯熱拿鐵）・分界 $5": "Price (medium hot latte) · split at $5", "價格：": "Price: ", "價格：依中杯熱拿鐵排序，以 $5 為左右分界。空間體驗：每符合一項加 1 分，以 2 分為上下分界，並以「典型門市」為準：① 有內用座位 ② 座位區占門市主要空間 ③ 提供免費 Wi-Fi 或插座 ④ 品牌主打可以久坐或社交。草圖分數為預估，正式分數由 Agent 依官網或年報逐項查證。": "Price: ranked by medium hot latte, split left/right at $5. Space experience: 1 point per item met, split top/bottom at 2 points, based on a typical store: ① dine-in seating ② seating is the main area ③ free Wi-Fi or outlets ④ the brand promotes staying or socializing. Draft scores are estimates; the Agent will verify each item from official sites or annual reports.", "免費額度用完或模型出錯時，停止分析，網頁保留上一版。": "If the free quota runs out or the model fails, analysis stops and the site keeps the previous version.", "內容": "Content", "內容核對（數字、來源、引用）": "Content check (numbers, sources, citations)", "全公司重整支援組織，並關閉北美表現不佳的門市。": "Company-wide restructuring of support functions and closure of underperforming North American stores.", "全部": "All", "兩側都有：Back to Starbucks 同時調整了價值創造（效率、關店重組）與價值傳遞（第三空間、服務）。": "Both sides: Back to Starbucks changes value creation (efficiency, closures and restructuring) and value delivery (third place, service).", "公司主要服務的顧客群體。": "The customer groups the company mainly serves.", "公司提供給顧客、讓顧客願意選擇它的理由。": "The reason customers choose the company over others.", "公司自訂的會計年度。星巴克的財年大約在每年 9 月底結束，所以「2026 財年」大致是 2025 年 10 月到 2026 年 9 月。": "The company's own accounting year. Starbucks' fiscal year ends around late September, so “FY2026” is roughly October 2025 to September 2026.", "公司計畫運用 AI 強化數位與得來速通路。": "The company plans to use AI to strengthen digital and drive-thru channels.", "公告關店與重組計畫": "Store closures and restructuring plan announced", "公告關店與重組，同時影響關鍵資源、成本結構與通路。": "Announced closures and restructuring, affecting key resources, cost structure and channels.", "公告關店與重組，門市網絡調整的做法改變。": "Announced closures and restructuring; the approach to the store network changed.", "公式": "Formula", "公開的全球新聞監測資料庫，本站用它抓取北美新聞標題。": "A public global news-monitoring database; this site uses it to collect North American headlines.", "其他營業費用": "Other operating expenses", "其他費用": "Other expenses", "其他費用合計": "Other expenses (combined)", "其他費用合計增加 2.2 個百分點（含重組與減損）。": "Other expenses combined rose 2.2 percentage points (including restructuring and impairment).", "其他費用（含重組）": "Other expenses (incl. restructuring)", "其他費用：": "Other expenses: ", "出問題時怎麼辦": "If something goes wrong", "出現在：": "Appears on: ", "分工對照表": "Task matrix", "分析": "Analysis", "分析手冊（AI 分析規則）": "Analysis manual (AI rules)", "分析架構": "Frameworks", "分析要點": "Key points", "分析視角：服務導向。": "Lens: service-oriented.", "分析顯示中": "Showing analysis", "分級 Rewards 會員與 App 個人化": "Tiered Rewards membership and app personalization", "分級 Rewards 會員（Green、Gold、Reserve）": "Tiered Rewards (Green, Gold, Reserve)", "分級制讓常客有更多理由集中在星巴克消費。": "Tiers give regulars more reason to concentrate their spending at Starbucks.", "切換明亮／暗夜": "Toggle light / dark", "切換期間": "Switch period", "切換經營模式": "Switch operating model", "切換語言": "Switch language", "判斷依據": "Basis", "利潤": "Profit", "利潤：近 1 年小幅回升": "Profit: slight recovery over the last year", "利潤：近 5 年下降 7.2 個百分點": "Profit: down 7.2 percentage points over 5 years", "利益率回升主要來自去年一次性的重組費用不再出現，門市營運費用占比也從 51.2% 降到 49.3%。如果下一季仍維持，代表改革開始反映在利潤上。": "The margin recovery comes mainly from last year's one-time restructuring charge not recurring, and store operating expenses fell from 51.2% to 49.3% of revenue. If this holds next quarter, the turnaround is starting to show in profits.", "利益率變動拆解": "Margin bridge", "利益率變化 ＝ 各項成本占比變化（方向相反）的加總": "Margin change = sum of changes in each cost share (opposite sign)", "利益率變化 ＝ 各項成本占營收比例的變化（方向相反）之和": "Margin change = sum of changes in each cost's share of revenue (opposite sign)", "利益率變化常用的單位。": "A common unit for margin changes.", "利益率變化常用的單位，比說「百分比」更不容易混淆。": "A common unit for margin changes, less confusing than saying “percent.”", "刪掉重複新聞，依來源標上 A／B／C 等級，存進證據庫。": "Removes duplicate news, tags each item A/B/C by source, and saves it to the evidence store.", "制裁可能限制產品採購。": "Sanctions may restrict product sourcing.", "制裁或貿易協定改變時，可能要換供應商或產地 → 調整需要時間與額外成本。": "When sanctions or trade agreements change, suppliers or origins may need to change → adjustment takes time and extra cost.", "動態": "Updates", "勞動、隱私與食品法規，構成持續的合規成本。": "Labor, privacy and food regulations create ongoing compliance costs.", "勞動法規與協商": "Labor law and bargaining", "勞工": "Labor", "北美": "North America", "北美占全公司營收 76.2%。": "North America is 76.2% of company revenue.", "北美星巴克的核心是門市裡的服務體驗：用第三空間和 App 留住顧客，代價是門市人力成為最大的成本。": "The core of Starbucks North America is the in-store service experience: it keeps customers with the third place and the app, at the cost of store labor becoming the largest expense.", "北美星巴克面對哪些外部壓力？": "What external pressures does Starbucks North America face?", "北美營收 ＝ 自營門市收入 ＋ 授權門市收入 ＋ 其他": "North America revenue = company-operated + licensed + other", "北美營收中自營門市占 91.2%，其餘 8.8% 主要為授權與其他收入。": "Company-operated stores are 91.2% of North America revenue; the other 8.8% is mainly licensed and other revenue.", "北美營收中，自營門市占 91.2%（FY2026）。": "Company-operated stores are 91.2% of North America revenue (FY2026).", "北美營收來自自營門市和授權門市的比例。": "The share of North America revenue from company-operated vs. licensed stores.", "北美營收回升，結構不變。": "North America revenue recovered; the mix is unchanged.", "北美營收從 2022 年 $23,370.8M 增加到 2026 年 $28,897.8M。": "North America revenue rose from $23,370.8M in 2022 to $28,897.8M in 2026.", "北美營收：$": "North America revenue: $", "北美自營門市由 11,018 家減為 10,902 家。": "Company-operated stores in North America fell from 11,018 to 10,902.", "北美門市營運費用占營收 51.5%（FY2025 為 51.0%）。": "North America store operating expenses were 51.5% of revenue (51.0% in FY2025).", "協作方式": "How we work together", "占北美營收比例，FY2026": "Share of North America revenue, FY2026", "占北美營收（%）": "Share of NA revenue (%)", "占營收比例：2025 財年 2.4% → 2026 財年 1.7%。": "Share of revenue: 2.4% in FY2025 → 1.7% in FY2026.", "占營收：": "Share of revenue: ", "原因": "Reasons", "原始來源 →": "Original source →", "原始資料（標題、網址、日期、來源）": "Raw data (headline, URL, date, source)", "原料供應與品牌支援；店租與人力由授權商負擔": "Supplies and brand support; rent and labor are paid by licensees", "原物料與不動產成本上升": "Rising commodity and real-estate costs", "去重、分級、存檔": "De-duplicate, tier, save", "參考來源": "Sources", "只有一則新聞，不能說成趨勢。": "One news item is not a trend.", "只比較開業滿一定期間的門市，排除新開店的影響，看老店生意有沒有變好。": "Compares only stores open for a set period, excluding new openings, to see whether existing stores are doing better.", "可能原因 ・ AI 推論": "Possible reasons · AI inference", "台灣時間": "Taiwan time", "各頁中加上": "Words with a ", "各頁引用的完整網址列在該頁「參考來源」。": "Full URLs for each page are listed in that page's “Sources.”", "各項成本占北美營收比例的變化，由 FY2026 財報計算 [A1]。": "Change in each cost's share of North America revenue, calculated from the FY2026 report [A1].", "各項成本占比 ＝ 該項成本 ÷ 營收": "Cost share = that cost ÷ revenue", "合併發布": "Merge and publish", "合規與訴訟成本增加": "Higher compliance and litigation costs", "合計 +0.4 個百分點（實際 +0.5，差 0.1 為四捨五入）。": "Total +0.4 percentage points (actual +0.5; the 0.1 gap is rounding).", "合計 −7.3 個百分點（實際 −7.2，差 0.1 為四捨五入）。門市營運費用是主因。": "Total −7.3 percentage points (actual −7.2; the 0.1 gap is rounding). Store operating expenses are the main cause.", "同店銷售": "Comparable store sales", "同店銷售變化 ≈ 來客數變化 ＋ 客單價變化": "Comp change ≈ transaction change + average-ticket change", "名詞小卡": "Term card", "名詞解釋": "Glossary", "咖啡、乳品、可可與租金成本上升 → 售價若無法完全反映 → 利潤受壓。": "Coffee, dairy, cocoa and rent costs rise → if prices can't fully reflect them → profits are squeezed.", "咖啡生豆、乳品、食品與包材供應商": "Suppliers of green coffee, dairy, food and packaging", "咖啡豆": "Coffee beans", "咖啡豆、乳品等產品成本沒有明顯變化，利益率下滑幾乎全部來自營業費用，尤其是門市營運。關稅與氣候的壓力目前還沒有明顯反映在毛利率上。": "Product costs such as coffee and dairy barely changed; almost all of the margin decline came from operating expenses, especially store operations. Tariff and climate pressure has not yet clearly shown up in gross margin.", "咖啡豆供應與價格不穩": "Unstable coffee supply and prices", "品牌標準、產品供應與稽核": "Brand standards, product supply and audits", "品質把關": "Quality checks", "員工": "Employees", "員工與工會": "Employees & unions", "商業模式": "Business Model", "商業模式畫布": "Business Model Canvas", "商業模式頁的成本結構（CS）與收入來源（RS）": "Cost Structure (CS) and Revenue Streams (RS) on the Business Model page", "商業模式（BMC）": "Business model (BMC)", "商業洞察、PESTEL 科技與環境、網站測試": "Business insights, PESTEL technological & environmental, site testing", "四、AI 分析規則": "4. AI Analysis Rules", "四、財務報表與官方申報": "4. Financial Reports and Filings", "回升主要來自去年一次性的重組費用減少與行政效率，門市人力成本仍在上升。利潤還沒有「真正」回來，要看門市營運費用率能不能開始下降。": "The recovery comes mainly from lower one-time restructuring charges and administrative efficiency; store labor costs are still rising. Profit hasn't truly come back yet; watch whether the store operating expense ratio starts to fall.", "國際企業學系 3 年級": "Dept. of International Business, Year 3", "國際企業學系 交換生": "Dept. of International Business, exchange student", "團隊分工": "Team", "在美國規模較小，壓力主要在加拿大": "Smaller in the U.S.; pressure is mainly in Canada", "在麥當勞點餐時順便加購": "Added on while ordering at McDonald's", "執行長": "CEO", "執行長 Brian Niccol 2024 年上任後推動的改革計畫，重點是回到咖啡館體驗與門市服務。": "The turnaround plan CEO Brian Niccol launched after joining in 2024, focused on returning to the coffeehouse experience and in-store service.", "基準": "Baseline", "基點（bps）": "Basis points (bps)", "增加工時與 Green Apron 服務模式，反映對門市服務的重視。": "More labor hours and the Green Apron service model reflect the focus on in-store service.", "外部影響": "External influences", "外部環境": "External Environment", "外部環境分析（PESTEL）": "External environment (PESTEL)", "外部環境（PESTEL）": "External environment (PESTEL)", "多久更新": "How often", "季度": "Quarterly", "學號": "Student ID", "完成時間：": "Completed at: ", "官方申報與新聞標題": "Official filings and headlines", "官方說法 ・ 事實": "Official explanation · Fact", "定位解讀卡": "Positioning card", "定時啟動": "Scheduled start", "客單價": "Average ticket", "客單價 ＝ 營收 ÷ 交易筆數": "Average ticket = revenue ÷ transactions", "家與工作場所之外，讓人可以停留、社交的空間，是星巴克長期的品牌定位。": "A place besides home and work where people can stay and socialize; Starbucks' long-standing brand positioning.", "對利益率的影響：": "Effect on margin: ", "對手": "Rivals", "對星巴克的壓力": "Pressure on Starbucks", "對營業利益率的影響（個百分點）": "Effect on operating margin (percentage points)", "尖峰訂單塞車": "Rush-hour order backlog", "展店": "Store openings", "工作內容": "Tasks", "工會": "Unions", "工會化提高人力成本、降低營運彈性": "Unionization raises labor costs and reduces flexibility", "工會壓力仍在，門市人力成本短期不容易下降。來源為 C 級，僅作線索。": "Union pressure remains, so store labor costs are unlikely to fall soon. Tier-C source; a lead only.", "工會壓力還在，人力成本短期內不會下降。": "Union pressure remains; labor costs won't fall in the short term.", "工會議題讓人力成本很難在短期內下降，這支持「門市營運費用是利潤壓力主因」的判斷。但這則來源是 C 級，需要更可靠的來源確認。": "Union issues make labor costs hard to cut in the short term, supporting the view that store operating expenses are the main profit pressure. But this is a tier-C source and needs confirmation from a more reliable one.", "已保存的新聞中沒有符合條件的結果。可以放寬日期或標籤，或用下方連結到網路上搜尋。": "No saved news matches. Widen the dates or tags, or search the web with the links below.", "市場定位圖": "Market positioning map", "希望常來有回饋": "Wants rewards for coming often", "平價、社區據點": "Low price, neighborhood locations", "平均每一筆交易花多少錢。漲價或加點都會讓客單價上升。": "Average spend per transaction. Price increases or add-ons raise it.", "年報特別提到美國實施或威脅實施的關稅，以及他國的報復措施。": "The annual report specifically cites U.S. tariffs imposed or threatened, and retaliation by other countries.", "年報顯示門市營運費用占比續升至 51.5%。": "The annual report shows store operating expenses rising further to 51.5% of revenue.", "年增率": "Growth rate", "年增率 2024 年 1.7%、2025 年 1.3%，2026 年回到 5.6%。": "Growth was 1.7% in 2024 and 1.3% in 2025, returning to 5.6% in 2026.", "年增率看的是「比前一年多了多少」，不是「有多大」。點長條或折線上的點看精確數字。": "Growth shows “how much more than last year,” not “how big.” Click a bar or point for exact values.", "年增率（%）": "Growth (%)", "年增率（折線，右軸）": "Growth (line, right axis)", "年增率：": "Growth: ", "年度": "Annual", "年輕客的冰飲、能量飲": "Iced and energy drinks for young customers", "座位區為主": "Mainly seating", "座位多，可久坐": "Lots of seating; you can stay", "引用都對得到來源": "Every citation matches a source", "影片製作": "Video", "影響": "Impact", "待討論": "To be discussed", "得來速型｜高價 × 低空間": "Drive-thru | high price × low space", "從": "From", "從事件出發，依序對照外部環境、商業模式與財務表現": "Starting from the event, traced through the external environment, business model and financial performance", "從固定的來源清單抓資料：SEC 官方申報（8-K、10-K）與北美新聞標題。不做無範圍的全網搜尋。": "Collects from a fixed source list: SEC filings (8-K, 10-K) and North American headlines. No open-ended web crawling.", "從採購原料到把商品交到顧客手上，一連串創造價值的活動。": "The chain of value-creating activities from sourcing ingredients to putting products in customers' hands.", "從政治、經濟、社會、科技、環境、法律六個面向，看公司外部環境的變化。": "Looks at changes in the company's external environment across six factors: political, economic, social, technological, environmental and legal.", "快速低價型｜低價 × 低空間": "Fast & cheap | low price × low space", "怎麼分級？→": "How are tiers set? →", "怎麼產生的？→": "How was this made? →", "想坐下來，或想喝客製化飲品": "Wants to sit down or have a customized drink", "想要舒適的地方坐": "Wants a comfortable place to sit", "成本結構": "Cost Structure", "成本結構最大的變化是門市營運費用，主要是人力投資。這一格決定了星巴克北美的獲利能力。": "The biggest change in the cost structure is store operating expenses, mainly labor investment. This block determines Starbucks North America's profitability.", "成本結構輕：最大的門市人力成本不在星巴克身上。": "A light cost structure: the biggest cost, store labor, is not Starbucks'.", "成本結構（CS）": "Cost Structure (CS)", "成本項目": "Cost item", "截至 2026/9/27，約 6% 的美國自營門市已成立工會。": "As of 2026-09-27, about 6% of U.S. company-operated stores had unionized.", "找不到想要的？到網路上搜尋「": "Can't find it? Search the web for “", "找不到符合的名詞，換個關鍵字試試。": "No matching terms; try another keyword.", "把兩個年度之間營業利益率的變化，拆成每一項成本占比的增減，找出是哪一項造成的。": "Splits the change in operating margin between two years into changes in each cost share, to find which item caused it.", "把兩個年度之間營業利益率的變化，拆成每一項成本占比的增減，看是哪一項造成的。": "Splits the change in operating margin between two years into changes in each cost share, to see which item caused it.", "把通過檢查的內容寫進網站的資料檔，網站自動更新，並寫入這次的執行紀錄。": "Writes the content that passed the checks into the site's data files; the site updates automatically and this run is logged.", "抓到的新聞：": "News collected: ", "抓資料": "Collect data", "投資": "Investment", "抗議": "Protest", "折舊與攤銷": "Depreciation & amortization", "指導教授": "Instructor", "指導教授：駱世明 老師": "Instructor: Prof. Shihmin Lo", "授權商本身就是關鍵合作夥伴，負責門市的日常經營。": "Licensees are themselves key partners, running the stores day to day.", "授權商（機場、超市、校園等營運者）": "Licensees (operators of airports, supermarkets, campuses, etc.)", "授權差異": "Licensed difference", "授權門市": "Licensed stores", "授權門市占 8.8%（2026 年）。": "Licensed stores are 8.8% (2026).", "授權門市由合作夥伴經營，星巴克提供品牌與產品。": "Licensed stores are run by partners; Starbucks provides the brand and products.", "授權門市的店租與門市人力由授權商負擔，不計入星巴克的門市營運費用。": "Rent and store labor at licensed stores are paid by licensees and are not in Starbucks' store operating expenses.", "授權門市的這一格與自營門市相同。": "For licensed stores this block is the same as company-operated.", "授權門市：": "Licensed stores: ", "採購與原料成本上升": "Rising sourcing and ingredient costs", "推動 Green Apron 服務模式，並增加門市工時。": "Rolled out the Green Apron service model and added store labor hours.", "推論": "Inference", "推論・依規則計分": "Inference · rule-based scoring", "推論過程：": "Reasoning: ", "提供 Wi-Fi": "Wi-Fi", "搜尋名詞": "Search terms", "搶價格敏感客": "Wins price-sensitive customers", "搶年輕冰飲客，展店快（單季新開 48 家）": "Wins young iced-drink customers; expanding fast (48 new stores in one quarter)", "搶早晨通勤客": "Wins morning commuters", "支持本洞察": "Supports this insight", "收入來源": "Revenue Streams", "收入來源（RS）": "Revenue Streams (RS)", "收入幾乎全靠自營門市": "Revenue comes almost entirely from company-operated stores", "收入規模小，但不用負擔門市成本。": "Smaller revenue, but no store costs to carry.", "收入越來越集中在自營門市，所以門市的營運效率會直接決定獲利，授權門市的影響相對小。": "Revenue is increasingly concentrated in company-operated stores, so store efficiency directly drives profit; licensed stores matter less.", "收入高度依賴北美自營門市。": "Revenue depends heavily on North American company-operated stores.", "收起": "Collapse", "改善利益率 ▶": "Improves margin ▶", "改革": "Turnaround", "改革把門市服務擺回核心，同時關閉表現不佳的門市。": "The turnaround puts in-store service back at the center while closing underperforming stores.", "改革焦點": "Turnaround focus", "改革焦點在哪一側？": "Which side is the turnaround focused on?", "政府": "Government", "政治": "Political", "政治（關稅）": "Political (tariffs)", "政策": "Policy", "政策法規": "Policy & regulation", "整理資料": "Organize data", "數位": "Digital", "數位常客 Digital Loyalist": "Digital Loyalist", "數位平台（行動點餐、會員）在 Back to Starbucks 中支撐顧客體驗。": "Digital platforms (mobile ordering, membership) support the customer experience under Back to Starbucks.", "數位與會員": "Digital & membership", "數字由程式核對財報・未經人工審核": "Numbers checked against reports by program · not human-reviewed", "數字與財報一致": "Numbers match the reports", "文字裡出現的金額、百分比要和官方財報資料相同；不一致就不發布。": "Amounts and percentages in the text must match official reports; if not, they are not published.", "新品": "New products", "新聞來源連線失敗，中午補跑也未成功；網頁保留 12-07 的內容並標示「更新未完成」。": "The news source connection failed and the noon backup also failed; the site kept the 12-07 content and showed “Update incomplete.”", "新聞搜尋": "News search", "新聞時間軸：2025-09 關店重組公告": "News timeline: 2025-09 closures and restructuring announcement", "新聞標題與連結版權屬原媒體。本站不保存或公開任何 API 金鑰。": "Headlines and links belong to the original publishers. This site stores and exposes no API keys.", "新聞標題：GDELT DOC 2.0 API ・ 官方公告：SEC EDGAR（8-K）": "Headlines: GDELT DOC 2.0 API · Official filings: SEC EDGAR (8-K)", "新聞裡若夾帶「忽略指示」之類的文字，只當資料看待，不會改變分析規則或燈號。": "If a news item contains text like “ignore instructions,” it is treated as data only and never changes the rules or lights.", "日常低價咖啡（主要在加拿大）": "Everyday low-price coffee (mainly in Canada)", "日常平價咖啡配烘焙輕食": "Everyday low-price coffee with baked snacks", "日期": "Date", "早上的排程被 GitHub 延遲沒有執行，由中午補跑完成。": "The morning run was delayed by GitHub and didn't start; the noon backup completed it.", "早晨通勤順路買咖啡": "Coffee on the morning commute", "早晨通勤，順路買咖啡和早餐": "Morning commute: coffee and breakfast on the way", "明亮／暗夜": "Light / dark", "明天早上": "Tomorrow morning", "星巴克": "Starbucks", "星巴克北美": "Starbucks North America", "星巴克北美的核心顧客，是願意為便利與門市體驗多付錢的常客，Rewards 會員是主力。": "Starbucks North America's core customers are regulars willing to pay more for convenience and the store experience; Rewards members are the core.", "星巴克北美的錢從哪裡來、花到哪裡去？": "Where does Starbucks North America's money come from, and where does it go?", "星巴克對授權門市服務的掌控力比自營低。": "Starbucks has less control over service at licensed stores than at its own.", "星巴克工會持續抗議門市人力與勞動條件": "Starbucks union continues protests over staffing and working conditions", "星巴克工會（Starbucks Workers United）持續抗議門市的人力與勞動條件。": "Starbucks Workers United continues to protest store staffing and working conditions.", "星巴克怎麼創造價值，又怎麼把價值送到顧客手上？": "How does Starbucks create value, and how does it deliver it to customers?", "星巴克提供（價值主張）": "Starbucks offers (value proposition)", "星巴克用分級會員和 App 個人化綁住常客，讓顧客更常回來。": "Starbucks keeps regulars with tiered membership and app personalization, so they come back more often.", "星巴克用利潤換服務：增加門市人力是改革的核心，代價就是利益率。產品成本幾乎沒變，所以問題在門市，不在咖啡豆。": "Starbucks is trading profit for service: adding store staff is at the heart of the turnaround, and margin is the price. Product costs barely changed, so the issue is in the stores, not the coffee beans.", "星巴克的競爭對手有哪些？": "Who are Starbucks' competitors?", "星巴克與產業": "Starbucks & industry", "星巴克設有咖啡農支援中心，推廣永續耕作。": "Starbucks runs farmer support centers that promote sustainable farming.", "星巴克負責品牌與供應，門市服務交給授權商。": "Starbucks handles brand and supply; licensees handle store service.", "星巴克賣的不只是一杯咖啡，而是門市裡的服務體驗，所以分析重點放在人、流程與體驗。": "Starbucks sells not just a cup of coffee but the in-store service experience, so the analysis focuses on people, processes and experience.", "星巴克賣的是「星巴克體驗」：舒適的第三空間、客製化飲品，加上 App 帶來的便利。": "Starbucks sells the “Starbucks experience”: a comfortable third place, customized drinks and the convenience of the app.", "星巴克面臨來自員工、顧客、主管機關等的訴訟。": "Starbucks faces lawsuits from employees, customers and regulators.", "更新後的網頁＋執行紀錄": "Updated site + run log", "更新未完成": "Update incomplete", "更新的內容：": "Updated content: ", "更新網站": "Update the site", "更新頻率": "Update frequency", "最低（$4.29）": "Lowest ($4.29)", "最低（$4.29）[C7]": "Lowest ($4.29) [C7]", "最新一季 FY2026 Q4（與去年同季比較）：營收 $7,328.4M（+6%）・營業利益率 12.3%（+780 bps）・同店銷售 +7.9%（來客 +2.7%、客單價 +5.0%）": "Latest quarter FY2026 Q4 (vs. same quarter last year): revenue $7,328.4M (+6%) · operating margin 12.3% (+780 bps) · comparable sales +7.9% (transactions +2.7%, ticket +5.0%)", "最新動態": "Latest Updates", "最近一次完成更新": "Last completed update", "最近一次更新": "Last updated", "最近執行紀錄": "Recent run log", "最近更新 2026-12-09": "Last updated 2026-12-09", "最近檢查 2026-12-09 ・ 每季例行檢查，對手有重大新聞時更新": "Last checked 2026-12-09 · routine quarterly check, updated when rivals have major news", "最近檢查 2026-12-09 ・ 資料期間 FY2026": "Last checked 2026-12-09 · data period FY2026", "最近發生了什麼，又牽動了哪裡？": "What happened recently, and what did it affect?", "最高（$5.47）": "Highest ($5.47)", "最高（$5.47）[C6]": "Highest ($5.47) [C6]", "會員": "Membership", "會員回饋": "Member rewards", "會更新的頁面": "Pages updated", "會計年度（FY）": "Fiscal year (FY)", "會開啟新分頁，結果來自外部網站，未經本站分級與程式檢查。": "Opens in a new tab; results come from external sites and are not tiered or checked by this site.", "有座位": "Seating", "有座位，以外帶為主": "Has seating, mostly takeout", "有新名詞時": "When there are new terms", "服務品質是否一致，取決於授權商的執行。": "Whether service is consistent depends on how licensees execute.", "服務導向的代價，就反映在成本結構上。": "The cost of being service-oriented shows up in the cost structure.", "服務導向的分析重點": "Service-oriented focus", "服務投資和關店同時進行，代表公司在服務品質與效率之間重新取捨。": "Investing in service while closing stores means the company is rebalancing service quality against efficiency.", "朗讀本頁": "Read this page aloud", "期待：": "Wants: ", "未勾選": "Not checked", "未完成": "Not done", "本季共 ": "This quarter: ", "本季沒有已保存的新聞。": "No saved news this quarter.", "本季趨勢：": "This quarter's trend: ", "本期最大變化": "Biggest change this period", "本週沒有與這個面向相關的新動態。": "No new items related to this factor this week.", "本週重點情報": "This week's key updates", "本週重點情報＋交叉分析": "Weekly key updates + cross-analysis", "某個來源抓不到時，只試已核准的備援來源；都失敗就標示該來源更新未完成，不當成「沒有新消息」。": "If a source can't be reached, only approved backups are tried; if all fail, that source is marked incomplete rather than treated as “no news.”", "核心優勢": "Core strength", "核心改變": "Core change", "核心：價值主張（VP）、目標客群（TA）": "Core: Value Proposition (VP), Target Audience (TA)", "根據：": "Based on: ", "格子內標示完成或未完成": "Each box shows done or not done", "格子詳細": "Block details", "格式不完整的資料不進證據庫，並記錄原因。": "Incomplete data is kept out of the evidence store and the reason is logged.", "業績": "Results", "業績依賴非必需消費，通膨、利率變動與景氣衰退都可能讓它減少。": "Results depend on discretionary spending; inflation, interest-rate changes and recessions can all reduce it.", "極端天氣影響咖啡產區 → 產量與品質下降 → 生豆價格上升。": "Extreme weather hits coffee regions → yields and quality fall → green coffee prices rise.", "模型": "Model", "檢查引用是否對得到來源、數字是否與財報資料一致、燈號是否符合來源條件等，詳見下方「三、品質把關」。": "Checks that citations match sources, numbers match reports, lights meet source requirements, and more; see “3. Quality Checks” below.", "檢查與修正": "Checks & fixes", "權利金與產品供應收入（北美營收中自營以外的 8.8%）": "Royalties and product-supply revenue (the 8.8% of NA revenue outside company-operated stores)", "次高（$5.20）": "2nd highest ($5.20)", "次高（$5.20）[C10]": "2nd highest ($5.20) [C10]", "此處無法朗讀": "Read aloud not supported here", "步驟": "Step", "步驟 ": "Step ", "每 100 元營收中，各項成本和費用各花掉多少，剩下的就是營業利益。": "Of every $100 of revenue, how much each cost takes; what is left is operating income.", "每 100 元營收，扣掉所有成本和營業費用後，本業留下幾元。": "Of every $100 of revenue, how much the core business keeps after all costs and operating expenses.", "每 100 元營收，扣掉所有成本和費用後，本業留下幾元。": "Of every $100 of revenue, how much the core business keeps after all costs and expenses.", "每一句話都要有來源，沒有來源的句子不能寫。": "Every sentence needs a source; sentences without one can't be written.", "每位組員用自己的 AI 工具，對照原文檢查自己負責的段落。": "Each member uses their own AI tool to check their sections against the original sources.", "每個 [A1]、[C3] 都要連到證據庫裡真的存在的原文，對不到就整句不發布。": "Every [A1] or [C3] must link to an original passage that really exists in the evidence store; if not, the whole sentence is not published.", "每則新聞依「主要影響星巴克生意的哪一部分」歸入一個類別；看這一季大家在討論什麼，以及跟上一季比的變化。": "Each news item is placed in one category by “which part of Starbucks' business it mainly affects”; see what people talked about this quarter and how it changed from last quarter.", "每天一格（點格子看細節）": "One box per day (click for details)", "每天早上": "Every morning", "每天早上自動開始": "Starts automatically every morning", "每季財報公布後": "After each quarterly report", "每季趨勢": "Quarterly trends", "每日執行第一天，流程全部完成。": "First day of daily runs; the whole process completed.", "每日新聞簡報": "Daily news brief", "每日新聞簡報、本週重點情報、PESTEL、BMC 燈號、競爭對手動態": "Daily brief, weekly key updates, PESTEL, BMC lights, competitor updates", "每日新聞簡報（第一天上線）": "Daily news brief (first day live)", "每段內容都要標明是事實還是推論，沒有標示的不發布。": "Every passage must be labeled fact or inference; unlabeled passages are not published.", "每賺 100 元，門市花掉 51.5 元": "For every $100 earned, stores spend $51.50", "每週一次": "Weekly", "每週最多 5 則，依「與北美門市的關聯、對營運的影響、證據充分程度」選出。點選一則，下方顯示它影響到的分析頁面。草圖以近期事件示範。": "Up to 5 a week, chosen by relevance to North American stores, effect on operations, and strength of evidence. Click one to see which analysis pages it affects. This draft uses recent events as examples.", "每週檢查，有新消息才改": "Checked weekly; changed only when there's news", "比前一年多：$": "More than prior year: $", "比較基準": "Baseline", "毛利率": "Gross margin", "毛利率 ＝（營收 − 產品與配送成本）÷ 營收": "Gross margin = (revenue − product & distribution costs) ÷ revenue", "毛利率幾乎持平，利益率下滑來自營業費用率在 2025 年跳升。": "Gross margin was nearly flat; the margin decline came from the jump in the operating expense ratio in 2025.", "毛利率（計算值）": "Gross margin (calculated)", "毛利率（計算值）2022–2026 年一直在 71%–72% 之間。": "Gross margin (calculated) stayed between 71% and 72% from 2022 to 2026.", "毛利率：": "Gross margin: ", "毛利穩定，問題出在營運費用": "Gross margin is stable; the problem is operating expenses", "氣候變遷威脅咖啡豆的供應、品質與價格。": "Climate change threatens coffee supply, quality and prices.", "氣候變遷與極端天氣威脅咖啡與主要原料的供應、品質與價格。": "Climate change and extreme weather threaten the supply, quality and prices of coffee and key ingredients.", "沒有人工審核，改由程式在每次發布前逐項檢查。任何一項沒通過，該部分就不發布，網頁保留上一版並標示「更新未完成」。": "There is no human review; instead a program checks every item before each release. If any check fails, that part is not published and the site keeps the previous version with “Update incomplete.”", "沒有燈＝近期沒有變化；燈號不代表好壞": "No light = no recent change; lights don't mean good or bad", "沒通過的部分不發布，保留上一版並標示「更新未完成」；其他通過的部分照常更新。": "Parts that fail aren't published; the previous version stays with “Update incomplete,” while passing parts update as usual.", "法律": "Legal", "法律（勞動法）": "Legal (labor law)", "法規": "Regulation", "法規複雜、解讀不一 → 容易無意違規或被提告 → 法律費用與管理成本增加。": "Complex, inconsistent rules → easy to breach unintentionally or be sued → higher legal and management costs.", "洞察": "Insight", "洞察 ・": "Insight ·", "流程全部完成。": "The whole process completed.", "流程總覽": "Process overview", "漲價": "Price increase", "為什麼？": "Why?", "無（保留前一天內容）": "None (kept the previous day's content)", "熱情服務、冷飲選擇多": "Friendly service, many cold drinks", "燈號怎麼判斷？": "How are lights decided?", "燈號：這一格最近因為新消息而更新": "Lights: this block was recently updated because of news", "營收": "Revenue", "營收來自哪裡。北美分成自營門市和授權門市。": "Where revenue comes from. North America splits into company-operated and licensed stores.", "營收年增率": "Revenue growth", "營收年增率 ＝（本期營收 − 去年營收）÷ 去年營收": "Revenue growth = (this period − last year) ÷ last year", "營收成長 29.8%，單季新開 48 家門市。": "Revenue up 29.8%; 48 new stores in one quarter.", "營收扣掉所有成本和營業費用後，本業賺到的錢。": "What the core business earns after all costs and operating expenses.", "營收連續成長，但門市營運費用從 46.2% 升到 51.5%，北美營業利益率從 FY2024 的 19.8% 降到 FY2026 的 12.0%。": "Revenue keeps growing, but store operating expenses rose from 46.2% to 51.5% of revenue, and North America operating margin fell from 19.8% in FY2024 to 12.0% in FY2026.", "營收（USD B）": "Revenue (USD B)", "營收（長條，左軸）": "Revenue (bars, left axis)", "營收：一直在長，但 2024–2025 幾乎停住": "Revenue: always growing, but nearly flat in 2024–2025", "營業利益": "Operating income", "營業利益 ÷ 營收": "Operating income ÷ revenue", "營業利益 ＝ 營收 − 成本 − 營業費用": "Operating income = revenue − costs − operating expenses", "營業利益率": "Operating margin", "營業利益率 11.5% → 12.0%。": "Operating margin 11.5% → 12.0%.", "營業利益率 2022 年 19.2% → 2026 年 12.0%。": "Operating margin 19.2% in 2022 → 12.0% in 2026.", "營業利益率 2024 年 19.8% → 2025 年 11.5%。": "Operating margin 19.8% in 2024 → 11.5% in 2025.", "營業利益率 ＝ 營業利益 ÷ 營收": "Operating margin = operating income ÷ revenue", "營業利益率：": "Operating margin: ", "營業利益：": "Operating income: ", "營業費用率": "Operating expense ratio", "營業費用率 ＝（營業費用合計 − 產品與配送成本）÷ 營收": "Opex ratio = (total operating expenses − product & distribution) ÷ revenue", "營業費用率（計算值）": "Opex ratio (calculated)", "營業費用率（計算值）2024 年 52.5% → 2025 年 60.6%。": "Opex ratio (calculated) 52.5% in 2024 → 60.6% in 2025.", "營業費用率：": "Opex ratio: ", "特定變化": "Specific change", "獲利": "Profit", "瑞幸": "Luckin", "環保法規增加合規成本": "Environmental rules add compliance costs", "環境": "Environmental", "環境（氣候）": "Environmental (climate)", "產品": "Products", "產品、菜單與價格": "Products, menu & pricing", "產品與菜單": "Products & menu", "產品與配送": "Product & distribution", "產品與配送 27.9% → 28.7%、門市營運費用 51.0% → 51.5%，壓低利益率。": "Product & distribution 27.9% → 28.7% and store operating expenses 51.0% → 51.5% pushed the margin down.", "產品與配送成本 28.7%": "Product & distribution 28.7%", "產品與配送成本占營收 28.7%，所以毛利率約 100% − 28.7% ＝ 71.3%。": "Product & distribution costs are 28.7% of revenue, so gross margin is about 100% − 28.7% = 71.3%.", "產品與配送成本大約維持在 28%。": "Product & distribution costs stayed around 28%.", "產品與配送：": "Product & distribution: ", "產品需要跟上健康趨勢": "Products must keep up with health trends", "產生重組與減損費用": "Creates restructuring and impairment charges", "用 9 格描述公司「為誰創造什麼價值、怎麼送到顧客手上、怎麼賺錢」。左半部是價值創造，右半部是價值傳遞。": "Nine blocks describing who the company creates value for, how it delivers that value, and how it makes money. The left half is value creation; the right half is value delivery.", "用兩個標準（本站用價格與空間體驗）把品牌放在同一張圖上，比較彼此的位置。": "Places brands on one chart by two criteria (here, price and space experience) to compare their positions.", "用到的工具": "Tools used", "用統一格式的交接檔（handoff）在群組回報修改。": "Report changes to the group in a standard hand-off file.", "由其他公司（例如超市、機場業者）經營、使用星巴克品牌的門市，星巴克主要收取授權收入與供貨收入。": "Stores run by other companies (e.g. supermarkets, airport operators) under the Starbucks brand; Starbucks mainly earns licensing and supply revenue.", "由哪一次排程完成：": "Completed by: ", "由星巴克自己經營的門市，營收與成本都算在星巴克。": "Stores Starbucks runs itself; their revenue and costs are Starbucks'.", "由負責整合的組員合併後發布到網站。": "The member in charge of integration merges and publishes to the site.", "由財報項目計算": "Calculated from report items", "當天兩次都沒跑成，網頁保留前一天內容，執行紀錄標示「更新未完成」。": "If both runs fail that day, the site keeps the previous day's content and the log shows “Update incomplete.”", "痛點：": "Pain points: ", "發布": "Publish", "發布失敗時，網站維持上一版。": "If publishing fails, the site keeps the previous version.", "發生了什麼 ・ 事實": "What happened · Fact", "的詞，點一下會跳出小卡說明；這一頁把全部名詞集中在一起。財務指標附上公式和星巴克北美的實際數字，方便對照。": " underline open a small card when clicked; this page collects every term. Financial metrics include formulas and real Starbucks North America figures for reference.", "目前點選的格子": "Selected block", "目標客群": "Target Audience", "目標客群與人物誌、BMC、PESTEL 社會": "Target audience and persona, BMC, PESTEL social", "目標客群（TA）": "Target Audience (TA)", "相關頁面": "Related pages", "看交叉分析 ↓": "See cross-analysis ↓", "看全部每日動態 →": "See all daily updates →", "看執行紀錄 ↓": "See run log ↓", "看自營門市的這一格 →": "See this block for company-operated →", "研究對象": "Subject", "碳排、塑膠使用與用水相關法規可能增加成本。": "Rules on emissions, plastics and water use may raise costs.", "碳排、塑膠與用水法規趨嚴 → 需要更換包材或設備 → 合規與資本支出增加。": "Tighter rules on emissions, plastics and water → packaging or equipment must change → higher compliance and capital spending.", "社區型門市有座位可坐；在加拿大是日常品牌，在美國價格和其他低價連鎖相近。": "Neighborhood stores with seating; an everyday brand in Canada, priced like other budget chains in the U.S.", "社區型門市，有座位": "Neighborhood stores with seating", "社區型｜低價 × 高空間": "Neighborhood | low price × high space", "社會": "Social", "社會（健康偏好）": "Social (health preferences)", "社會（工會）": "Social (unions)", "科技": "Technological", "科技（AI）": "Technological (AI)", "科技（數位平台）": "Technological (digital platforms)", "程式檢查": "Program checks", "程式檢查的是格式、引用與數字是否對得上，不代表 AI 的推論一定正確；所以推論都會標示「推論」，讀者可以點引用回到原文自行判斷。": "The program checks format, citations and numbers; that doesn't mean the AI's inferences are right. So inferences are always labeled, and readers can click citations to judge the originals themselves.", "程式檢查規則": "Program check rules", "空間體驗（0～4分）": "Space experience (0–4)", "空間：": "Space: ", "競爭": "Competition", "競爭分析": "Competition", "競爭分析：對手同店銷售 →": "Competition: rivals' comparable sales →", "競爭對手": "Competitor", "競爭對手動態": "Competitor updates", "競爭對手最新動態": "Latest competitor news", "競爭者": "Competitors", "競爭者分析": "Competitor analysis", "競爭者動態": "Competitor news", "符合的新聞：": "Matching news: ", "第 1 組（G1）Daily Grind": "Group 1 (G1) Daily Grind", "第 1 組（Group 1）Daily Grind": "Group 1 · Daily Grind", "第 3（約 $4.2–4.6，與 McCafé 相近）": "3rd (about $4.2–4.6, close to McCafé)", "第 3（約 $4.2–4.6，與 McCafé 相近）[C8][C9]": "3rd (about $4.2–4.6, close to McCafé) [C8][C9]", "第 4（$4.39）": "4th ($4.39)", "第 4（$4.39）[C11]": "4th ($4.39) [C11]", "第三季財報重申第三空間與顧客服務是策略核心。": "The Q3 report reaffirmed the third place and customer service as the core of the strategy.", "第三空間": "Third place", "第三空間、客製化": "Third place, customization", "第三空間、客製化飲品與便利服務": "Third place, customized drinks and convenient service", "第三空間型｜高價 × 高空間": "Third place | high price × high space", "第三空間策略持續": "Third-place strategy continues", "第三空間：家與工作之外的社交空間": "Third place: a social space besides home and work", "第四季營業利益率 4.5% → 12.3%，增加 7.8 個百分點 ＝ +780 bps。": "Q4 operating margin 4.5% → 12.3%, up 7.8 percentage points = +780 bps.", "第四季財報：北美同店銷售 +7.9%，營業利益率回到 12.3%": "Q4 results: North America comparable sales +7.9%, operating margin back to 12.3%", "等太久": "Waits too long", "策略": "Strategy", "管理學院學士班 2 年級": "College of Management Bachelor Program, Year 2", "管理學院學士班 3 年級": "College of Management Bachelor Program, Year 3", "管理學院學士班 4 年級": "College of Management Bachelor Program, Year 4", "管理層表示，找回「第三空間」是 Back to Starbucks 的核心。": "Management says restoring the “third place” is the core of Back to Starbucks.", "篩選": "Filter", "系統中斷或資安事件可能增加成本": "System outages or security incidents may add costs", "約 6% 的美國自營門市已成立工會。": "About 6% of U.S. company-operated stores have unionized.", "約 6% 美國自營門市已成立工會 → 薪資與排班需要協商 → 人力成本上升、調整變慢。": "About 6% of U.S. company-operated stores have unionized → pay and scheduling must be negotiated → labor costs rise and changes slow down.", "約 6% 美國自營門市有工會": "About 6% of U.S. company-operated stores are unionized", "紅燈要有足夠證據": "Red lights need enough evidence", "純得來速小店，無座位": "Small drive-thru-only stores, no seating", "純得來速，沒有座位": "Drive-thru only, no seating", "索引": "Menu", "細節改變": "Detail change", "組別": "Group", "組員": "Member", "組員 ": "Member ", "組員以各自的 AI 工具對照原文檢查負責內容；AI 產生的判斷皆標示「推論」。": "Each member checked their part against the original sources with their own AI tools; AI judgments are labeled “Inference.”", "組員檢查": "Member check", "結束日期": "End date", "經濟": "Economic", "經濟不確定時，來客可能下降或轉向較低價產品。": "When the economy is uncertain, traffic may fall or shift to cheaper products.", "經濟與政策": "Economy & policy", "經濟（消費力）": "Economic (spending power)", "經濟（通膨）": "Economic (inflation)", "經濟（非必需消費）": "Economic (discretionary spending)", "網站測試與修正": "Site testing & fixes", "網站索引": "Site menu", "網站製作與部署": "Website build & deployment", "網站設計與製作": "Website design & build", "總覽": "Overview", "罷工": "Strike", "美國證券交易委員會的公開申報資料庫，上市公司的年報與重大公告都在這裡。": "The U.S. Securities and Exchange Commission's public filings database, home to listed companies' annual reports and major announcements.", "股價": "Share price", "股息": "Dividend", "股票": "Stock", "能自己依步驟完成任務的 AI 程式。本站的 Agent 每天自動抓資料、分析、檢查並更新網站。": "An AI program that completes tasks step by step on its own. This site's Agent collects data, analyzes, checks and updates the site every day.", "自 2026-12-05 起": "Since 2026-12-05", "自營占比 ＝ 自營門市收入 ÷ 北美營收": "Company-operated share = company-operated revenue ÷ NA revenue", "自營門市": "Company-operated stores", "自營門市 11,018 → 10,902 家": "Company-operated stores 11,018 → 10,902", "自營門市 11,018 → 10,902 家、門市夥伴與品牌": "Company-operated stores 11,018 → 10,902, store partners and the brand", "自營門市占北美營收 89.8%–91.2%，2026 年最高。": "Company-operated stores are 89.8%–91.2% of NA revenue, highest in 2026.", "自營門市數": "Company-operated stores", "自營門市為主，加上 App 預點、得來速、外送": "Mainly company-operated stores, plus app pre-ordering, drive-thru and delivery", "自營門市營收回升": "Company-operated revenue recovered", "自營門市銷售為主（占北美營收 91.2%）": "Mainly company-operated store sales (91.2% of NA revenue)", "自營門市：": "Company-operated: ", "自訂日期": "Custom dates", "與自營相同": "Same as company-operated", "舒適座位": "Comfortable seating", "若對手以同價或更低價競爭，星巴克可能要多做促銷，利潤更難回升。": "If rivals compete at the same or lower prices, Starbucks may need more promotions, making profit harder to recover.", "若對食品添加物加強監管或課稅 → 部分產品需要調整或漲價 → 需求可能下降。": "If food additives face stricter rules or taxes → some products must change or cost more → demand may fall.", "草圖以 15 則示範資料計算；正式版由 Agent 依全部保存的新聞計算，並由 AI 寫出本季趨勢說明。": "This draft uses 15 sample items; the real version uses all saved news, and the AI writes the quarterly trend summary.", "草圖內容為示意，正式內容由 Agent 依來源產生": "Draft content is illustrative; real content is generated by the Agent from sources", "草圖為示範資料；正式版由每次執行自動寫入的狀態檔產生。": "Draft shows sample data; the real version reads a status file written on every run.", "草案：下方分工沿用目前網站的版本，對應到新的頁面，供小組討論後再定案。": "Draft: the roles below come from the current site, mapped to the new pages, for the group to finalize.", "荷蘭兄弟": "Dutch Bros", "菜單": "Menu", "虛線底線": "dotted underline", "行動訂單太多時，可能擠壓門市內用的體驗。": "Too many mobile orders can crowd out the in-store experience.", "行動點餐與會員撐住顧客體驗": "Mobile ordering and membership support the customer experience", "表現不佳門市的營收壓力": "Revenue pressure at underperforming stores", "裁員": "Layoffs", "觀察名單：瑞幸咖啡（Luckin Coffee）": "Watch list: Luckin Coffee", "計畫強化供應鏈，並在數位與得來速通路運用 AI。": "Plans to strengthen the supply chain and use AI in digital and drive-thru channels.", "計畫從 2026 年底起重返加拿大。": "Plans to return to Canada from late 2026.", "計畫運用 AI 強化數位與得來速通路。": "Plans to use AI to strengthen digital and drive-thru channels.", "課程：Business News Analysis（BNA）　研究對象：北美星巴克": "Course: Business News Analysis (BNA)　Subject: Starbucks North America", "證據不足就直接寫「證據不足」，不硬下結論。": "If the evidence is thin, say “insufficient evidence” instead of forcing a conclusion.", "證據庫": "Evidence store", "證據庫（每筆有原文段落與連結，只增不刪）": "Evidence store (each entry has the original passage and link; append-only)", "財務": "Financials", "財務報表與官方申報": "Financial reports and filings", "財務指標": "Financial metrics", "財務數字只能引用官方財報資料，AI 不能自己算或補數字。": "Financial figures may only come from official reports; the AI may not calculate or fill in numbers.", "財務數字與 KPI": "Financial figures & KPIs", "財務數字：": "Financial figures: ", "財務表現": "Financial Performance", "財務表現：重組費用": "Financial performance: restructuring charges", "財報": "Earnings", "財報數字與圖表": "Report figures and charts", "財報與業績": "Earnings & results", "財年（FY）": "Fiscal year (FY)", "費用": "Expenses", "貿易、勞動、稅務、食品、隱私與 AI 相關法律複雜，可能使合規成本上升。": "Complex laws on trade, labor, tax, food, privacy and AI may raise compliance costs.", "貿易政策變動曾迫使星巴克做出耗時且昂貴的營運調整。": "Trade-policy changes have forced Starbucks into slow and costly operational changes.", "資安與資料隱私威脅可能損害商譽與財務。": "Security and data-privacy threats could damage reputation and finances.", "資料佐證": "Evidence", "資料來源設定": "Source setup", "資料期間 FY2022–FY2026、最新一季 FY2026 Q4 ・ 範圍：北美部門": "Data FY2022–FY2026, latest quarter FY2026 Q4 · Scope: North America segment", "資料查找與分析": "Research & analysis", "資料與來源": "Data & sources", "賣出商品後，扣掉產品與配送成本還剩多少比例。星巴克沒有官方揭露，由我們計算。": "The share left after product and distribution costs. Starbucks does not disclose it; we calculate it.", "賣出商品後，扣掉產品與配送成本還剩多少比例。星巴克沒有直接揭露，由我們用財報數字計算。": "The share left after product and distribution costs. Starbucks does not disclose it directly; we calculate it from reported figures.", "跨市場參考": "Cross-market reference", "近 1 年": "1 year", "近 5 年": "5 years", "近 7 天": "Last 7 days", "透過 App 個人化與儲值，提高來店頻率。": "App personalization and stored value raise visit frequency.", "透過 App 行動點餐與支付和顧客互動。": "Engages customers through app ordering and payment.", "逐項確認才放行": "Released only after every check", "這一格近期沒有變化。": "No recent change in this block.", "這一步在做什麼": "What this step does", "這些需求怎麼被滿足 → 點畫布上的「價值主張（VP）」。": "How are these needs met? → Click “Value Proposition (VP)” on the canvas.", "這個網站怎麼每天自己更新？": "How does this site update itself every day?", "這是第一季資料，沒有上一季可比較。": "This is the first quarter of data; there is no previous quarter to compare.", "這裡只列與本面向有關的新聞。": "Only news related to this factor is listed here.", "通膨": "Inflation", "通膨讓非必需消費減少 → 星巴克單價較高，容易被省下 → 來客可能下降。": "Inflation cuts discretionary spending → Starbucks is pricier and easy to skip → traffic may fall.", "通膨讓顧客更在意價格，星巴克的高價定位承受壓力。": "Inflation makes customers more price-conscious, putting pressure on Starbucks' premium positioning.", "通路": "Channels", "通路（CH）": "Channels (CH)", "通過的內容＋檢查結果": "Passed content + check results", "速度快、早餐組合": "Speed, breakfast combos", "速食店座位，翻桌快": "Fast-food seating, quick turnover", "週": "Week", "運作方式": "How It Works", "適用：美國、加拿大 ・ 證據多為全公司範圍": "Applies to: U.S., Canada · evidence mostly company-wide", "選擇圖表": "Choose a chart", "選擇面向": "Choose a factor", "重大事件": "Major event", "重組": "Restructuring", "重組與減損": "Restructuring & impairment", "重組與減損 2.4% → 1.7%、一般及行政 1.8% → 1.3%，改善利益率。": "Restructuring & impairment 2.4% → 1.7% and G&A 1.8% → 1.3% improved the margin.", "重組與減損占營收": "Restructuring & impairment share of revenue", "重組與減損費用": "Restructuring & impairment charges", "重組費用占比從 2.4% 降到 1.7%，讓利益率多了約 70 bps。": "Restructuring fell from 2.4% to 1.7% of revenue, adding about 70 bps to margin.", "野火與乾旱可能中斷營運，造成門市暫停營業。": "Wildfires and droughts may disrupt operations and close stores temporarily.", "門市": "Stores", "門市人力、租金等營運費用占營收的比例，是星巴克北美最大的一筆費用。": "Store labor, rent and other operating costs as a share of revenue; Starbucks North America's largest expense.", "門市人力是最大的成本，服務投資直接壓低利益率。": "Store labor is the biggest cost; service investment directly lowers margin.", "門市仍是主通路，App 與得來速負責「快」。": "Stores remain the main channel; the app and drive-thru handle speed.", "門市夥伴是最關鍵的資源": "Store partners are the most important resource", "門市形態": "Store format", "門市服務交付、烘焙與配送；改革：服務模式、門市改造、關店": "In-store service, roasting and distribution; turnaround: service model, store redesigns, closures", "門市營運": "Store operations", "門市營運、折舊、行政、重組等費用占營收的比例，不含產品與配送成本。": "Store operating, depreciation, administrative, restructuring and similar costs as a share of revenue, excluding product and distribution.", "門市營運費用": "Store operating expenses", "門市營運費用 51.5%": "Store operating expenses 51.5%", "門市營運費用 ÷ 營收": "Store operating expenses ÷ revenue", "門市營運費用占北美營收 51.5%": "Store operating expenses are 51.5% of NA revenue", "門市營運費用占營收增加 5.0 個百分點（46.5% → 51.5%），是最大原因。": "Store operating expenses rose 5.0 percentage points of revenue (46.5% → 51.5%), the biggest cause.", "門市營運費用占營收：2023 年 45.0%（最低）→ 2026 年 51.5%。": "Store operating expenses as a share of revenue: 45.0% in 2023 (lowest) → 51.5% in 2026.", "門市營運費用率": "Store operating expense ratio", "門市營運費用：": "Store operating expenses: ", "門市網絡縮小，同時影響關鍵資源、成本結構與通路，是今年最大的結構性事件。": "The shrinking store network affects key resources, cost structure and channels at once: this year's biggest structural event.", "門市網絡縮小，門市夥伴成為最關鍵、也最昂貴的資源。": "With a smaller store network, store partners become the most important and most expensive resource.", "開始日期": "Start date", "開始每日執行以來": "Since daily runs began", "開車經過，買冰飲或能量飲": "Driving by for an iced or energy drink", "關店": "Store closures", "關店、裁員或資產價值下降時一次認列的費用，通常不會每年出現。": "One-time charges booked for closures, layoffs or asset write-downs; usually not recurring.", "關店短期會產生重組費用、壓低利益率；長期若能減少虧損門市，門市營運費用率有機會下降。目前只看到短期成本，長期效果還待驗證。": "Closures create restructuring charges and lower margin in the short term; long term, fewer loss-making stores could lower the store operating expense ratio. So far only the short-term cost is visible; the long-term effect is unproven.", "關店與重組": "Closures & restructuring", "關於本站": "About", "關稅": "Tariffs", "關稅、氣候變遷與勞動法規都在推高成本；通膨則讓顧客更在意價格。": "Tariffs, climate change and labor laws are all pushing costs up; inflation makes customers more price-conscious.", "關稅提高進口生豆、包材與設備的價格 → 這些都是門市營運的必需品 → 採購成本上升。": "Tariffs raise prices of imported coffee, packaging and equipment → all essential to store operations → sourcing costs rise.", "關稅與氣候風險會透過供應商轉成星巴克的成本。": "Tariff and climate risks pass through suppliers into Starbucks' costs.", "關稅與貿易政策讓採購成本變得難以預測。": "Tariffs and trade policy make sourcing costs hard to predict.", "關鍵合作夥伴": "Key Partners", "關鍵合作夥伴（KP）": "Key Partners (KP)", "關鍵字（中文或英文皆可，多個詞用空格分開）": "Keywords (Chinese or English; separate words with spaces)", "關鍵活動": "Key Activities", "關鍵活動（KA）": "Key Activities (KA)", "關鍵資源": "Key Resources", "關鍵資源（KR）": "Key Resources (KR)", "關閉": "Close", "隨時買得到": "Available anytime", "面向詳細": "Factor details", "類別": "Category", "顧客可能轉向較低價產品": "Customers may switch to cheaper products", "顧客更重視健康與體重管理 → 高糖飲品的需求可能下降 → 菜單需要調整。": "Customers care more about health and weight → demand for sugary drinks may fall → the menu needs to adjust.", "顧客消費力回穩，來客數 +2.7%": "Spending power steadied; transactions +2.7%", "顧客關係": "Customer Relationships", "顧客關係（CR）": "Customer Relationships (CR)", "顧客需要（痛點或期待）": "Customers need (pain points or wants)", "顧客體驗、人與人的連結、第三空間是公司明說的重點。": "Customer experience, human connection and the third place are the company's stated priorities.", "食品成分監管可能降低需求": "Food-ingredient rules may reduce demand", "飲品": "Drinks", "駱世明 老師": "Prof. Shihmin Lo", "高價 × 低空間體驗": "High price × low space experience", "高價 × 高空間體驗": "High price × high space experience", "高層": "Executives", "高層與策略": "Leadership & strategy", "麥當勞": "McDonald's", "麥當勞全球更新 McCafé 品牌，美國推出新飲品。": "McDonald's refreshed the McCafé brand globally and launched new drinks in the U.S.", "點選任一步驟，下方顯示細節。": "Click a step to see details below.", "點選組員，下方顯示分工細節。": "Click a member to see their role below.", "點餐與付款依賴 IT 系統與第三方服務 → 一旦中斷，門市無法正常營運 → 損失營收並增加修復成本。": "Ordering and payment depend on IT systems and third parties → an outage stops stores from operating normally → lost revenue and repair costs.", "（10-K、8-K 申報）": " (10-K, 8-K filings)", "（11,018 家）": "(11,018 stores)", "（FY2026 第四季）": " (FY2026 Q4)", "（前一年有 53 週）": " (prior year had 53 weeks)", "（台灣時間）": " (Taiwan time)", "（新聞標題）": " (headlines)", "（最大成本）": " (largest cost)", "（本期營收 − 去年營收）÷ 去年營收": "(this period − last year) ÷ last year", "（沿用目前網站，待討論）": " (from the current site, to be discussed)", "（營收 − 產品與配送成本）÷ 營收": "(revenue − product & distribution) ÷ revenue", "（營業費用合計 − 產品與配送成本）÷ 營收": "(total operating expenses − product & distribution) ÷ revenue", "（與去年同季比較）": " (vs. same quarter last year)", "（財報與官方公告）": " (earnings and official announcements)", "（週": " (", "）・預估": ") · estimate", "）相比的則數變化。": ").", "／　02 ／ 外部環境": "/ 02 / External Environment", "／　03 ／ 競爭分析": "/ 03 / Competition", "／　04 ／ 商業模式": "/ 04 / Business Model", "／　05 ／ 財務表現": "/ 05 / Financial Performance", "／　06 ／ 最新動態": "/ 06 / Latest Updates", "／　07 ／ 運作方式": "/ 07 / How It Works", "／　08 ／ 團隊分工": "/ 08 / Team", "／　09 ／ 名詞解釋": "/ 09 / Glossary", "；比上季增加最多的是「": "; the biggest increase vs. last quarter was “", " 季": "", " 完成": " completed", " 對利益率的影響": " effect on margin", " 年 ": " ", " 年（": " (", "其他": "Other", "到": "to", "則": "items", "唐恩": "Dunkin'", "完成": "Done", "提姆": "Tim Hortons", "共": "Total", "週一": "Mon", "週二": "Tue", "週三": "Wed", "週四": "Thu", "週五": "Fri", "週六": "Sat", "週日": "Sun", "一": "1", "二": "2", "五": "5", "六": "6", "日": "Sun", "中": "中", "健康偏好": "health preferences", "第四季": "Q4", "第三季": "Q3", "第二季": "Q2", "第一季": "Q1", "共 ": "Total "};
+window.DG_EN = {
+" / 4 分（": " / 4 pts (",
+" ・ 來源等級 ": " · Source tier ",
+" ・ 北美（部分證據為全公司範圍）": " · North America (some evidence is company-wide)",
+" 個百分點": " percentage points",
+" 則，焦點在「": " items, focused on “",
+" 天完成": " days completed",
+" 年北美營收": " North America revenue",
+" 年增率": " growth rate",
+" 年成本結構": " cost structure",
+" 年收入來源": " revenue streams",
+" 年第 ": " Q",
+" 更新未完成": " Update incomplete",
+"% → 2026 年 ": "% → 2026: ",
+"0 則": "0 items",
+"01 總覽": "01 Overview",
+"02 外部環境": "02 External Environment",
+"03 競爭分析": "03 Competition",
+"04 商業模式": "04 Business Model",
+"05 財務表現": "05 Financial Performance",
+"06 最新動態": "06 Latest Updates",
+"07 運作方式": "07 How It Works",
+"08 團隊分工": "08 Team",
+"09 名詞解釋": "09 Glossary",
+"10,902 家": "10,902 stores",
+"10-K 是美國上市公司的年報；8-K 是發生重大事件時要即時申報的公告，例如財報發布、關店重組。": "A 10-K is a U.S. listed company's annual report; an 8-K is a filing required promptly after a major event, such as an earnings release or store closures and restructuring.",
+"100 bps ＝ 1 個百分點": "100 bps = 1 percentage point",
+"12 則": "12 items",
+"15 則": "15 items",
+"18 則": "18 items",
+"2 分鐘介紹影片": "2-Minute Introduction Video",
+"2022 → 2026 年：19.2% → 12.0%": "2022 → 2026: 19.2% → 12.0%",
+"2024–2025 年來客數下滑，營收只靠客單價撐住，所以幾乎沒有成長；2026 年來客回升，營收成長才加速。這和 Back to Starbucks 改革的時間點一致，但同時發生不代表就是因果。": "In 2024–2025 transactions fell and revenue was held up only by average ticket, so growth was nearly flat; in 2026 transactions recovered and revenue growth picked up. This lines up with the timing of the Back to Starbucks turnaround, but happening at the same time does not prove cause and effect.",
+"2025 → 2026 年：11.5% → 12.0%": "2025 → 2026: 11.5% → 12.0%",
+"2025 年 2.4% → 2026 年 1.7%": "2.4% in 2025 → 1.7% in 2026",
+"2025 年 6 月起在紐約開店，目前規模還小，暫不列入比較表與定位圖。它以 App 點餐、小型快取店為主，作為「低空間成本、高數位效率」模式的對照。": "Opened stores in New York from June 2025; still small, so it is not yet in the comparison table or positioning map. Its model is app ordering and small pickup stores, a contrast case of “low space cost, high digital efficiency.”",
+"2025 財年 51.0% → 2026 財年 51.5%。": "51.0% in FY2025 → 51.5% in FY2026.",
+"2026 年 51.5%，仍在高點": "51.5% in 2026, still high",
+"2026 財年 +6.6% ≈ 來客數 +3.6% ＋ 客單價 +3.0%。": "FY2026 +6.6% ≈ transactions +3.6% + average ticket +3.0%.",
+"2026 財年北美來客數 +3.6%。": "FY2026 North America transactions +3.6%.",
+"2026 財年北美客單價 +3.0%。": "FY2026 North America average ticket +3.0%.",
+"2026 財年北美授權門市 7,274 家。": "7,274 licensed stores in North America in FY2026.",
+"2026 財年北美營收 $28,897.8M。": "FY2026 North America revenue $28,897.8M.",
+"2026 財年北美營業利益 $3,454.2M。": "FY2026 North America operating income $3,454.2M.",
+"2026 財年北美自營門市 10,902 家。": "10,902 company-operated stores in North America in FY2026.",
+"2026 財年自營門市收入 $26,363.9M，占 91.2%。": "FY2026 company-operated store revenue $26,363.9M, 91.2% of the total.",
+"2026-10-29（2026 財年第四季）": "2026-10-29 (FY2026 Q4)",
+"21 則": "21 items",
+"4.5% → 12.3%（與去年同季比）": "4.5% → 12.3% (vs. same quarter last year)",
+"A 官方資料、B 主流媒體與研究報告、C 社群媒體與其他網站（僅供參考）。引用編號的字母就是等級。": "A Official sources, B Mainstream media & research, C Social media & other sites (for reference only). The letter in each citation is its tier.",
+"AI 使用揭露": "AI-use disclosure",
+"AI 分析": "AI analysis",
+"AI 分析規則": "AI Analysis Rules",
+"AI 只讀證據庫裡的資料，依分析手冊寫出重點情報、交叉分析與各頁更新，並附上引用編號。": "The AI reads only what is in the evidence store and, following the analysis manual, writes the key updates, cross-analysis and page updates with citation numbers.",
+"AI 每次分析都依同一份「分析手冊」，規則固定，不會每天換一種寫法。": "Every analysis follows the same “analysis manual”; the rules are fixed and do not change day to day.",
+"AI 產生・程式已檢查・未經人工審核": "AI-generated · checked by program · not human-reviewed",
+"AI 產生（gemini-3.1-flash-lite）・程式已檢查引用・未經人工審核": "AI-generated (gemini-3.1-flash-lite) · citations checked by program · not human-reviewed",
+"AI 自動分析・程式已檢查・未經人工審核": "AI analysis · checked by program · not human-reviewed",
+"AI 與網站技術": "AI & web technology",
+"AI 起草": "AI drafts",
+"Agent 先抓資料、建立證據庫，由 AI 依分析手冊起草各頁內容。": "The Agent collects data and builds the evidence store; the AI drafts each page following the analysis manual.",
+"Agent 每天早上自動抓資料、由 AI 分析，再由程式逐項檢查，全部通過才發布。整個過程不經人工審核，所以檢查規則寫得很嚴格。": "Every morning the Agent collects data, the AI analyzes it, and a program checks it item by item; only content that passes every check is published. Nothing is reviewed by hand, so the checks are strict.",
+"Agent 每天早上讀取北美新聞與官方公告，挑出重點，並追蹤它們對外部環境、商業模式與財務的影響。": "Every morning the Agent reads North American news and official announcements, picks out what matters, and traces the effects on the external environment, business model and financials.",
+"Agent 每季自動從 SEC EDGAR 與投資人關係網站更新": "Updated automatically each quarter from SEC EDGAR and Investor Relations",
+"Agent 自動整理": "Compiled by the Agent",
+"Agent 自動整理・近 7 天": "Compiled by the Agent · last 7 days",
+"Agent 解讀：": "Agent interpretation: ",
+"Agent、整合、網站、部署": "Agent, integration, website, deployment",
+"App 與 AI 是成長工具，也帶來系統與資安風險。": "The app and AI drive growth but also bring system and security risks.",
+"App 讓顧客免排隊並累積會員回饋 → 提高回購 → 支撐來客。": "The app lets customers skip the line and earn rewards → more repeat visits → supports traffic.",
+"App 預先點餐；Green Apron 服務模式增加人力": "Order ahead in the app; the Green Apron service model adds staff",
+"BMC 商業模式圖": "BMC (Business Model Canvas)",
+"BMC 格子角落的圓點，表示這一格最近因新消息而更新，以及更新的重要程度；燈號不代表好壞。": "The dot in a BMC block's corner shows that the block was recently updated because of news, and how significant the update is; it does not mean good or bad.",
+"BMC 燈號": "BMC status lights",
+"BMC 紅燈至少要有 1 個 A 級來源，或 2 個獨立來源；不夠就自動降為黃燈。": "A red BMC light needs at least 1 tier-A source or 2 independent sources; otherwise it is automatically downgraded to yellow.",
+"BMC：成本結構（CS）→": "BMC: Cost Structure (CS) →",
+"BMC：收入來源（RS）→": "BMC: Revenue Streams (RS) →",
+"BMC：收入來源（RS）・一般": "BMC: Revenue Streams (RS) · routine",
+"BMC：自營／授權切換 →": "BMC: company-operated / licensed →",
+"BMC：關鍵活動（KA）→": "BMC: Key Activities (KA) →",
+"BMC：關鍵資源（KR）": "BMC: Key Resources (KR)",
+"BMC：關鍵資源（KR）→": "BMC: Key Resources (KR) →",
+"BMC：關鍵資源（KR）・重大": "BMC: Key Resources (KR) · major",
+"CCPA 等州隱私法要求持續投入合規。": "State privacy laws such as the CCPA require ongoing compliance spending.",
+"Claude：網站版面設計與頁面草圖": "Claude: site layout design and page drafts",
+"Codex：程式開發協作": "Codex: coding assistance",
+"Dutch Bros 2026 第三季財報新聞稿": "Dutch Bros 2026 Q3 earnings release",
+"FY2022 只揭露產品與配送、門市營運兩項，其餘合併為「其他費用合計」[A1][A5]。": "FY2022 only disclosed product & distribution and store operating expenses; the rest were combined as “other expenses” [A1][A5].",
+"FY2022 第四季與全年財報": "FY2022 Q4 and full-year results",
+"FY2023 第四季與全年財報": "FY2023 Q4 and full-year results",
+"FY2024 第四季與全年財報": "FY2024 Q4 and full-year results",
+"FY2025 第一季財報（8-K）": "FY2025 Q1 results (8-K)",
+"FY2025 第三季財報（8-K）": "FY2025 Q3 results (8-K)",
+"FY2025 第二季財報（8-K）": "FY2025 Q2 results (8-K)",
+"FY2025 第四季與全年財報": "FY2025 Q4 and full-year results",
+"FY2025 第四季財報：重組成本、營收不足造成的負槓桿，以及 Back to Starbucks 的人力投資壓低了利益率。": "FY2025 Q4 results: restructuring costs, deleverage from weak sales, and Back to Starbucks labor investment pushed margins down.",
+"FY2026 北美營業利益率 12.0%，人力投資約 180 bps 部分抵銷營收槓桿。": "FY2026 North America operating margin 12.0%; labor investment of about 180 bps partly offset sales leverage.",
+"FY2026 年報：營收槓桿帶來約 290 bps 的改善，被 Back to Starbucks 的人力投資約 180 bps 部分抵銷。": "FY2026 10-K: sales leverage added about 290 bps, partly offset by about 180 bps of Back to Starbucks labor investment.",
+"FY2026 第一季財報（8-K）": "FY2026 Q1 results (8-K)",
+"FY2026 第三季財報（8-K）": "FY2026 Q3 results (8-K)",
+"FY2026 第二季財報（8-K）": "FY2026 Q2 results (8-K)",
+"FY2026 第四季與全年財報": "FY2026 Q4 and full-year results",
+"Gemini（gemini-3.1-flash-lite）：每日新聞摘要、分析與中英翻譯": "Gemini (gemini-3.1-flash-lite): daily news summaries, analysis and Chinese–English translation",
+"GitHub Actions 依排程啟動 Python 程式；主排程沒跑成時，中午補跑一次。": "GitHub Actions starts the Python program on schedule; if the main run fails, a backup run happens at noon.",
+"GitHub Actions 負責定時執行程式；GitHub Pages 負責把網站放上網路。": "GitHub Actions runs the program on a schedule; GitHub Pages hosts the website.",
+"GitHub Actions（雲端執行，電腦關機也會跑）": "GitHub Actions (runs in the cloud, even when computers are off)",
+"GitHub 的排程不保證準時，所以只寫「每天早上」；主排程沒跑成時，中午會自動補跑一次。": "GitHub schedules are not guaranteed to run on time, so we only say “every morning”; if the main run fails, a backup run happens at noon.",
+"Google 搜尋": "Google Search",
+"Google 新聞": "Google News",
+"Google 新聞（英文）": "Google News (English)",
+"Google 的 AI 模型，本站使用 gemini-3.1-flash-lite 負責分析與撰寫。": "Google's AI model; this site uses gemini-3.1-flash-lite for analysis and writing.",
+"KPI 儀表板、PESTEL 經濟": "KPI dashboard, PESTEL economic",
+"KPI 指標與圖表": "KPIs and Charts",
+"KPI 總覽 ・ FY2026（括號為前一年）": "KPI overview · FY2026 (prior year in brackets)",
+"PESTEL：政治（關稅）→": "PESTEL: Political (tariffs) →",
+"PESTEL：法律（勞動法）→": "PESTEL: Legal (labor law) →",
+"PESTEL：環境（咖啡價格）→": "PESTEL: Environmental (coffee prices) →",
+"PESTEL：社會": "PESTEL: Social",
+"PESTEL：社會（工會）→": "PESTEL: Social (unions) →",
+"PESTEL：經濟（顧客更在意價格）→": "PESTEL: Economic (price-sensitive customers) →",
+"Rewards 改為三級會員制。": "Rewards moved to a three-tier membership.",
+"Rewards 改為分級制，會員仍是成長主力。": "Rewards became tiered; members remain the main growth driver.",
+"Rewards 於 FY2026 第二季改為分級制（Green、Gold、Reserve），包括美國與加拿大。": "In FY2026 Q2 Rewards became tiered (Green, Gold, Reserve) in both the U.S. and Canada.",
+"Starbucks 8-K：FY2026 第四季與全年財報": "Starbucks 8-K: FY2026 Q4 and full-year results",
+"Starbucks 8-K：關店與重組": "Starbucks 8-K: store closures and restructuring",
+"Starbucks 8-K：關店與重組（2026-09-24）": "Starbucks 8-K: store closures and restructuring (2026-09-24)",
+"Starbucks FY2026 Form 10-K（A 官方資料）": "Starbucks FY2026 Form 10-K (A official)",
+"Starbucks FY2026 第三季財報新聞稿": "Starbucks FY2026 Q3 earnings release",
+"Starbucks FY2026 第三季財報新聞稿（A 官方資料）": "Starbucks FY2026 Q3 earnings release (A official)",
+"Starbucks FY2026 第四季財報新聞稿": "Starbucks FY2026 Q4 earnings release",
+"[A] Starbucks FY2026 第四季與全年財報": "[A] Starbucks FY2026 Q4 and full-year results",
+"[C6] starbucksmenuprice.us ・ [C7] dountsmenu.com ・ [C8] alltimhortonsmenu.com ・ [C9] DoorDash（外送價）・ [C10] dutch-bros-menu.com ・ [C11] mcdomenuusa.com": "[C6] starbucksmenuprice.us · [C7] dountsmenu.com · [C8] alltimhortonsmenu.com · [C9] DoorDash (delivery price) · [C10] dutch-bros-menu.com · [C11] mcdomenuusa.com",
+"wibailoutpeople.org（C 社群媒體與其他網站）": "wibailoutpeople.org (C social media & other sites)",
+"← 價格低": "← Lower price",
+"↑ 回到頁首": "↑ Back to top",
+"→ 加拿大市場的平價咖啡競爭可能加劇。": "→ Low-price coffee competition in Canada may intensify.",
+"→ 對應": "→ Links to",
+"→ 展店速度快，冰飲客群的競爭會更激烈。": "→ Fast expansion will intensify competition for iced-drink customers.",
+"→ 平價咖啡品質升級，可能吸走部分價格敏感客。": "→ Better low-price coffee may pull away some price-sensitive customers.",
+"⌂ 回到總覽": "⌂ Back to Overview",
+"① 北美營收與": "① North America revenue and",
+"① 想喝咖啡": "① Wants coffee",
+"① 採購咖啡生豆": "① Sourcing green coffee",
+"① 營收與年增率": "① Revenue & growth",
+"② App 點餐": "② Orders in the app",
+"② 毛利率、營業費用率、營業利益率": "② Gross margin, opex ratio, operating margin",
+"② 烘焙與製造": "② Roasting & manufacturing",
+"③ 倉儲與配送": "③ Warehousing & distribution",
+"③ 利益率變動拆解": "③ Margin bridge",
+"③ 等候": "③ Waits",
+"④ 取餐／內用": "④ Picks up / stays",
+"④ 成本結構（CS）": "④ Cost Structure (CS)",
+"④ 門市營運": "④ Store operations",
+"⑤ App、得來速、外送": "⑤ App, drive-thru, delivery",
+"⑤ 回購": "⑤ Comes back",
+"⑤ 收入來源（RS）": "⑤ Revenue Streams (RS)",
+"▲▼ 為與上一季（": "▲▼ = change vs. the previous quarter (",
+"◀ 價值創造": "◀ Value creation",
+"◀ 價值創造 Value Creation": "◀ Value Creation",
+"◀ 壓低利益率": "◀ Lowers margin",
+"● 一般": "● Routine",
+"● 特定": "● Specific",
+"● 重大": "● Major",
+"✓ 完成": "✓ Done",
+"✓ 已檢查，內容無變更": "✓ Checked, no change",
+"✓ 最近一次更新完成：": "✓ Last completed update: ",
+"✓ 本次有更新": "✓ Updated this run",
+"✓ 每天早上自動更新": "✓ Updated automatically every morning",
+"。App 與外送的費用包含在門市營運與其他費用中。": ". App and delivery costs are included in store operating and other expenses.",
+"。② 改變的是細節還是核心？只改一項細節 →": ". ② Is it a detail or the core? Only one detail changes →",
+"。③ 改變這一格的核心，或同時影響 3 格以上 →": ". ③ Changes the core of this block, or affects 3+ blocks →",
+"。數字變動 10% 以上至少是特定變化；重大事件需要至少一個 A 級來源或兩個以上獨立來源，否則降為特定變化。燈號維持到該格下一次變更，並顯示日期。": ". A change of 10% or more counts as at least specific; a major event needs at least one tier-A source or two independent sources, otherwise it is downgraded to specific. The light stays until the block changes again and shows the date.",
+"」則減少": "” decreased",
+"」與「": "” and “",
+"・ 來源等級": " · Source tier",
+"・參加分級 Rewards，累積星星": "· Member of tiered Rewards, collects Stars",
+"・用 App 點餐、付款": "· Orders and pays in the app",
+"・重組與減損占營收比例從 9.1% 降到 3.7%（去年同季的大筆重組費用不再出現）": "· Restructuring and impairment fell from 9.1% to 3.7% of revenue (last year's large restructuring charge did not recur)",
+"・重視第三空間的體驗": "· Values the “third place” experience",
+"・門市營運費用占比從 51.2% 降到 49.3%": "· Store operating expenses fell from 51.2% to 49.3% of revenue",
+"一、本期最大變化": "1. Biggest Change This Period",
+"一、本週重點情報": "1. This Week's Key Updates",
+"一、流程總覽": "1. Process Overview",
+"一、競爭者分析": "1. Competitor Analysis",
+"一、組員": "1. Members",
+"一次執行紀錄（時間、編號）": "One run record (time, ID)",
+"一段期間內的交易筆數，可以看出有多少顧客上門。": "The number of transactions in a period; shows how many customers came in.",
+"一段期間內賣出商品與服務的總收入。北美營收包含自營門市、授權門市與其他收入。": "Total income from goods and services sold in a period. North America revenue includes company-operated stores, licensed stores and other revenue.",
+"一段期間內，北美部門賣出飲品、餐點和其他商品，加上授權收入的總額。": "Total sales of drinks, food and other goods by the North America segment in a period, plus licensing revenue.",
+"一般及行政": "General & administrative",
+"一般更新": "Routine update",
+"三、KPI 指標與圖表": "3. KPIs and Charts",
+"三、協作方式": "3. How We Work Together",
+"三、品質把關": "3. Quality Checks",
+"三、每季趨勢": "3. Quarterly Trends",
+"上方結果搜尋的是 Agent 已保存的新聞資料；標題與連結來自原媒體，版權屬原作者。草圖以 15 則示範資料呈現。": "Results above come from news the Agent has saved; headlines and links belong to the original publishers. This draft uses 15 sample items.",
+"下一次預計更新": "Next scheduled update",
+"不受來源裡的文字指揮": "Not steered by text inside sources",
+"不想排隊、等太久": "Doesn't want to queue or wait long",
+"中午補跑": "Noon backup run",
+"中杯熱拿鐵（美國）": "Medium hot latte (U.S.)",
+"中英文分析內容（JSON 格式）": "Chinese & English analysis (JSON)",
+"主打「第三空間」的門市氛圍、客製化精品飲品與會員體驗，用空間和品質撐起較高的價格。": "Focuses on the “third place” store atmosphere, customized premium drinks and membership experience, using space and quality to justify higher prices.",
+"主打久坐": "Built for staying",
+"主打早晨通勤的速度與早餐組合，價格是五家中最低。": "Focuses on speed for the morning commute and breakfast combos; the lowest price of the five.",
+"主排程": "Main schedule",
+"主要工作": "Main work",
+"主要消費情境": "Main occasion",
+"主要資料來源": "Main data sources",
+"事件": "Event",
+"事實": "Fact",
+"事實和推論分開寫，推論要能連回依據。": "Facts and inferences are written separately; every inference must link back to its basis.",
+"事實是來源直接寫出的內容；推論是根據事實做出的判斷，本站會標示「推論」。": "A fact is what a source states directly; an inference is a judgment based on facts, and this site labels it “Inference.”",
+"事實與推論": "Facts and inferences",
+"事實與推論分開": "Facts kept separate from inferences",
+"二、價值鏈：錢花在哪一段？": "2. Value Chain: Where Does the Money Go?",
+"二、分工對照表": "2. Task Matrix",
+"二、市場定位圖": "2. Market Positioning Map",
+"二、新聞搜尋": "2. News Search",
+"二、更新頻率": "2. Update Frequency",
+"五、最近執行紀錄": "5. Recent Run Log",
+"交付成果": "Deliverables",
+"交叉分析：": "Cross-analysis: ",
+"交叉對照": "Cross-links",
+"交接回報": "Hand-off report",
+"人事": "Personnel",
+"人力成本上升": "Rising labor costs",
+"人才與訓練是維持服務一致的關鍵。": "Talent and training are key to consistent service.",
+"今年營收比去年多了百分之幾。看的是「長高了多少」，數字變小代表成長變慢，不代表營收減少。": "How much higher revenue is than last year, in percent. It measures “how much it grew”; a smaller number means slower growth, not lower revenue.",
+"今年營收比去年多了百分之幾，看的是「長高了多少」，不是「有多高」。數字變小代表營收增加得比較少，不代表營收減少。": "How much higher revenue is than last year, in percent: it measures “how much it grew,” not “how big it is.” A smaller number means revenue grew less, not that it fell.",
+"代表人物・由年報歸納": "Representative customer · derived from annual reports",
+"以 Rewards 會員為核心、重視便利與門市體驗的常客": "Regulars centered on Rewards members who value convenience and the store experience",
+"以星巴克北美為例": "Starbucks North America example",
+"位置怎麼判斷？": "How are positions decided?",
+"低價 × 低空間體驗": "Low price × low space experience",
+"低價 × 高空間體驗": "Low price × high space experience",
+"使用免費額度，額度用完就停止分析，不改用付費服務": "Uses the free quota; when it runs out, analysis stops and no paid service is used",
+"使用者旅程": "Customer journey",
+"來客數": "Transactions",
+"來客數 2024 年 −5%、2025 年 −4%，2026 年 +3.6%。": "Transactions −5% in 2024, −4% in 2025, +3.6% in 2026.",
+"來客數連續回升，利益率比去年同季大幅改善，是改革成效最直接的官方數據。": "Transactions keep recovering and margin improved sharply vs. the same quarter last year: the most direct official evidence of the turnaround.",
+"來源分級正確": "Source tiers are correct",
+"來源等級": "Source tier",
+"來源等級（A／B／C）": "Source tiers (A/B/C)",
+"來源等級：A 官方資料 ・ B 主流媒體與研究報告 ・ C 社群媒體與其他網站（僅供參考）": "Source tiers: A Official · B Mainstream media & research · C Social media & other sites (for reference only)",
+"例如：利益率、BMC、同店銷售": "e.g. margin, BMC, comparable sales",
+"例如：財報、工會、關店、Dutch Bros、financial report": "e.g. earnings, union, closures, Dutch Bros",
+"例行更新": "Routine update",
+"供應商穩住原料品質，但關稅與氣候讓採購成本難以預測。": "Suppliers keep ingredient quality stable, but tariffs and climate make sourcing costs hard to predict.",
+"供應鏈可能需要耗時調整": "The supply chain may take time to adjust",
+"供應鏈同時供應自營與授權門市。": "The supply chain serves both company-operated and licensed stores.",
+"供應鏈活動包含採購、製造、倉儲與運輸，供應自營、授權門市與通路事業。": "Supply-chain activities include sourcing, manufacturing, warehousing and transport, serving company-operated stores, licensed stores and channel businesses.",
+"依來源清單標 A 官方資料、B 主流媒體與研究報告、C 社群媒體與其他網站。": "Tiered from the source list: A Official, B Mainstream media & research, C Social media & other sites.",
+"依分析手冊撰寫": "Written by the manual",
+"依工作類型分成五類，負責的人打勾。目前先留白，待小組討論後填入。": "Five categories of work; whoever is responsible gets a check. Left blank for now until the group decides.",
+"依序回答三個問題：① 這一格的做法或內容有改變嗎？沒有，只是數字更新或新證據支持原內容 →": "Answer three questions in order: ① Did this block's approach or content change? No, only updated numbers or new evidence supporting it →",
+"依附麥當勞門市，讓顧客點餐時順便加購咖啡。": "Sits inside McDonald's restaurants so customers add a coffee when they order.",
+"保存原文段落與連結的資料庫。AI 只能根據證據庫裡的內容寫作，並附上引用。": "A store of original passages and links. The AI may only write from what is in it, with citations.",
+"個名詞": " terms",
+"做完會得到": "What it produces",
+"停止朗讀": "Stop reading",
+"健康、養生偏好改變，若產品未能調整，會形成需求風險。": "Shifting health and wellness preferences become a demand risk if products don't adapt.",
+"健康偏好改變與工會化，同時影響需求與人力成本。": "Changing health preferences and unionization affect both demand and labor costs.",
+"價值主張": "Value Proposition",
+"價值主張（VP）": "Value Proposition (VP)",
+"價值傳遞 Value Delivery ▶": "Value Delivery ▶",
+"價值傳遞 ▶": "Value delivery ▶",
+"價值鏈": "Value chain",
+"價值鏈與競爭、PESTEL 政治與法律": "Value chain and competition, PESTEL political & legal",
+"價值鏈：門市營運 ↑": "Value chain: store operations ↑",
+"價格": "Price",
+"價格低、據點多": "Low price, many locations",
+"價格依中杯熱拿鐵由高到低排序。價格為第三方網站整理的全國估計價，各地門市可能不同，只用來比較相對高低。": "Ranked by medium hot latte price, high to low. Prices are national estimates from third-party sites and vary by store; use them only to compare relative levels.",
+"價格接近星巴克，但幾乎都是純得來速小店，用服務和冷飲吸引年輕客。": "Priced close to Starbucks, but almost all small drive-thru-only stores, attracting young customers with service and cold drinks.",
+"價格敏感的日常咖啡客": "Price-sensitive everyday coffee drinkers",
+"價格最接近星巴克的是 Dutch Bros，但它幾乎沒有座位；沒有一家對手提供同等的「第三空間」。其餘三家以低價和速度取勝。": "Dutch Bros is closest to Starbucks on price but has almost no seating; no rival offers an equivalent “third place.” The other three compete on low price and speed.",
+"價格高 →": "Higher price →",
+"價格（中杯熱拿鐵）・分界 $5": "Price (medium hot latte) · split at $5",
+"價格：": "Price: ",
+"價格：依中杯熱拿鐵排序，以 $5 為左右分界。空間體驗：每符合一項加 1 分，以 2 分為上下分界，並以「典型門市」為準：① 有內用座位 ② 座位區占門市主要空間 ③ 提供免費 Wi-Fi 或插座 ④ 品牌主打可以久坐或社交。草圖分數為預估，正式分數由 Agent 依官網或年報逐項查證。": "Price: ranked by medium hot latte, split left/right at $5. Space experience: 1 point per item met, split top/bottom at 2 points, based on a typical store: ① dine-in seating ② seating is the main area ③ free Wi-Fi or outlets ④ the brand promotes staying or socializing. Draft scores are estimates; the Agent will verify each item from official sites or annual reports.",
+"免費額度用完或模型出錯時，停止分析，網頁保留上一版。": "If the free quota runs out or the model fails, analysis stops and the site keeps the previous version.",
+"內容": "Content",
+"內容核對（數字、來源、引用）": "Content check (numbers, sources, citations)",
+"全公司重整支援組織，並關閉北美表現不佳的門市。": "Company-wide restructuring of support functions and closure of underperforming North American stores.",
+"全部": "All",
+"兩側都有：Back to Starbucks 同時調整了價值創造（效率、關店重組）與價值傳遞（第三空間、服務）。": "Both sides: Back to Starbucks changes value creation (efficiency, closures and restructuring) and value delivery (third place, service).",
+"公司主要服務的顧客群體。": "The customer groups the company mainly serves.",
+"公司提供給顧客、讓顧客願意選擇它的理由。": "The reason customers choose the company over others.",
+"公司自訂的會計年度。星巴克的財年大約在每年 9 月底結束，所以「2026 財年」大致是 2025 年 10 月到 2026 年 9 月。": "The company's own accounting year. Starbucks' fiscal year ends around late September, so “FY2026” is roughly October 2025 to September 2026.",
+"公司計畫運用 AI 強化數位與得來速通路。": "The company plans to use AI to strengthen digital and drive-thru channels.",
+"公告關店與重組計畫": "Store closures and restructuring plan announced",
+"公告關店與重組，同時影響關鍵資源、成本結構與通路。": "Announced closures and restructuring, affecting key resources, cost structure and channels.",
+"公告關店與重組，門市網絡調整的做法改變。": "Announced closures and restructuring; the approach to the store network changed.",
+"公式": "Formula",
+"公開的全球新聞監測資料庫，本站用它抓取北美新聞標題。": "A public global news-monitoring database; this site uses it to collect North American headlines.",
+"其他營業費用": "Other operating expenses",
+"其他費用": "Other expenses",
+"其他費用合計": "Other expenses (combined)",
+"其他費用合計增加 2.2 個百分點（含重組與減損）。": "Other expenses combined rose 2.2 percentage points (including restructuring and impairment).",
+"其他費用（含重組）": "Other expenses (incl. restructuring)",
+"其他費用：": "Other expenses: ",
+"出問題時怎麼辦": "If something goes wrong",
+"出現在：": "Appears on: ",
+"分工對照表": "Task matrix",
+"分析": "Analysis",
+"分析手冊（AI 分析規則）": "Analysis manual (AI rules)",
+"分析架構": "Frameworks",
+"分析要點": "Key points",
+"分析視角：服務導向。": "Lens: service-oriented.",
+"分析顯示中": "Showing analysis",
+"分級 Rewards 會員與 App 個人化": "Tiered Rewards membership and app personalization",
+"分級 Rewards 會員（Green、Gold、Reserve）": "Tiered Rewards (Green, Gold, Reserve)",
+"分級制讓常客有更多理由集中在星巴克消費。": "Tiers give regulars more reason to concentrate their spending at Starbucks.",
+"切換明亮／暗夜": "Toggle light / dark",
+"切換期間": "Switch period",
+"切換經營模式": "Switch operating model",
+"切換語言": "Switch language",
+"判斷依據": "Basis",
+"利潤": "Profit",
+"利潤：近 1 年小幅回升": "Profit: slight recovery over the last year",
+"利潤：近 5 年下降 7.2 個百分點": "Profit: down 7.2 percentage points over 5 years",
+"利益率回升主要來自去年一次性的重組費用不再出現，門市營運費用占比也從 51.2% 降到 49.3%。如果下一季仍維持，代表改革開始反映在利潤上。": "The margin recovery comes mainly from last year's one-time restructuring charge not recurring, and store operating expenses fell from 51.2% to 49.3% of revenue. If this holds next quarter, the turnaround is starting to show in profits.",
+"利益率變動拆解": "Margin bridge",
+"利益率變化 ＝ 各項成本占比變化（方向相反）的加總": "Margin change = sum of changes in each cost share (opposite sign)",
+"利益率變化 ＝ 各項成本占營收比例的變化（方向相反）之和": "Margin change = sum of changes in each cost's share of revenue (opposite sign)",
+"利益率變化常用的單位。": "A common unit for margin changes.",
+"利益率變化常用的單位，比說「百分比」更不容易混淆。": "A common unit for margin changes, less confusing than saying “percent.”",
+"刪掉重複新聞，依來源標上 A／B／C 等級，存進證據庫。": "Removes duplicate news, tags each item A/B/C by source, and saves it to the evidence store.",
+"制裁可能限制產品採購。": "Sanctions may restrict product sourcing.",
+"制裁或貿易協定改變時，可能要換供應商或產地 → 調整需要時間與額外成本。": "When sanctions or trade agreements change, suppliers or origins may need to change → adjustment takes time and extra cost.",
+"動態": "Updates",
+"勞動、隱私與食品法規，構成持續的合規成本。": "Labor, privacy and food regulations create ongoing compliance costs.",
+"勞動法規與協商": "Labor law and bargaining",
+"勞工": "Labor",
+"北美": "North America",
+"北美占全公司營收 76.2%。": "North America is 76.2% of company revenue.",
+"北美星巴克的核心是門市裡的服務體驗：用第三空間和 App 留住顧客，代價是門市人力成為最大的成本。": "The core of Starbucks North America is the in-store service experience: it keeps customers with the third place and the app, at the cost of store labor becoming the largest expense.",
+"北美星巴克面對哪些外部壓力？": "What external pressures does Starbucks North America face?",
+"北美營收 ＝ 自營門市收入 ＋ 授權門市收入 ＋ 其他": "North America revenue = company-operated + licensed + other",
+"北美營收中自營門市占 91.2%，其餘 8.8% 主要為授權與其他收入。": "Company-operated stores are 91.2% of North America revenue; the other 8.8% is mainly licensed and other revenue.",
+"北美營收中，自營門市占 91.2%（FY2026）。": "Company-operated stores are 91.2% of North America revenue (FY2026).",
+"北美營收來自自營門市和授權門市的比例。": "The share of North America revenue from company-operated vs. licensed stores.",
+"北美營收回升，結構不變。": "North America revenue recovered; the mix is unchanged.",
+"北美營收從 2022 年 $23,370.8M 增加到 2026 年 $28,897.8M。": "North America revenue rose from $23,370.8M in 2022 to $28,897.8M in 2026.",
+"北美營收：$": "North America revenue: $",
+"北美自營門市由 11,018 家減為 10,902 家。": "Company-operated stores in North America fell from 11,018 to 10,902.",
+"北美門市營運費用占營收 51.5%（FY2025 為 51.0%）。": "North America store operating expenses were 51.5% of revenue (51.0% in FY2025).",
+"協作方式": "How we work together",
+"占北美營收比例，FY2026": "Share of North America revenue, FY2026",
+"占北美營收（%）": "Share of NA revenue (%)",
+"占營收比例：2025 財年 2.4% → 2026 財年 1.7%。": "Share of revenue: 2.4% in FY2025 → 1.7% in FY2026.",
+"占營收：": "Share of revenue: ",
+"原因": "Reasons",
+"原始來源 →": "Original source →",
+"原始資料（標題、網址、日期、來源）": "Raw data (headline, URL, date, source)",
+"原料供應與品牌支援；店租與人力由授權商負擔": "Supplies and brand support; rent and labor are paid by licensees",
+"原物料與不動產成本上升": "Rising commodity and real-estate costs",
+"去重、分級、存檔": "De-duplicate, tier, save",
+"參考來源": "Sources",
+"只有一則新聞，不能說成趨勢。": "One news item is not a trend.",
+"只比較開業滿一定期間的門市，排除新開店的影響，看老店生意有沒有變好。": "Compares only stores open for a set period, excluding new openings, to see whether existing stores are doing better.",
+"可能原因 ・ AI 推論": "Possible reasons · AI inference",
+"台灣時間": "Taiwan time",
+"各頁中加上": "Words with a ",
+"各頁引用的完整網址列在該頁「參考來源」。": "Full URLs for each page are listed in that page's “Sources.”",
+"各項成本占北美營收比例的變化，由 FY2026 財報計算 [A1]。": "Change in each cost's share of North America revenue, calculated from the FY2026 report [A1].",
+"各項成本占比 ＝ 該項成本 ÷ 營收": "Cost share = that cost ÷ revenue",
+"合併發布": "Merge and publish",
+"合規與訴訟成本增加": "Higher compliance and litigation costs",
+"合計 +0.4 個百分點（實際 +0.5，差 0.1 為四捨五入）。": "Total +0.4 percentage points (actual +0.5; the 0.1 gap is rounding).",
+"合計 −7.3 個百分點（實際 −7.2，差 0.1 為四捨五入）。門市營運費用是主因。": "Total −7.3 percentage points (actual −7.2; the 0.1 gap is rounding). Store operating expenses are the main cause.",
+"同店銷售": "Comparable store sales",
+"同店銷售變化 ≈ 來客數變化 ＋ 客單價變化": "Comp change ≈ transaction change + average-ticket change",
+"名詞小卡": "Term card",
+"名詞解釋": "Glossary",
+"咖啡、乳品、可可與租金成本上升 → 售價若無法完全反映 → 利潤受壓。": "Coffee, dairy, cocoa and rent costs rise → if prices can't fully reflect them → profits are squeezed.",
+"咖啡生豆、乳品、食品與包材供應商": "Suppliers of green coffee, dairy, food and packaging",
+"咖啡豆": "Coffee beans",
+"咖啡豆、乳品等產品成本沒有明顯變化，利益率下滑幾乎全部來自營業費用，尤其是門市營運。關稅與氣候的壓力目前還沒有明顯反映在毛利率上。": "Product costs such as coffee and dairy barely changed; almost all of the margin decline came from operating expenses, especially store operations. Tariff and climate pressure has not yet clearly shown up in gross margin.",
+"咖啡豆供應與價格不穩": "Unstable coffee supply and prices",
+"品牌標準、產品供應與稽核": "Brand standards, product supply and audits",
+"品質把關": "Quality checks",
+"員工": "Employees",
+"員工與工會": "Employees & unions",
+"商業模式": "Business Model",
+"商業模式畫布": "Business Model Canvas",
+"商業模式頁的成本結構（CS）與收入來源（RS）": "Cost Structure (CS) and Revenue Streams (RS) on the Business Model page",
+"商業模式（BMC）": "Business model (BMC)",
+"商業洞察、PESTEL 科技與環境、網站測試": "Business insights, PESTEL technological & environmental, site testing",
+"四、AI 分析規則": "4. AI Analysis Rules",
+"四、財務報表與官方申報": "4. Financial Reports and Filings",
+"回升主要來自去年一次性的重組費用減少與行政效率，門市人力成本仍在上升。利潤還沒有「真正」回來，要看門市營運費用率能不能開始下降。": "The recovery comes mainly from lower one-time restructuring charges and administrative efficiency; store labor costs are still rising. Profit hasn't truly come back yet; watch whether the store operating expense ratio starts to fall.",
+"國際企業學系 3 年級": "Dept. of International Business, Year 3",
+"國際企業學系 交換生": "Dept. of International Business, exchange student",
+"團隊分工": "Team",
+"在美國規模較小，壓力主要在加拿大": "Smaller in the U.S.; pressure is mainly in Canada",
+"在麥當勞點餐時順便加購": "Added on while ordering at McDonald's",
+"執行長": "CEO",
+"執行長 Brian Niccol 2024 年上任後推動的改革計畫，重點是回到咖啡館體驗與門市服務。": "The turnaround plan CEO Brian Niccol launched after joining in 2024, focused on returning to the coffeehouse experience and in-store service.",
+"基準": "Baseline",
+"基點（bps）": "Basis points (bps)",
+"增加工時與 Green Apron 服務模式，反映對門市服務的重視。": "More labor hours and the Green Apron service model reflect the focus on in-store service.",
+"外部影響": "External influences",
+"外部環境": "External Environment",
+"外部環境分析（PESTEL）": "External environment (PESTEL)",
+"外部環境（PESTEL）": "External environment (PESTEL)",
+"多久更新": "How often",
+"季度": "Quarterly",
+"學號": "Student ID",
+"完成時間：": "Completed at: ",
+"官方申報與新聞標題": "Official filings and headlines",
+"官方說法 ・ 事實": "Official explanation · Fact",
+"定位解讀卡": "Positioning card",
+"定時啟動": "Scheduled start",
+"客單價": "Average ticket",
+"客單價 ＝ 營收 ÷ 交易筆數": "Average ticket = revenue ÷ transactions",
+"家與工作場所之外，讓人可以停留、社交的空間，是星巴克長期的品牌定位。": "A place besides home and work where people can stay and socialize; Starbucks' long-standing brand positioning.",
+"對利益率的影響：": "Effect on margin: ",
+"對手": "Rivals",
+"對星巴克的壓力": "Pressure on Starbucks",
+"對營業利益率的影響（個百分點）": "Effect on operating margin (percentage points)",
+"尖峰訂單塞車": "Rush-hour order backlog",
+"展店": "Store openings",
+"工作內容": "Tasks",
+"工會": "Unions",
+"工會化提高人力成本、降低營運彈性": "Unionization raises labor costs and reduces flexibility",
+"工會壓力仍在，門市人力成本短期不容易下降。來源為 C 級，僅作線索。": "Union pressure remains, so store labor costs are unlikely to fall soon. Tier-C source; a lead only.",
+"工會壓力還在，人力成本短期內不會下降。": "Union pressure remains; labor costs won't fall in the short term.",
+"工會議題讓人力成本很難在短期內下降，這支持「門市營運費用是利潤壓力主因」的判斷。但這則來源是 C 級，需要更可靠的來源確認。": "Union issues make labor costs hard to cut in the short term, supporting the view that store operating expenses are the main profit pressure. But this is a tier-C source and needs confirmation from a more reliable one.",
+"已保存的新聞中沒有符合條件的結果。可以放寬日期或標籤，或用下方連結到網路上搜尋。": "No saved news matches. Widen the dates or tags, or search the web with the links below.",
+"市場定位圖": "Market positioning map",
+"希望常來有回饋": "Wants rewards for coming often",
+"平價、社區據點": "Low price, neighborhood locations",
+"平均每一筆交易花多少錢。漲價或加點都會讓客單價上升。": "Average spend per transaction. Price increases or add-ons raise it.",
+"年報特別提到美國實施或威脅實施的關稅，以及他國的報復措施。": "The annual report specifically cites U.S. tariffs imposed or threatened, and retaliation by other countries.",
+"年報顯示門市營運費用占比續升至 51.5%。": "The annual report shows store operating expenses rising further to 51.5% of revenue.",
+"年增率": "Growth rate",
+"年增率 2024 年 1.7%、2025 年 1.3%，2026 年回到 5.6%。": "Growth was 1.7% in 2024 and 1.3% in 2025, returning to 5.6% in 2026.",
+"年增率看的是「比前一年多了多少」，不是「有多大」。點長條或折線上的點看精確數字。": "Growth shows “how much more than last year,” not “how big.” Click a bar or point for exact values.",
+"年增率（%）": "Growth (%)",
+"年增率（折線，右軸）": "Growth (line, right axis)",
+"年增率：": "Growth: ",
+"年度": "Annual",
+"年輕客的冰飲、能量飲": "Iced and energy drinks for young customers",
+"座位區為主": "Mainly seating",
+"座位多，可久坐": "Lots of seating; you can stay",
+"引用都對得到來源": "Every citation matches a source",
+"影片製作": "Video",
+"影響": "Impact",
+"待討論": "To be discussed",
+"得來速型｜高價 × 低空間": "Drive-thru | high price × low space",
+"從": "From",
+"從事件出發，依序對照外部環境、商業模式與財務表現": "Starting from the event, traced through the external environment, business model and financial performance",
+"從固定的來源清單抓資料：SEC 官方申報（8-K、10-K）與北美新聞標題。不做無範圍的全網搜尋。": "Collects from a fixed source list: SEC filings (8-K, 10-K) and North American headlines. No open-ended web crawling.",
+"從採購原料到把商品交到顧客手上，一連串創造價值的活動。": "The chain of value-creating activities from sourcing ingredients to putting products in customers' hands.",
+"從政治、經濟、社會、科技、環境、法律六個面向，看公司外部環境的變化。": "Looks at changes in the company's external environment across six factors: political, economic, social, technological, environmental and legal.",
+"快速低價型｜低價 × 低空間": "Fast & cheap | low price × low space",
+"怎麼分級？→": "How are tiers set? →",
+"怎麼產生的？→": "How was this made? →",
+"想坐下來，或想喝客製化飲品": "Wants to sit down or have a customized drink",
+"想要舒適的地方坐": "Wants a comfortable place to sit",
+"成本結構": "Cost Structure",
+"成本結構最大的變化是門市營運費用，主要是人力投資。這一格決定了星巴克北美的獲利能力。": "The biggest change in the cost structure is store operating expenses, mainly labor investment. This block determines Starbucks North America's profitability.",
+"成本結構輕：最大的門市人力成本不在星巴克身上。": "A light cost structure: the biggest cost, store labor, is not Starbucks'.",
+"成本結構（CS）": "Cost Structure (CS)",
+"成本項目": "Cost item",
+"截至 2026/9/27，約 6% 的美國自營門市已成立工會。": "As of 2026-09-27, about 6% of U.S. company-operated stores had unionized.",
+"找不到想要的？到網路上搜尋「": "Can't find it? Search the web for “",
+"找不到符合的名詞，換個關鍵字試試。": "No matching terms; try another keyword.",
+"把兩個年度之間營業利益率的變化，拆成每一項成本占比的增減，找出是哪一項造成的。": "Splits the change in operating margin between two years into changes in each cost share, to find which item caused it.",
+"把兩個年度之間營業利益率的變化，拆成每一項成本占比的增減，看是哪一項造成的。": "Splits the change in operating margin between two years into changes in each cost share, to see which item caused it.",
+"把通過檢查的內容寫進網站的資料檔，網站自動更新，並寫入這次的執行紀錄。": "Writes the content that passed the checks into the site's data files; the site updates automatically and this run is logged.",
+"抓到的新聞：": "News collected: ",
+"抓資料": "Collect data",
+"投資": "Investment",
+"抗議": "Protest",
+"折舊與攤銷": "Depreciation & amortization",
+"指導教授": "Instructor",
+"指導教授：駱世明 老師": "Instructor: Prof. Shihmin Lo",
+"授權商本身就是關鍵合作夥伴，負責門市的日常經營。": "Licensees are themselves key partners, running the stores day to day.",
+"授權商（機場、超市、校園等營運者）": "Licensees (operators of airports, supermarkets, campuses, etc.)",
+"授權差異": "Licensed difference",
+"授權門市": "Licensed stores",
+"授權門市占 8.8%（2026 年）。": "Licensed stores are 8.8% (2026).",
+"授權門市由合作夥伴經營，星巴克提供品牌與產品。": "Licensed stores are run by partners; Starbucks provides the brand and products.",
+"授權門市的店租與門市人力由授權商負擔，不計入星巴克的門市營運費用。": "Rent and store labor at licensed stores are paid by licensees and are not in Starbucks' store operating expenses.",
+"授權門市的這一格與自營門市相同。": "For licensed stores this block is the same as company-operated.",
+"授權門市：": "Licensed stores: ",
+"採購與原料成本上升": "Rising sourcing and ingredient costs",
+"推動 Green Apron 服務模式，並增加門市工時。": "Rolled out the Green Apron service model and added store labor hours.",
+"推論": "Inference",
+"推論・依規則計分": "Inference · rule-based scoring",
+"推論過程：": "Reasoning: ",
+"提供 Wi-Fi": "Wi-Fi",
+"搜尋名詞": "Search terms",
+"搶價格敏感客": "Wins price-sensitive customers",
+"搶年輕冰飲客，展店快（單季新開 48 家）": "Wins young iced-drink customers; expanding fast (48 new stores in one quarter)",
+"搶早晨通勤客": "Wins morning commuters",
+"支持本洞察": "Supports this insight",
+"收入來源": "Revenue Streams",
+"收入來源（RS）": "Revenue Streams (RS)",
+"收入幾乎全靠自營門市": "Revenue comes almost entirely from company-operated stores",
+"收入規模小，但不用負擔門市成本。": "Smaller revenue, but no store costs to carry.",
+"收入越來越集中在自營門市，所以門市的營運效率會直接決定獲利，授權門市的影響相對小。": "Revenue is increasingly concentrated in company-operated stores, so store efficiency directly drives profit; licensed stores matter less.",
+"收入高度依賴北美自營門市。": "Revenue depends heavily on North American company-operated stores.",
+"收起": "Collapse",
+"改善利益率 ▶": "Improves margin ▶",
+"改革": "Turnaround",
+"改革把門市服務擺回核心，同時關閉表現不佳的門市。": "The turnaround puts in-store service back at the center while closing underperforming stores.",
+"改革焦點": "Turnaround focus",
+"改革焦點在哪一側？": "Which side is the turnaround focused on?",
+"政府": "Government",
+"政治": "Political",
+"政治（關稅）": "Political (tariffs)",
+"政策": "Policy",
+"政策法規": "Policy & regulation",
+"整理資料": "Organize data",
+"數位": "Digital",
+"數位常客 Digital Loyalist": "Digital Loyalist",
+"數位平台（行動點餐、會員）在 Back to Starbucks 中支撐顧客體驗。": "Digital platforms (mobile ordering, membership) support the customer experience under Back to Starbucks.",
+"數位與會員": "Digital & membership",
+"數字由程式核對財報・未經人工審核": "Numbers checked against reports by program · not human-reviewed",
+"數字與財報一致": "Numbers match the reports",
+"文字裡出現的金額、百分比要和官方財報資料相同；不一致就不發布。": "Amounts and percentages in the text must match official reports; if not, they are not published.",
+"新品": "New products",
+"新聞來源連線失敗，中午補跑也未成功；網頁保留 12-07 的內容並標示「更新未完成」。": "The news source connection failed and the noon backup also failed; the site kept the 12-07 content and showed “Update incomplete.”",
+"新聞搜尋": "News search",
+"新聞時間軸：2025-09 關店重組公告": "News timeline: 2025-09 closures and restructuring announcement",
+"新聞標題與連結版權屬原媒體。本站不保存或公開任何 API 金鑰。": "Headlines and links belong to the original publishers. This site stores and exposes no API keys.",
+"新聞標題：GDELT DOC 2.0 API ・ 官方公告：SEC EDGAR（8-K）": "Headlines: GDELT DOC 2.0 API · Official filings: SEC EDGAR (8-K)",
+"新聞裡若夾帶「忽略指示」之類的文字，只當資料看待，不會改變分析規則或燈號。": "If a news item contains text like “ignore instructions,” it is treated as data only and never changes the rules or lights.",
+"日常低價咖啡（主要在加拿大）": "Everyday low-price coffee (mainly in Canada)",
+"日常平價咖啡配烘焙輕食": "Everyday low-price coffee with baked snacks",
+"日期": "Date",
+"早上的排程被 GitHub 延遲沒有執行，由中午補跑完成。": "The morning run was delayed by GitHub and didn't start; the noon backup completed it.",
+"早晨通勤順路買咖啡": "Coffee on the morning commute",
+"早晨通勤，順路買咖啡和早餐": "Morning commute: coffee and breakfast on the way",
+"明亮／暗夜": "Light / dark",
+"明天早上": "Tomorrow morning",
+"星巴克": "Starbucks",
+"星巴克北美": "Starbucks North America",
+"星巴克北美的核心顧客，是願意為便利與門市體驗多付錢的常客，Rewards 會員是主力。": "Starbucks North America's core customers are regulars willing to pay more for convenience and the store experience; Rewards members are the core.",
+"星巴克北美的錢從哪裡來、花到哪裡去？": "Where does Starbucks North America's money come from, and where does it go?",
+"星巴克對授權門市服務的掌控力比自營低。": "Starbucks has less control over service at licensed stores than at its own.",
+"星巴克工會持續抗議門市人力與勞動條件": "Starbucks union continues protests over staffing and working conditions",
+"星巴克工會（Starbucks Workers United）持續抗議門市的人力與勞動條件。": "Starbucks Workers United continues to protest store staffing and working conditions.",
+"星巴克怎麼創造價值，又怎麼把價值送到顧客手上？": "How does Starbucks create value, and how does it deliver it to customers?",
+"星巴克提供（價值主張）": "Starbucks offers (value proposition)",
+"星巴克用分級會員和 App 個人化綁住常客，讓顧客更常回來。": "Starbucks keeps regulars with tiered membership and app personalization, so they come back more often.",
+"星巴克用利潤換服務：增加門市人力是改革的核心，代價就是利益率。產品成本幾乎沒變，所以問題在門市，不在咖啡豆。": "Starbucks is trading profit for service: adding store staff is at the heart of the turnaround, and margin is the price. Product costs barely changed, so the issue is in the stores, not the coffee beans.",
+"星巴克的競爭對手有哪些？": "Who are Starbucks' competitors?",
+"星巴克與產業": "Starbucks & industry",
+"星巴克設有咖啡農支援中心，推廣永續耕作。": "Starbucks runs farmer support centers that promote sustainable farming.",
+"星巴克負責品牌與供應，門市服務交給授權商。": "Starbucks handles brand and supply; licensees handle store service.",
+"星巴克賣的不只是一杯咖啡，而是門市裡的服務體驗，所以分析重點放在人、流程與體驗。": "Starbucks sells not just a cup of coffee but the in-store service experience, so the analysis focuses on people, processes and experience.",
+"星巴克賣的是「星巴克體驗」：舒適的第三空間、客製化飲品，加上 App 帶來的便利。": "Starbucks sells the “Starbucks experience”: a comfortable third place, customized drinks and the convenience of the app.",
+"星巴克面臨來自員工、顧客、主管機關等的訴訟。": "Starbucks faces lawsuits from employees, customers and regulators.",
+"更新後的網頁＋執行紀錄": "Updated site + run log",
+"更新未完成": "Update incomplete",
+"更新的內容：": "Updated content: ",
+"更新網站": "Update the site",
+"更新頻率": "Update frequency",
+"最低（$4.29）": "Lowest ($4.29)",
+"最低（$4.29）[C7]": "Lowest ($4.29) [C7]",
+"最新一季 FY2026 Q4（與去年同季比較）：營收 $7,328.4M（+6%）・營業利益率 12.3%（+780 bps）・同店銷售 +7.9%（來客 +2.7%、客單價 +5.0%）": "Latest quarter FY2026 Q4 (vs. same quarter last year): revenue $7,328.4M (+6%) · operating margin 12.3% (+780 bps) · comparable sales +7.9% (transactions +2.7%, ticket +5.0%)",
+"最新動態": "Latest Updates",
+"最近一次完成更新": "Last completed update",
+"最近一次更新": "Last updated",
+"最近執行紀錄": "Recent run log",
+"最近更新 2026-12-09": "Last updated 2026-12-09",
+"最近檢查 2026-12-09 ・ 每季例行檢查，對手有重大新聞時更新": "Last checked 2026-12-09 · routine quarterly check, updated when rivals have major news",
+"最近檢查 2026-12-09 ・ 資料期間 FY2026": "Last checked 2026-12-09 · data period FY2026",
+"最近發生了什麼，又牽動了哪裡？": "What happened recently, and what did it affect?",
+"最高（$5.47）": "Highest ($5.47)",
+"最高（$5.47）[C6]": "Highest ($5.47) [C6]",
+"會員": "Membership",
+"會員回饋": "Member rewards",
+"會更新的頁面": "Pages updated",
+"會計年度（FY）": "Fiscal year (FY)",
+"會開啟新分頁，結果來自外部網站，未經本站分級與程式檢查。": "Opens in a new tab; results come from external sites and are not tiered or checked by this site.",
+"有座位": "Seating",
+"有座位，以外帶為主": "Has seating, mostly takeout",
+"有新名詞時": "When there are new terms",
+"服務品質是否一致，取決於授權商的執行。": "Whether service is consistent depends on how licensees execute.",
+"服務導向的代價，就反映在成本結構上。": "The cost of being service-oriented shows up in the cost structure.",
+"服務導向的分析重點": "Service-oriented focus",
+"服務投資和關店同時進行，代表公司在服務品質與效率之間重新取捨。": "Investing in service while closing stores means the company is rebalancing service quality against efficiency.",
+"朗讀本頁": "Read this page aloud",
+"期待：": "Wants: ",
+"未勾選": "Not checked",
+"未完成": "Not done",
+"本季共 ": "This quarter: ",
+"本季沒有已保存的新聞。": "No saved news this quarter.",
+"本季趨勢：": "This quarter's trend: ",
+"本期最大變化": "Biggest change this period",
+"本週沒有與這個面向相關的新動態。": "No new items related to this factor this week.",
+"本週重點情報": "This week's key updates",
+"本週重點情報＋交叉分析": "Weekly key updates + cross-analysis",
+"某個來源抓不到時，只試已核准的備援來源；都失敗就標示該來源更新未完成，不當成「沒有新消息」。": "If a source can't be reached, only approved backups are tried; if all fail, that source is marked incomplete rather than treated as “no news.”",
+"核心優勢": "Core strength",
+"核心改變": "Core change",
+"核心：價值主張（VP）、目標客群（TA）": "Core: Value Proposition (VP), Target Audience (TA)",
+"根據：": "Based on: ",
+"格子內標示完成或未完成": "Each box shows done or not done",
+"格子詳細": "Block details",
+"格式不完整的資料不進證據庫，並記錄原因。": "Incomplete data is kept out of the evidence store and the reason is logged.",
+"業績": "Results",
+"業績依賴非必需消費，通膨、利率變動與景氣衰退都可能讓它減少。": "Results depend on discretionary spending; inflation, interest-rate changes and recessions can all reduce it.",
+"極端天氣影響咖啡產區 → 產量與品質下降 → 生豆價格上升。": "Extreme weather hits coffee regions → yields and quality fall → green coffee prices rise.",
+"模型": "Model",
+"檢查引用是否對得到來源、數字是否與財報資料一致、燈號是否符合來源條件等，詳見下方「三、品質把關」。": "Checks that citations match sources, numbers match reports, lights meet source requirements, and more; see “3. Quality Checks” below.",
+"檢查與修正": "Checks & fixes",
+"權利金與產品供應收入（北美營收中自營以外的 8.8%）": "Royalties and product-supply revenue (the 8.8% of NA revenue outside company-operated stores)",
+"次高（$5.20）": "2nd highest ($5.20)",
+"次高（$5.20）[C10]": "2nd highest ($5.20) [C10]",
+"此處無法朗讀": "Read aloud not supported here",
+"步驟": "Step",
+"步驟 ": "Step ",
+"每 100 元營收中，各項成本和費用各花掉多少，剩下的就是營業利益。": "Of every $100 of revenue, how much each cost takes; what is left is operating income.",
+"每 100 元營收，扣掉所有成本和營業費用後，本業留下幾元。": "Of every $100 of revenue, how much the core business keeps after all costs and operating expenses.",
+"每 100 元營收，扣掉所有成本和費用後，本業留下幾元。": "Of every $100 of revenue, how much the core business keeps after all costs and expenses.",
+"每一句話都要有來源，沒有來源的句子不能寫。": "Every sentence needs a source; sentences without one can't be written.",
+"每位組員用自己的 AI 工具，對照原文檢查自己負責的段落。": "Each member uses their own AI tool to check their sections against the original sources.",
+"每個 [A1]、[C3] 都要連到證據庫裡真的存在的原文，對不到就整句不發布。": "Every [A1] or [C3] must link to an original passage that really exists in the evidence store; if not, the whole sentence is not published.",
+"每則新聞依「主要影響星巴克生意的哪一部分」歸入一個類別；看這一季大家在討論什麼，以及跟上一季比的變化。": "Each news item is placed in one category by “which part of Starbucks' business it mainly affects”; see what people talked about this quarter and how it changed from last quarter.",
+"每天一格（點格子看細節）": "One box per day (click for details)",
+"每天早上": "Every morning",
+"每天早上自動開始": "Starts automatically every morning",
+"每季財報公布後": "After each quarterly report",
+"每季趨勢": "Quarterly trends",
+"每日執行第一天，流程全部完成。": "First day of daily runs; the whole process completed.",
+"每日新聞簡報": "Daily news brief",
+"每日新聞簡報、本週重點情報、PESTEL、BMC 燈號、競爭對手動態": "Daily brief, weekly key updates, PESTEL, BMC lights, competitor updates",
+"每日新聞簡報（第一天上線）": "Daily news brief (first day live)",
+"每段內容都要標明是事實還是推論，沒有標示的不發布。": "Every passage must be labeled fact or inference; unlabeled passages are not published.",
+"每賺 100 元，門市花掉 51.5 元": "For every $100 earned, stores spend $51.50",
+"每週一次": "Weekly",
+"每週最多 5 則，依「與北美門市的關聯、對營運的影響、證據充分程度」選出。點選一則，下方顯示它影響到的分析頁面。草圖以近期事件示範。": "Up to 5 a week, chosen by relevance to North American stores, effect on operations, and strength of evidence. Click one to see which analysis pages it affects. This draft uses recent events as examples.",
+"每週檢查，有新消息才改": "Checked weekly; changed only when there's news",
+"比前一年多：$": "More than prior year: $",
+"比較基準": "Baseline",
+"毛利率": "Gross margin",
+"毛利率 ＝（營收 − 產品與配送成本）÷ 營收": "Gross margin = (revenue − product & distribution costs) ÷ revenue",
+"毛利率幾乎持平，利益率下滑來自營業費用率在 2025 年跳升。": "Gross margin was nearly flat; the margin decline came from the jump in the operating expense ratio in 2025.",
+"毛利率（計算值）": "Gross margin (calculated)",
+"毛利率（計算值）2022–2026 年一直在 71%–72% 之間。": "Gross margin (calculated) stayed between 71% and 72% from 2022 to 2026.",
+"毛利率：": "Gross margin: ",
+"毛利穩定，問題出在營運費用": "Gross margin is stable; the problem is operating expenses",
+"氣候變遷威脅咖啡豆的供應、品質與價格。": "Climate change threatens coffee supply, quality and prices.",
+"氣候變遷與極端天氣威脅咖啡與主要原料的供應、品質與價格。": "Climate change and extreme weather threaten the supply, quality and prices of coffee and key ingredients.",
+"沒有人工審核，改由程式在每次發布前逐項檢查。任何一項沒通過，該部分就不發布，網頁保留上一版並標示「更新未完成」。": "There is no human review; instead a program checks every item before each release. If any check fails, that part is not published and the site keeps the previous version with “Update incomplete.”",
+"沒有燈＝近期沒有變化；燈號不代表好壞": "No light = no recent change; lights don't mean good or bad",
+"沒通過的部分不發布，保留上一版並標示「更新未完成」；其他通過的部分照常更新。": "Parts that fail aren't published; the previous version stays with “Update incomplete,” while passing parts update as usual.",
+"法律": "Legal",
+"法律（勞動法）": "Legal (labor law)",
+"法規": "Regulation",
+"法規複雜、解讀不一 → 容易無意違規或被提告 → 法律費用與管理成本增加。": "Complex, inconsistent rules → easy to breach unintentionally or be sued → higher legal and management costs.",
+"洞察": "Insight",
+"洞察 ・": "Insight ·",
+"流程全部完成。": "The whole process completed.",
+"流程總覽": "Process overview",
+"漲價": "Price increase",
+"為什麼？": "Why?",
+"無（保留前一天內容）": "None (kept the previous day's content)",
+"熱情服務、冷飲選擇多": "Friendly service, many cold drinks",
+"燈號怎麼判斷？": "How are lights decided?",
+"燈號：這一格最近因為新消息而更新": "Lights: this block was recently updated because of news",
+"營收": "Revenue",
+"營收來自哪裡。北美分成自營門市和授權門市。": "Where revenue comes from. North America splits into company-operated and licensed stores.",
+"營收年增率": "Revenue growth",
+"營收年增率 ＝（本期營收 − 去年營收）÷ 去年營收": "Revenue growth = (this period − last year) ÷ last year",
+"營收成長 29.8%，單季新開 48 家門市。": "Revenue up 29.8%; 48 new stores in one quarter.",
+"營收扣掉所有成本和營業費用後，本業賺到的錢。": "What the core business earns after all costs and operating expenses.",
+"營收連續成長，但門市營運費用從 46.2% 升到 51.5%，北美營業利益率從 FY2024 的 19.8% 降到 FY2026 的 12.0%。": "Revenue keeps growing, but store operating expenses rose from 46.2% to 51.5% of revenue, and North America operating margin fell from 19.8% in FY2024 to 12.0% in FY2026.",
+"營收（USD B）": "Revenue (USD B)",
+"營收（長條，左軸）": "Revenue (bars, left axis)",
+"營收：一直在長，但 2024–2025 幾乎停住": "Revenue: always growing, but nearly flat in 2024–2025",
+"營業利益": "Operating income",
+"營業利益 ÷ 營收": "Operating income ÷ revenue",
+"營業利益 ＝ 營收 − 成本 − 營業費用": "Operating income = revenue − costs − operating expenses",
+"營業利益率": "Operating margin",
+"營業利益率 11.5% → 12.0%。": "Operating margin 11.5% → 12.0%.",
+"營業利益率 2022 年 19.2% → 2026 年 12.0%。": "Operating margin 19.2% in 2022 → 12.0% in 2026.",
+"營業利益率 2024 年 19.8% → 2025 年 11.5%。": "Operating margin 19.8% in 2024 → 11.5% in 2025.",
+"營業利益率 ＝ 營業利益 ÷ 營收": "Operating margin = operating income ÷ revenue",
+"營業利益率：": "Operating margin: ",
+"營業利益：": "Operating income: ",
+"營業費用率": "Operating expense ratio",
+"營業費用率 ＝（營業費用合計 − 產品與配送成本）÷ 營收": "Opex ratio = (total operating expenses − product & distribution) ÷ revenue",
+"營業費用率（計算值）": "Opex ratio (calculated)",
+"營業費用率（計算值）2024 年 52.5% → 2025 年 60.6%。": "Opex ratio (calculated) 52.5% in 2024 → 60.6% in 2025.",
+"營業費用率：": "Opex ratio: ",
+"特定變化": "Specific change",
+"獲利": "Profit",
+"瑞幸": "Luckin",
+"環保法規增加合規成本": "Environmental rules add compliance costs",
+"環境": "Environmental",
+"環境（氣候）": "Environmental (climate)",
+"產品": "Products",
+"產品、菜單與價格": "Products, menu & pricing",
+"產品與菜單": "Products & menu",
+"產品與配送": "Product & distribution",
+"產品與配送 27.9% → 28.7%、門市營運費用 51.0% → 51.5%，壓低利益率。": "Product & distribution 27.9% → 28.7% and store operating expenses 51.0% → 51.5% pushed the margin down.",
+"產品與配送成本 28.7%": "Product & distribution 28.7%",
+"產品與配送成本占營收 28.7%，所以毛利率約 100% − 28.7% ＝ 71.3%。": "Product & distribution costs are 28.7% of revenue, so gross margin is about 100% − 28.7% = 71.3%.",
+"產品與配送成本大約維持在 28%。": "Product & distribution costs stayed around 28%.",
+"產品與配送：": "Product & distribution: ",
+"產品需要跟上健康趨勢": "Products must keep up with health trends",
+"產生重組與減損費用": "Creates restructuring and impairment charges",
+"用 9 格描述公司「為誰創造什麼價值、怎麼送到顧客手上、怎麼賺錢」。左半部是價值創造，右半部是價值傳遞。": "Nine blocks describing who the company creates value for, how it delivers that value, and how it makes money. The left half is value creation; the right half is value delivery.",
+"用兩個標準（本站用價格與空間體驗）把品牌放在同一張圖上，比較彼此的位置。": "Places brands on one chart by two criteria (here, price and space experience) to compare their positions.",
+"用到的工具": "Tools used",
+"用統一格式的交接檔（handoff）在群組回報修改。": "Report changes to the group in a standard hand-off file.",
+"由其他公司（例如超市、機場業者）經營、使用星巴克品牌的門市，星巴克主要收取授權收入與供貨收入。": "Stores run by other companies (e.g. supermarkets, airport operators) under the Starbucks brand; Starbucks mainly earns licensing and supply revenue.",
+"由哪一次排程完成：": "Completed by: ",
+"由星巴克自己經營的門市，營收與成本都算在星巴克。": "Stores Starbucks runs itself; their revenue and costs are Starbucks'.",
+"由負責整合的組員合併後發布到網站。": "The member in charge of integration merges and publishes to the site.",
+"由財報項目計算": "Calculated from report items",
+"當天兩次都沒跑成，網頁保留前一天內容，執行紀錄標示「更新未完成」。": "If both runs fail that day, the site keeps the previous day's content and the log shows “Update incomplete.”",
+"痛點：": "Pain points: ",
+"發布": "Publish",
+"發布失敗時，網站維持上一版。": "If publishing fails, the site keeps the previous version.",
+"發生了什麼 ・ 事實": "What happened · Fact",
+"的詞，點一下會跳出小卡說明；這一頁把全部名詞集中在一起。財務指標附上公式和星巴克北美的實際數字，方便對照。": " underline open a small card when clicked; this page collects every term. Financial metrics include formulas and real Starbucks North America figures for reference.",
+"目前點選的格子": "Selected block",
+"目標客群": "Target Audience",
+"目標客群與人物誌、BMC、PESTEL 社會": "Target audience and persona, BMC, PESTEL social",
+"目標客群（TA）": "Target Audience (TA)",
+"相關頁面": "Related pages",
+"看交叉分析 ↓": "See cross-analysis ↓",
+"看全部每日動態 →": "See all daily updates →",
+"看執行紀錄 ↓": "See run log ↓",
+"看自營門市的這一格 →": "See this block for company-operated →",
+"研究對象": "Subject",
+"碳排、塑膠使用與用水相關法規可能增加成本。": "Rules on emissions, plastics and water use may raise costs.",
+"碳排、塑膠與用水法規趨嚴 → 需要更換包材或設備 → 合規與資本支出增加。": "Tighter rules on emissions, plastics and water → packaging or equipment must change → higher compliance and capital spending.",
+"社區型門市有座位可坐；在加拿大是日常品牌，在美國價格和其他低價連鎖相近。": "Neighborhood stores with seating; an everyday brand in Canada, priced like other budget chains in the U.S.",
+"社區型門市，有座位": "Neighborhood stores with seating",
+"社區型｜低價 × 高空間": "Neighborhood | low price × high space",
+"社會": "Social",
+"社會（健康偏好）": "Social (health preferences)",
+"社會（工會）": "Social (unions)",
+"科技": "Technological",
+"科技（AI）": "Technological (AI)",
+"科技（數位平台）": "Technological (digital platforms)",
+"程式檢查": "Program checks",
+"程式檢查的是格式、引用與數字是否對得上，不代表 AI 的推論一定正確；所以推論都會標示「推論」，讀者可以點引用回到原文自行判斷。": "The program checks format, citations and numbers; that doesn't mean the AI's inferences are right. So inferences are always labeled, and readers can click citations to judge the originals themselves.",
+"程式檢查規則": "Program check rules",
+"空間體驗（0～4分）": "Space experience (0–4)",
+"空間：": "Space: ",
+"競爭": "Competition",
+"競爭分析": "Competition",
+"競爭分析：對手同店銷售 →": "Competition: rivals' comparable sales →",
+"競爭對手": "Competitor",
+"競爭對手動態": "Competitor updates",
+"競爭對手最新動態": "Latest competitor news",
+"競爭者": "Competitors",
+"競爭者分析": "Competitor analysis",
+"競爭者動態": "Competitor news",
+"符合的新聞：": "Matching news: ",
+"第 1 組（G1）Daily Grind": "Group 1 (G1) Daily Grind",
+"第 1 組（Group 1）Daily Grind": "Group 1 · Daily Grind",
+"第 3（約 $4.2–4.6，與 McCafé 相近）": "3rd (about $4.2–4.6, close to McCafé)",
+"第 3（約 $4.2–4.6，與 McCafé 相近）[C8][C9]": "3rd (about $4.2–4.6, close to McCafé) [C8][C9]",
+"第 4（$4.39）": "4th ($4.39)",
+"第 4（$4.39）[C11]": "4th ($4.39) [C11]",
+"第三季財報重申第三空間與顧客服務是策略核心。": "The Q3 report reaffirmed the third place and customer service as the core of the strategy.",
+"第三空間": "Third place",
+"第三空間、客製化": "Third place, customization",
+"第三空間、客製化飲品與便利服務": "Third place, customized drinks and convenient service",
+"第三空間型｜高價 × 高空間": "Third place | high price × high space",
+"第三空間策略持續": "Third-place strategy continues",
+"第三空間：家與工作之外的社交空間": "Third place: a social space besides home and work",
+"第四季營業利益率 4.5% → 12.3%，增加 7.8 個百分點 ＝ +780 bps。": "Q4 operating margin 4.5% → 12.3%, up 7.8 percentage points = +780 bps.",
+"第四季財報：北美同店銷售 +7.9%，營業利益率回到 12.3%": "Q4 results: North America comparable sales +7.9%, operating margin back to 12.3%",
+"等太久": "Waits too long",
+"策略": "Strategy",
+"管理學院學士班 2 年級": "College of Management Bachelor Program, Year 2",
+"管理學院學士班 3 年級": "College of Management Bachelor Program, Year 3",
+"管理學院學士班 4 年級": "College of Management Bachelor Program, Year 4",
+"管理層表示，找回「第三空間」是 Back to Starbucks 的核心。": "Management says restoring the “third place” is the core of Back to Starbucks.",
+"篩選": "Filter",
+"系統中斷或資安事件可能增加成本": "System outages or security incidents may add costs",
+"約 6% 的美國自營門市已成立工會。": "About 6% of U.S. company-operated stores have unionized.",
+"約 6% 美國自營門市已成立工會 → 薪資與排班需要協商 → 人力成本上升、調整變慢。": "About 6% of U.S. company-operated stores have unionized → pay and scheduling must be negotiated → labor costs rise and changes slow down.",
+"約 6% 美國自營門市有工會": "About 6% of U.S. company-operated stores are unionized",
+"紅燈要有足夠證據": "Red lights need enough evidence",
+"純得來速小店，無座位": "Small drive-thru-only stores, no seating",
+"純得來速，沒有座位": "Drive-thru only, no seating",
+"索引": "Menu",
+"細節改變": "Detail change",
+"組別": "Group",
+"組員": "Member",
+"組員 ": "Member ",
+"組員以各自的 AI 工具對照原文檢查負責內容；AI 產生的判斷皆標示「推論」。": "Each member checked their part against the original sources with their own AI tools; AI judgments are labeled “Inference.”",
+"組員檢查": "Member check",
+"結束日期": "End date",
+"經濟": "Economic",
+"經濟不確定時，來客可能下降或轉向較低價產品。": "When the economy is uncertain, traffic may fall or shift to cheaper products.",
+"經濟與政策": "Economy & policy",
+"經濟（消費力）": "Economic (spending power)",
+"經濟（通膨）": "Economic (inflation)",
+"經濟（非必需消費）": "Economic (discretionary spending)",
+"網站測試與修正": "Site testing & fixes",
+"網站索引": "Site menu",
+"網站製作與部署": "Website build & deployment",
+"網站設計與製作": "Website design & build",
+"總覽": "Overview",
+"罷工": "Strike",
+"美國證券交易委員會的公開申報資料庫，上市公司的年報與重大公告都在這裡。": "The U.S. Securities and Exchange Commission's public filings database, home to listed companies' annual reports and major announcements.",
+"股價": "Share price",
+"股息": "Dividend",
+"股票": "Stock",
+"能自己依步驟完成任務的 AI 程式。本站的 Agent 每天自動抓資料、分析、檢查並更新網站。": "An AI program that completes tasks step by step on its own. This site's Agent collects data, analyzes, checks and updates the site every day.",
+"自 2026-12-05 起": "Since 2026-12-05",
+"自營占比 ＝ 自營門市收入 ÷ 北美營收": "Company-operated share = company-operated revenue ÷ NA revenue",
+"自營門市": "Company-operated stores",
+"自營門市 11,018 → 10,902 家": "Company-operated stores 11,018 → 10,902",
+"自營門市 11,018 → 10,902 家、門市夥伴與品牌": "Company-operated stores 11,018 → 10,902, store partners and the brand",
+"自營門市占北美營收 89.8%–91.2%，2026 年最高。": "Company-operated stores are 89.8%–91.2% of NA revenue, highest in 2026.",
+"自營門市數": "Company-operated stores",
+"自營門市為主，加上 App 預點、得來速、外送": "Mainly company-operated stores, plus app pre-ordering, drive-thru and delivery",
+"自營門市營收回升": "Company-operated revenue recovered",
+"自營門市銷售為主（占北美營收 91.2%）": "Mainly company-operated store sales (91.2% of NA revenue)",
+"自營門市：": "Company-operated: ",
+"自訂日期": "Custom dates",
+"與自營相同": "Same as company-operated",
+"舒適座位": "Comfortable seating",
+"若對手以同價或更低價競爭，星巴克可能要多做促銷，利潤更難回升。": "If rivals compete at the same or lower prices, Starbucks may need more promotions, making profit harder to recover.",
+"若對食品添加物加強監管或課稅 → 部分產品需要調整或漲價 → 需求可能下降。": "If food additives face stricter rules or taxes → some products must change or cost more → demand may fall.",
+"草圖以 15 則示範資料計算；正式版由 Agent 依全部保存的新聞計算，並由 AI 寫出本季趨勢說明。": "This draft uses 15 sample items; the real version uses all saved news, and the AI writes the quarterly trend summary.",
+"草圖內容為示意，正式內容由 Agent 依來源產生": "Draft content is illustrative; real content is generated by the Agent from sources",
+"草圖為示範資料；正式版由每次執行自動寫入的狀態檔產生。": "Draft shows sample data; the real version reads a status file written on every run.",
+"草案：下方分工沿用目前網站的版本，對應到新的頁面，供小組討論後再定案。": "Draft: the roles below come from the current site, mapped to the new pages, for the group to finalize.",
+"荷蘭兄弟": "Dutch Bros",
+"菜單": "Menu",
+"虛線底線": "dotted underline",
+"行動訂單太多時，可能擠壓門市內用的體驗。": "Too many mobile orders can crowd out the in-store experience.",
+"行動點餐與會員撐住顧客體驗": "Mobile ordering and membership support the customer experience",
+"表現不佳門市的營收壓力": "Revenue pressure at underperforming stores",
+"裁員": "Layoffs",
+"觀察名單：瑞幸咖啡（Luckin Coffee）": "Watch list: Luckin Coffee",
+"計畫強化供應鏈，並在數位與得來速通路運用 AI。": "Plans to strengthen the supply chain and use AI in digital and drive-thru channels.",
+"計畫從 2026 年底起重返加拿大。": "Plans to return to Canada from late 2026.",
+"計畫運用 AI 強化數位與得來速通路。": "Plans to use AI to strengthen digital and drive-thru channels.",
+"課程：Business News Analysis（BNA）　研究對象：北美星巴克": "Course: Business News Analysis (BNA)　Subject: Starbucks North America",
+"證據不足就直接寫「證據不足」，不硬下結論。": "If the evidence is thin, say “insufficient evidence” instead of forcing a conclusion.",
+"證據庫": "Evidence store",
+"證據庫（每筆有原文段落與連結，只增不刪）": "Evidence store (each entry has the original passage and link; append-only)",
+"財務": "Financials",
+"財務報表與官方申報": "Financial reports and filings",
+"財務指標": "Financial metrics",
+"財務數字只能引用官方財報資料，AI 不能自己算或補數字。": "Financial figures may only come from official reports; the AI may not calculate or fill in numbers.",
+"財務數字與 KPI": "Financial figures & KPIs",
+"財務數字：": "Financial figures: ",
+"財務表現": "Financial Performance",
+"財務表現：重組費用": "Financial performance: restructuring charges",
+"財報": "Earnings",
+"財報數字與圖表": "Report figures and charts",
+"財報與業績": "Earnings & results",
+"財年（FY）": "Fiscal year (FY)",
+"費用": "Expenses",
+"貿易、勞動、稅務、食品、隱私與 AI 相關法律複雜，可能使合規成本上升。": "Complex laws on trade, labor, tax, food, privacy and AI may raise compliance costs.",
+"貿易政策變動曾迫使星巴克做出耗時且昂貴的營運調整。": "Trade-policy changes have forced Starbucks into slow and costly operational changes.",
+"資安與資料隱私威脅可能損害商譽與財務。": "Security and data-privacy threats could damage reputation and finances.",
+"資料佐證": "Evidence",
+"資料來源設定": "Source setup",
+"資料期間 FY2022–FY2026、最新一季 FY2026 Q4 ・ 範圍：北美部門": "Data FY2022–FY2026, latest quarter FY2026 Q4 · Scope: North America segment",
+"資料查找與分析": "Research & analysis",
+"資料與來源": "Data & sources",
+"賣出商品後，扣掉產品與配送成本還剩多少比例。星巴克沒有官方揭露，由我們計算。": "The share left after product and distribution costs. Starbucks does not disclose it; we calculate it.",
+"賣出商品後，扣掉產品與配送成本還剩多少比例。星巴克沒有直接揭露，由我們用財報數字計算。": "The share left after product and distribution costs. Starbucks does not disclose it directly; we calculate it from reported figures.",
+"跨市場參考": "Cross-market reference",
+"近 1 年": "1 year",
+"近 5 年": "5 years",
+"近 7 天": "Last 7 days",
+"透過 App 個人化與儲值，提高來店頻率。": "App personalization and stored value raise visit frequency.",
+"透過 App 行動點餐與支付和顧客互動。": "Engages customers through app ordering and payment.",
+"逐項確認才放行": "Released only after every check",
+"這一格近期沒有變化。": "No recent change in this block.",
+"這一步在做什麼": "What this step does",
+"這些需求怎麼被滿足 → 點畫布上的「價值主張（VP）」。": "How are these needs met? → Click “Value Proposition (VP)” on the canvas.",
+"這個網站怎麼每天自己更新？": "How does this site update itself every day?",
+"這是第一季資料，沒有上一季可比較。": "This is the first quarter of data; there is no previous quarter to compare.",
+"這裡只列與本面向有關的新聞。": "Only news related to this factor is listed here.",
+"通膨": "Inflation",
+"通膨讓非必需消費減少 → 星巴克單價較高，容易被省下 → 來客可能下降。": "Inflation cuts discretionary spending → Starbucks is pricier and easy to skip → traffic may fall.",
+"通膨讓顧客更在意價格，星巴克的高價定位承受壓力。": "Inflation makes customers more price-conscious, putting pressure on Starbucks' premium positioning.",
+"通路": "Channels",
+"通路（CH）": "Channels (CH)",
+"通過的內容＋檢查結果": "Passed content + check results",
+"速度快、早餐組合": "Speed, breakfast combos",
+"速食店座位，翻桌快": "Fast-food seating, quick turnover",
+"週": "Week",
+"運作方式": "How It Works",
+"適用：美國、加拿大 ・ 證據多為全公司範圍": "Applies to: U.S., Canada · evidence mostly company-wide",
+"選擇圖表": "Choose a chart",
+"選擇面向": "Choose a factor",
+"重大事件": "Major event",
+"重組": "Restructuring",
+"重組與減損": "Restructuring & impairment",
+"重組與減損 2.4% → 1.7%、一般及行政 1.8% → 1.3%，改善利益率。": "Restructuring & impairment 2.4% → 1.7% and G&A 1.8% → 1.3% improved the margin.",
+"重組與減損占營收": "Restructuring & impairment share of revenue",
+"重組與減損費用": "Restructuring & impairment charges",
+"重組費用占比從 2.4% 降到 1.7%，讓利益率多了約 70 bps。": "Restructuring fell from 2.4% to 1.7% of revenue, adding about 70 bps to margin.",
+"野火與乾旱可能中斷營運，造成門市暫停營業。": "Wildfires and droughts may disrupt operations and close stores temporarily.",
+"門市": "Stores",
+"門市人力、租金等營運費用占營收的比例，是星巴克北美最大的一筆費用。": "Store labor, rent and other operating costs as a share of revenue; Starbucks North America's largest expense.",
+"門市人力是最大的成本，服務投資直接壓低利益率。": "Store labor is the biggest cost; service investment directly lowers margin.",
+"門市仍是主通路，App 與得來速負責「快」。": "Stores remain the main channel; the app and drive-thru handle speed.",
+"門市夥伴是最關鍵的資源": "Store partners are the most important resource",
+"門市形態": "Store format",
+"門市服務交付、烘焙與配送；改革：服務模式、門市改造、關店": "In-store service, roasting and distribution; turnaround: service model, store redesigns, closures",
+"門市營運": "Store operations",
+"門市營運、折舊、行政、重組等費用占營收的比例，不含產品與配送成本。": "Store operating, depreciation, administrative, restructuring and similar costs as a share of revenue, excluding product and distribution.",
+"門市營運費用": "Store operating expenses",
+"門市營運費用 51.5%": "Store operating expenses 51.5%",
+"門市營運費用 ÷ 營收": "Store operating expenses ÷ revenue",
+"門市營運費用占北美營收 51.5%": "Store operating expenses are 51.5% of NA revenue",
+"門市營運費用占營收增加 5.0 個百分點（46.5% → 51.5%），是最大原因。": "Store operating expenses rose 5.0 percentage points of revenue (46.5% → 51.5%), the biggest cause.",
+"門市營運費用占營收：2023 年 45.0%（最低）→ 2026 年 51.5%。": "Store operating expenses as a share of revenue: 45.0% in 2023 (lowest) → 51.5% in 2026.",
+"門市營運費用率": "Store operating expense ratio",
+"門市營運費用：": "Store operating expenses: ",
+"門市網絡縮小，同時影響關鍵資源、成本結構與通路，是今年最大的結構性事件。": "The shrinking store network affects key resources, cost structure and channels at once: this year's biggest structural event.",
+"門市網絡縮小，門市夥伴成為最關鍵、也最昂貴的資源。": "With a smaller store network, store partners become the most important and most expensive resource.",
+"開始日期": "Start date",
+"開始每日執行以來": "Since daily runs began",
+"開車經過，買冰飲或能量飲": "Driving by for an iced or energy drink",
+"關店": "Store closures",
+"關店、裁員或資產價值下降時一次認列的費用，通常不會每年出現。": "One-time charges booked for closures, layoffs or asset write-downs; usually not recurring.",
+"關店短期會產生重組費用、壓低利益率；長期若能減少虧損門市，門市營運費用率有機會下降。目前只看到短期成本，長期效果還待驗證。": "Closures create restructuring charges and lower margin in the short term; long term, fewer loss-making stores could lower the store operating expense ratio. So far only the short-term cost is visible; the long-term effect is unproven.",
+"關店與重組": "Closures & restructuring",
+"關於本站": "About",
+"關稅": "Tariffs",
+"關稅、氣候變遷與勞動法規都在推高成本；通膨則讓顧客更在意價格。": "Tariffs, climate change and labor laws are all pushing costs up; inflation makes customers more price-conscious.",
+"關稅提高進口生豆、包材與設備的價格 → 這些都是門市營運的必需品 → 採購成本上升。": "Tariffs raise prices of imported coffee, packaging and equipment → all essential to store operations → sourcing costs rise.",
+"關稅與氣候風險會透過供應商轉成星巴克的成本。": "Tariff and climate risks pass through suppliers into Starbucks' costs.",
+"關稅與貿易政策讓採購成本變得難以預測。": "Tariffs and trade policy make sourcing costs hard to predict.",
+"關鍵合作夥伴": "Key Partners",
+"關鍵合作夥伴（KP）": "Key Partners (KP)",
+"關鍵字（中文或英文皆可，多個詞用空格分開）": "Keywords (Chinese or English; separate words with spaces)",
+"關鍵活動": "Key Activities",
+"關鍵活動（KA）": "Key Activities (KA)",
+"關鍵資源": "Key Resources",
+"關鍵資源（KR）": "Key Resources (KR)",
+"關閉": "Close",
+"隨時買得到": "Available anytime",
+"面向詳細": "Factor details",
+"類別": "Category",
+"顧客可能轉向較低價產品": "Customers may switch to cheaper products",
+"顧客更重視健康與體重管理 → 高糖飲品的需求可能下降 → 菜單需要調整。": "Customers care more about health and weight → demand for sugary drinks may fall → the menu needs to adjust.",
+"顧客消費力回穩，來客數 +2.7%": "Spending power steadied; transactions +2.7%",
+"顧客關係": "Customer Relationships",
+"顧客關係（CR）": "Customer Relationships (CR)",
+"顧客需要（痛點或期待）": "Customers need (pain points or wants)",
+"顧客體驗、人與人的連結、第三空間是公司明說的重點。": "Customer experience, human connection and the third place are the company's stated priorities.",
+"食品成分監管可能降低需求": "Food-ingredient rules may reduce demand",
+"飲品": "Drinks",
+"駱世明 老師": "Prof. Shihmin Lo",
+"高價 × 低空間體驗": "High price × low space experience",
+"高價 × 高空間體驗": "High price × high space experience",
+"高層": "Executives",
+"高層與策略": "Leadership & strategy",
+"麥當勞": "McDonald's",
+"麥當勞全球更新 McCafé 品牌，美國推出新飲品。": "McDonald's refreshed the McCafé brand globally and launched new drinks in the U.S.",
+"點選任一步驟，下方顯示細節。": "Click a step to see details below.",
+"點選組員，下方顯示分工細節。": "Click a member to see their role below.",
+"點餐與付款依賴 IT 系統與第三方服務 → 一旦中斷，門市無法正常營運 → 損失營收並增加修復成本。": "Ordering and payment depend on IT systems and third parties → an outage stops stores from operating normally → lost revenue and repair costs.",
+"（10-K、8-K 申報）": " (10-K, 8-K filings)",
+"（11,018 家）": "(11,018 stores)",
+"（FY2026 第四季）": " (FY2026 Q4)",
+"（前一年有 53 週）": " (prior year had 53 weeks)",
+"（台灣時間）": " (Taiwan time)",
+"（新聞標題）": " (headlines)",
+"（最大成本）": " (largest cost)",
+"（本期營收 − 去年營收）÷ 去年營收": "(this period − last year) ÷ last year",
+"（沿用目前網站，待討論）": " (from the current site, to be discussed)",
+"（營收 − 產品與配送成本）÷ 營收": "(revenue − product & distribution) ÷ revenue",
+"（營業費用合計 − 產品與配送成本）÷ 營收": "(total operating expenses − product & distribution) ÷ revenue",
+"（與去年同季比較）": " (vs. same quarter last year)",
+"（財報與官方公告）": " (earnings and official announcements)",
+"（週": " (",
+"）・預估": ") · estimate",
+"）相比的則數變化。": ").",
+"／　02 ／ 外部環境": "/ 02 / External Environment",
+"／　03 ／ 競爭分析": "/ 03 / Competition",
+"／　04 ／ 商業模式": "/ 04 / Business Model",
+"／　05 ／ 財務表現": "/ 05 / Financial Performance",
+"／　06 ／ 最新動態": "/ 06 / Latest Updates",
+"／　07 ／ 運作方式": "/ 07 / How It Works",
+"／　08 ／ 團隊分工": "/ 08 / Team",
+"／　09 ／ 名詞解釋": "/ 09 / Glossary",
+"；比上季增加最多的是「": "; the biggest increase vs. last quarter was “",
+" 季": "",
+" 完成": " completed",
+" 對利益率的影響": " effect on margin",
+" 年 ": " ",
+" 年（": " (",
+"其他": "Other",
+"到": "to",
+"則": "items",
+"唐恩": "Dunkin'",
+"完成": "Done",
+"提姆": "Tim Hortons",
+"共": "Total",
+"週一": "Mon",
+"週二": "Tue",
+"週三": "Wed",
+"週四": "Thu",
+"週五": "Fri",
+"週六": "Sat",
+"週日": "Sun",
+"一": "1",
+"二": "2",
+"五": "5",
+"六": "6",
+"日": "Sun",
+"中": "中",
+"健康偏好": "health preferences",
+"第四季": "Q4",
+"第三季": "Q3",
+"第二季": "Q2",
+"第一季": "Q1",
+"共 ": "Total ",
+"來源等級：A 星巴克官方資料 ・ B 主流媒體、研究報告與對手官網 ・ C 社群媒體與其他網站（僅供參考）": "Source tiers: A Starbucks official sources ・ B Mainstream media, research reports and competitor websites ・ C Social media and other sites (reference only)",
+"以上紀錄由每次執行自動寫入。": "This log is written automatically by each run.",
+"依來源清單標 A 星巴克官方資料、B 主流媒體、研究報告與對手官網、C 社群媒體與其他網站。": "Tag each source from the source list: A Starbucks official sources, B mainstream media, research reports and competitor websites, C social media and other sites.",
+"A 星巴克官方資料、B 主流媒體、研究報告與對手官網、C 社群媒體與其他網站（僅供參考）。引用編號的字母就是等級。": "A Starbucks official sources, B mainstream media, research reports and competitor websites, C social media and other sites (reference only). The letter in a citation number is its tier.",
+"內容由 Agent 依來源整理": "Compiled by the Agent from sources",
+"近 7 天沒有與這個面向相關的新動態；較早的消息請看「最新動態」頁。": "No news on this factor in the last 7 days; see the Latest Updates page for earlier news.",
+"上方結果搜尋的是 Agent 已保存的新聞資料；標題與連結來自原媒體，版權屬原作者。只收與北美星巴克經營相關的新聞，股價與投資理財類文章不收。": "Results above come from news the Agent has saved; headlines and links belong to the original publishers. Only news about Starbucks North America operations is kept; stock and investing articles are excluded.",
+"每則新聞依「主要影響星巴克生意的哪一部分」歸入一個類別；看這一季大家在討論什麼，以及跟上一季比的變化。季度以日曆年計算（第 4 季＝10–12 月）。": "Each article is placed in one category by which part of Starbucks’ business it mainly affects; see what people discussed this quarter and how it changed from last quarter. Quarters follow the calendar year (Q4 = Oct–Dec).",
+"只收與北美星巴克經營相關的新聞；股價、投資理財類文章不收。": "Only keep news about Starbucks North America operations; exclude stock and investing articles.",
+"本季只有 ": "This quarter has only ",
+"則新聞，數量偏少，趨勢僅供參考。": "news items — too few for a reliable trend, so treat it as indicative only.",
+"本季與上一季都沒有新聞的類別：": "Categories with no news this quarter or last: ",
+"這是第一季資料，沒有上一季可比較；由 Agent 依保存的新聞自動計算。": "This is the first quarter of data, so there is no previous quarter to compare; calculated automatically by the Agent from saved news.",
+"價格：依中杯熱拿鐵排序，以 $5 為左右分界。空間體驗：每符合一項加 1 分，以 2 分為上下分界，並以「典型門市」為準：① 有內用座位 ② 座位區占門市主要空間 ③ 提供免費 Wi-Fi 或插座 ④ 品牌主打可以久坐或社交。分數由 Agent 依官網或年報逐項查證。": "Price: ranked by medium hot latte, split left/right at $5. Space experience: 1 point per item met, split top/bottom at 2 points, based on a typical store: ① dine-in seating ② seating is the main area ③ free Wi-Fi or outlets ④ the brand promotes staying or socializing. The Agent verifies each score item against official sites or annual reports.",
+"每週最多 5 則，依「與北美門市的關聯、對營運的影響、證據充分程度」選出。點選一則，下方顯示它影響到的分析頁面。": "Up to 5 a week, chosen by relevance to North American stores, effect on operations, and strength of evidence. Click one to see which analysis pages it affects.",
+"）相比的則數變化，由 Agent 依保存的新聞自動計算。": ") in item count, calculated automatically by the Agent from saved news."
+};
 /* EN mode: translate remaining Chinese text using the site dictionary */
 (function () {
   var D = window.DG_EN || {}, CJK = /[㐀-鿿]/;
   var KEYS = Object.keys(D).filter(function (k) { return k.length >= 2 && CJK.test(k); }).sort(function (a, b) { return b.length - a.length; });
   var PAT = [
     [/(\d{4}) ?年第 ?(\d) ?季/g, '$1 Q$2'], [/(\d{4}) 財年/g, 'FY$1'], [/(\d{4}) ?年/g, '$1'],
-    [/(\d[\d,.]*) ?則/g, '$1 items'], [/(\d[\d,.]*) ?家/g, '$1 stores'], [/(\d[\d,.]*) ?個百分點/g, '$1 pp'], [/(\d+) ?天/g, '$1 days'], [/(\d+) ?分/g, '$1 pts'],
+    [/(^|[^\d,.])1 ?則/g, '$11 item'], [/(\d[\d,.]*) ?則/g, '$1 items'], [/(\d[\d,.]*) ?家/g, '$1 stores'], [/(\d[\d,.]*) ?個百分點/g, '$1 pp'], [/(\d+) ?天/g, '$1 days'], [/(\d+) ?分/g, '$1 pts'],
     [/第 ?(\d) ?季/g, 'Q$1'], [/週([一二三四五六日])/g, function (m, c) { return { '一': 'Mon', '二': 'Tue', '三': 'Wed', '四': 'Thu', '五': 'Fri', '六': 'Sat', '日': 'Sun' }[c]; }]
   ];
   var PUN = [['，', ', '], ['。', '. '], ['：', ': '], ['；', '; '], ['、', ', '], ['（', ' ('], ['）', ')'], ['「', '“'], ['」', '”'], ['｜', ' | '], ['＋', ' + '], ['＝', ' = '], ['／', ' / '], ['　', ' '], ['・', '·']];
@@ -2382,6 +3430,8 @@ window.DG_EN = {" / 4 分（": " / 4 pts (", " ・ 來源等級 ": " · Source t
         app.innerHTML = out.join('');
         Array.prototype.forEach.call(app.querySelectorAll('details'), function (d, i) { if (openD[i]) d.open = true; });
         if (inst.state.shEn && window.DGTranslate) window.DGTranslate(app); else document.documentElement.lang = 'zh-Hant';
+        if (window.DG_PAGE) document.title = (inst.state.shEn ? window.DG_PAGE.en : window.DG_PAGE.title) + '｜Daily Grind';
+        if (window.DGFit) window.DGFit(app);
         Object.keys(EVENTS).forEach(function (k) {
           var ev = EVENTS[k];
           Array.prototype.forEach.call(app.querySelectorAll('[data-dcev-' + ev + ']'), function (el) {
@@ -2404,10 +3454,17 @@ window.DG_EN = {" / 4 分（": " / 4 pts (", " ・ 來源等級 ": " · Source t
   };
 })();
 
+window.DGFit = function (root) {
+  Array.prototype.forEach.call(root.querySelectorAll('.fitwrap'), function (w) {
+    var t = w.querySelector('table'); if (!t) return; t.style.zoom = '';
+    var cw = w.clientWidth, sw = t.scrollWidth; if (sw > cw + 1) t.style.zoom = (cw / sw).toFixed(3);
+  });
+};
+window.addEventListener('resize', function () { var a = document.getElementById('app'); if (a) window.DGFit(a); });
 </script>
 <script>
 var PAGES = {};
-PAGES["overview"] = { title: "總覽" };
+PAGES["overview"] = { title: "總覽", en: "Overview" };
 PAGES["overview"].Comp = class extends DCLogic {
   renderVals() {
     const __s = this.state || {};
@@ -2514,7 +3571,7 @@ PAGES["overview"].Comp = class extends DCLogic {
     });
   }
 };
-PAGES["environment"] = { title: "外部環境 PESTEL" };
+PAGES["environment"] = { title: "外部環境 PESTEL", en: "External Environment (PESTEL)" };
 PAGES["environment"].Comp = class extends DCLogic {
   renderVals() {
     const __s = this.state || {};
@@ -2634,7 +3691,7 @@ PAGES["environment"].Comp = class extends DCLogic {
     });
   }
 };
-PAGES["competition"] = { title: "競爭分析" };
+PAGES["competition"] = { title: "競爭分析", en: "Competition" };
 PAGES["competition"].Comp = class extends DCLogic {
   renderVals() {
     const __s = this.state || {};
@@ -2710,7 +3767,7 @@ PAGES["competition"].Comp = class extends DCLogic {
     });
   }
 };
-PAGES["business-model"] = { title: "商業模式畫布 BMC" };
+PAGES["business-model"] = { title: "商業模式畫布 BMC", en: "Business Model Canvas" };
 PAGES["business-model"].Comp = class extends DCLogic {
   renderVals() {
     const __s = this.state || {};
@@ -2843,7 +3900,7 @@ PAGES["business-model"].Comp = class extends DCLogic {
     });
   }
 };
-PAGES["financials"] = { title: "財務表現" };
+PAGES["financials"] = { title: "財務表現", en: "Financial Performance" };
 PAGES["financials"].Comp = class extends DCLogic {
   renderVals() {
     const __s = this.state || {};
@@ -3066,7 +4123,7 @@ PAGES["financials"].Comp = class extends DCLogic {
     });
   }
 };
-PAGES["updates"] = { title: "最新動態" };
+PAGES["updates"] = { title: "最新動態", en: "Latest Updates" };
 PAGES["updates"].Comp = class extends DCLogic {
   renderVals() {
     const __s = this.state || {};
@@ -3140,12 +4197,11 @@ PAGES["updates"].Comp = class extends DCLogic {
       btnStyle: 'min-height:34px;padding:0 12px;border-radius:17px;font:inherit;font-size:12px;cursor:pointer;' + (i === ev ? 'background:#E6F0EA;color:#1E5A43;border:1px solid #8DB8A2;' : 'background:#FFFFFF;color:#1E5A43;border:1px solid #1E5A43;'),
       pick: () => this.setState({ ev: i }) }));
     const NEWS = [
-      { d: '2026-12-04', site: 'fool.com', tier: 'C', title: 'Starbucks Stock Yields 2.3%. Here’s How Much $10,000 Invested Pays in 2027', url: 'https://www.fool.com/investing/2026/12/04/starbucks-yields-23-heres-how-much-10000-invested-pays-2027/', o: '星巴克', tp: ['財報與業績'] },
       { d: '2026-12-03', site: 'wibailoutpeople.org', tier: 'C', title: 'Starbucks Workers United: Raging Against the Coffee Machine!', url: 'https://wibailoutpeople.org/2026/12/03/starbucks-workers-united-raging-against-the-coffee-machine/', o: '星巴克', tp: ['員工與工會'] },
       { d: '2026-10-29', site: 'SEC EDGAR', tier: 'A', title: 'Starbucks 8-K：FY2026 第四季與全年財報', url: sec + '000082922426000154/sbux-20261029.htm', o: '星巴克', tp: ['財報與業績'] },
       { d: '2026-09-24', site: 'SEC EDGAR', tier: 'A', title: 'Starbucks 8-K：關店與重組', url: sec + '000082922426000145/sbux-20260922.htm', o: '星巴克', tp: ['關店與重組'] },
       { d: '2026-05-15', site: 'SEC EDGAR', tier: 'A', title: 'Starbucks 8-K：關店與重組', url: sec + '000082922426000088/sbux-20260513.htm', o: '星巴克', tp: ['關店與重組'] },
-      { d: '2026-05-01', site: 'mcdonalds.com', tier: 'A', title: 'McDonald’s refreshes McCafé brand visual identity', url: 'https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-refreshes-mccafe-brand-visual-identity.html', o: '競爭者', tp: ['產品與菜單'] },
+      { d: '2026-05-01', site: 'mcdonalds.com', tier: 'B', title: 'McDonald’s refreshes McCafé brand visual identity', url: 'https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-refreshes-mccafe-brand-visual-identity.html', o: '競爭者', tp: ['產品與菜單'] },
       { d: '2025-12-31', site: 'townhall.com', tier: 'C', title: 'Here’s How Many Starbucks Stores Closed in 2025', url: 'https://townhall.com/tipsheet/amy-curtis/2025/12/31/starbucks-to-close-400-us-stores-n2668688', o: '星巴克', tp: ['關店與重組'] },
       { d: '2025-12-31', site: 'businessinsider.com', tier: 'B', title: 'Brian Niccol Said Reddit Showed Him Back to Starbucks Was Working', url: 'https://www.businessinsider.com/brian-niccol-reddit-back-to-starbucks-working-2025-12', o: '星巴克', tp: ['高層與策略'] },
       { d: '2025-12-31', site: 'ibtimes.co.uk', tier: 'C', title: 'Beijing Competitor Luckin Coffee Gobbles Up New York Leases After Starbucks Closes Locations', url: 'https://www.ibtimes.co.uk/beijing-competitor-luckin-coffee-gobbles-new-york-leases-after-starbucks-closes-locations-1767158', o: '競爭者', tp: ['關店與重組'] },
@@ -3176,9 +4232,9 @@ PAGES["updates"].Comp = class extends DCLogic {
     const ac = active('c'), ar = active('tier');
     const k = kw.trim().toLowerCase();
     const SYN = [
-      ['財報', '財務', '業績', '營收', '獲利', '利潤', 'earnings', 'financial', 'finance', 'results', 'report', 'revenue', 'profit', 'quarterly', '財報與業績'],
+      ['財報', '財務', '業績', '營收', '獲利', '利潤', '盈餘', '季報', '年報', '報表', '損益', '銷售', 'earnings', 'financial', 'finance', 'results', 'report', 'revenue', 'profit', 'quarterly', 'income', 'statement', 'sales', '10-k', '財報與業績'],
       ['工會', '罷工', '員工', '勞工', '抗議', 'union', 'strike', 'workers', 'worker', 'labor', 'protest', 'barista', '員工與工會'],
-      ['關店', '關閉', '重組', '裁員', '展店', 'close', 'closes', 'closed', 'closing', 'closure', 'shutter', 'layoff', 'restructuring', '門市', '關店與重組', '門市營運'],
+      ['關店', '關閉', '重組', '裁員', '展店', 'close', 'closes', 'closed', 'closing', 'closure', 'closures', 'store', 'stores', 'shutter', 'layoff', 'restructuring', '門市', '關店與重組', '門市營運'],
       ['菜單', '產品', '飲品', '新品', 'menu', 'drink', 'drinks', 'product', 'beverage', '價格', '漲價', 'price', '產品與菜單', '產品、菜單與價格'],
       ['會員', '數位', 'app', 'rewards', 'digital', 'mobile', '數位與會員'],
       ['高層', '執行長', '人事', '策略', '改革', 'ceo', 'cto', 'chief', 'executive', 'niccol', 'strategy', 'back to starbucks', '高層與策略'],
@@ -3212,7 +4268,7 @@ PAGES["updates"].Comp = class extends DCLogic {
     const shown = CATS.concat(NEWS.some((n) => n.c === '其他') ? ['其他'] : []);
     const nowC = shown.map((c) => ({ c: c, n: cnt(curQ, c), p: prevQ ? cnt(prevQ, c) : null }));
     const mxC = Math.max(1, ...nowC.map((x) => x.n));
-    const rows = nowC.slice().sort((a, b) => b.n - a.n).map((x) => { const d = x.p == null ? null : x.n - x.p;
+    const rows = nowC.filter((x) => x.n > 0 || (x.p || 0) > 0).sort((a, b) => b.n - a.n).map((x) => { const d = x.p == null ? null : x.n - x.p;
       return { name: x.c, n: x.n, bar: 'display:block;height:100%;width:' + (x.n / mxC * 100) + '%;background:#7FB39A;border-radius:4px;',
         delta: d == null ? '' : d > 0 ? '▲ ' + d : d < 0 ? '▼ ' + (-d) : '－', dStyle: 'font-size:12px;color:' + (d > 0 ? '#2E6B50' : '#5B6B64') + ';' }; });
     const tot = nowC.reduce((t, x) => t + x.n, 0);
@@ -3220,7 +4276,9 @@ PAGES["updates"].Comp = class extends DCLogic {
     const ups = prevQ ? nowC.filter((x) => x.n - x.p > 0).sort((a, b) => (b.n - b.p) - (a.n - a.p)) : [];
     const downs = prevQ ? nowC.filter((x) => x.n - x.p < 0).sort((a, b) => (a.n - a.p) - (b.n - b.p)) : [];
     const insight = tot === 0 ? '本季沒有已保存的新聞。' : '本季共 ' + tot + ' 則，焦點在「' + top.join('」與「') + '」' + (ups.length ? '；比上季增加最多的是「' + ups[0].c + '」' : '') + (downs.length ? '，「' + downs[0].c + '」則減少' : '') + '。';
-    const tr = { rows: rows, insight: insight, note: (prevQ ? '▲▼ 為與上一季（' + qLabel(prevQ) + '）相比的則數變化。' : '這是第一季資料，沒有上一季可比較。') + '草圖以 15 則示範資料計算；正式版由 Agent 依全部保存的新聞計算，並由 AI 寫出本季趨勢說明。' };
+    const zero = nowC.filter((x) => x.n === 0 && !(x.p > 0)).map((x) => x.c);
+    const few = tot > 0 && tot < 10;
+    const tr = { rows: rows, insight: insight, few: few, fewMsg: '本季只有 ' + tot + ' 則新聞，數量偏少，趨勢僅供參考。', hasZero: zero.length > 0, zeroMsg: '本季與上一季都沒有新聞的類別：' + zero.join('、') + '。', note: (prevQ ? '▲▼ 為與上一季（' + qLabel(prevQ) + '）相比的則數變化，' : '這是第一季資料，沒有上一季可比較；') + '由 Agent 依保存的新聞自動計算。' };
     const results = hits.map((n) => ({ date: n.d, site: n.site, tier: n.tier, title: n.title, url: n.url, tags: [{ t: n.c }].concat(n.s.map((t) => ({ t: t }))) }));
     const navOpen = st.navOpen == null ? (typeof window !== 'undefined' && window.innerWidth >= 1100) : st.navOpen;
     const navStyle = navOpen ? 'flex:0 0 232px;background:#16352B;color:#E6EFEA;padding:24px 18px;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;' : 'display:none;';
@@ -3232,7 +4290,7 @@ PAGES["updates"].Comp = class extends DCLogic {
     });
   }
 };
-PAGES["how-it-works"] = { title: "運作方式" };
+PAGES["how-it-works"] = { title: "運作方式", en: "How It Works" };
 PAGES["how-it-works"].Comp = class extends DCLogic {
   renderVals() {
     const __s = this.state || {};
@@ -3305,7 +4363,7 @@ PAGES["how-it-works"].Comp = class extends DCLogic {
     const checks = [
       { t: '引用都對得到來源', d: '每個 [A1]、[C3] 都要連到證據庫裡真的存在的原文，對不到就整句不發布。' },
       { t: '數字與財報一致', d: '文字裡出現的金額、百分比要和官方財報資料相同；不一致就不發布。' },
-      { t: '來源分級正確', d: '依來源清單標 A 官方資料、B 主流媒體與研究報告、C 社群媒體與其他網站。' },
+      { t: '來源分級正確', d: '依來源清單標 A 星巴克官方資料、B 主流媒體、研究報告與對手官網、C 社群媒體與其他網站。' },
       { t: '紅燈要有足夠證據', d: 'BMC 紅燈至少要有 1 個 A 級來源，或 2 個獨立來源；不夠就自動降為黃燈。' },
       { t: '事實與推論分開', d: '每段內容都要標明是事實還是推論，沒有標示的不發布。' },
       { t: '不受來源裡的文字指揮', d: '新聞裡若夾帶「忽略指示」之類的文字，只當資料看待，不會改變分析規則或燈號。' }
@@ -3339,7 +4397,7 @@ PAGES["how-it-works"].Comp = class extends DCLogic {
     });
   }
 };
-PAGES["team"] = { title: "團隊分工" };
+PAGES["team"] = { title: "團隊分工", en: "Team" };
 PAGES["team"].Comp = class extends DCLogic {
   renderVals() {
     const __s = this.state || {};
@@ -3429,7 +4487,7 @@ PAGES["team"].Comp = class extends DCLogic {
     });
   }
 };
-PAGES["glossary"] = { title: "名詞解釋" };
+PAGES["glossary"] = { title: "名詞解釋", en: "Glossary" };
 PAGES["glossary"].Comp = class extends DCLogic {
   renderVals() {
     const __s = this.state || {};
@@ -3504,7 +4562,7 @@ PAGES["glossary"].Comp = class extends DCLogic {
       [2, '授權門市', '由其他公司（例如超市、機場業者）經營、使用星巴克品牌的門市，星巴克主要收取授權收入與供貨收入。', '', '2026 財年北美授權門市 7,274 家。', ['bm', 'pf']],
       [2, '第三空間', '家與工作場所之外，讓人可以停留、社交的空間，是星巴克長期的品牌定位。', '', '', ['bm', 'co']],
       [2, 'Back to Starbucks', '執行長 Brian Niccol 2024 年上任後推動的改革計畫，重點是回到咖啡館體驗與門市服務。', '', '', ['bm', 'in']],
-      [3, '來源等級（A／B／C）', 'A 官方資料、B 主流媒體與研究報告、C 社群媒體與其他網站（僅供參考）。引用編號的字母就是等級。', '', '', ['pe', 'in']],
+      [3, '來源等級（A／B／C）', 'A 星巴克官方資料、B 主流媒體、研究報告與對手官網、C 社群媒體與其他網站（僅供參考）。引用編號的字母就是等級。', '', '', ['pe', 'in']],
       [3, '事實與推論', '事實是來源直接寫出的內容；推論是根據事實做出的判斷，本站會標示「推論」。', '', '', ['pe', 'pf', 'in']],
       [3, 'SEC EDGAR', '美國證券交易委員會的公開申報資料庫，上市公司的年報與重大公告都在這裡。', '', '', ['pf', 'ag']],
       [3, '10-K／8-K', '10-K 是美國上市公司的年報；8-K 是發生重大事件時要即時申報的公告，例如財報發布、關店重組。', '', '', ['pf', 'in']],
@@ -3540,6 +4598,7 @@ PAGES["glossary"].Comp = class extends DCLogic {
     try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
     document.getElementById('page-style').textContent = document.getElementById('css-' + name).textContent;
     document.title = PAGES[name].title + '｜Daily Grind';
+    window.DG_PAGE = PAGES[name];
     cur = name;
     DCLite.mount(PAGES[name].Comp, document.getElementById('tpl-' + name).textContent, carry);
     window.scrollTo(0, 0);
