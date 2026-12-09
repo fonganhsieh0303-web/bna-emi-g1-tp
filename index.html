@@ -11,7 +11,38 @@
 @container (max-width:720px){.fitwrap table{font-size:12px !important}.fitwrap th,.fitwrap td{padding:8px 5px !important}.tmx thead th{word-break:keep-all}}
 .bmcwrap{container-type:inline-size}
 @container (max-width:760px){.bmchd{display:none !important}.bmcg{grid-template-columns:1fr 1fr !important}.bmcg>button{grid-column:auto !important;grid-row:auto !important;min-height:0 !important}.bmcg>button:nth-last-child(-n+2){grid-column:1 / -1 !important}}
-@media (pointer:coarse){a.ref{display:inline-block;padding:10px 6px;margin:-10px -4px}}</style>
+@media (pointer:coarse){a.ref{display:inline-block;padding:10px 6px;margin:-10px -4px}}
+#dgq{position:fixed;right:18px;bottom:18px;z-index:60;font-family:'Noto Sans TC',system-ui,sans-serif}
+#dgq .dgq-fab{width:56px;height:56px;border-radius:50%;border:none;background:#1E5A43;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer;display:flex;align-items:center;justify-content:center}
+#dgq.dgq-open .dgq-fab{display:none}
+#dgq .dgq-panel{display:none;position:absolute;right:0;bottom:0;width:360px;max-width:calc(100vw - 24px);height:520px;max-height:calc(100vh - 90px);background:#FFFFFF;color:#1F2A26;border:1px solid #DCE3DF;border-radius:16px;box-shadow:0 12px 32px rgba(0,0,0,.22);flex-direction:column;overflow:hidden}
+#dgq.dgq-open .dgq-panel{display:flex}
+#dgq header{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#CFE3D7;color:#123B2C;font-size:15px}
+#dgq .dgq-x{border:none;background:transparent;font-size:16px;cursor:pointer;color:#123B2C;width:36px;height:36px}
+#dgq .dgq-body{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px;background:#F6F4EF}
+#dgq .dgq-msg{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14px;line-height:1.65}
+#dgq .dgq-bot{background:#FFFFFF;border:1px solid #DCE3DF;align-self:flex-start}
+#dgq .dgq-me{background:#E6F0EA;align-self:flex-end;color:#123B2C}
+#dgq .dgq-chips{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+#dgq .dgq-chip{text-align:left;border:1px solid #8DB8A2;background:#F1F6F3;color:#1E5A43;border-radius:10px;padding:7px 10px;font:inherit;font-size:13px;cursor:pointer}
+#dgq .dgq-go{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#dgq .dgq-go a{font-size:12px;padding:4px 10px;border:1px solid #1E5A43;border-radius:14px;text-decoration:none;color:#1E5A43}
+#dgq .dgq-ref{font-size:12px;color:#5B6B64}
+#dgq .dgq-form{display:flex;gap:6px;padding:10px;border-top:1px solid #DCE3DF}
+#dgq .dgq-in{flex:1;min-width:0;border:1px solid #C9D3CE;border-radius:18px;padding:8px 12px;font:inherit;font-size:14px}
+#dgq .dgq-send{border:none;background:#1E5A43;color:#FFFFFF;border-radius:18px;padding:0 14px;font:inherit;font-size:14px;cursor:pointer}
+#dgq .dgq-note{font-size:11px;color:#5B6B64;padding:0 12px 8px}
+#dgq.dgq-dk .dgq-panel{background:#1C2622;color:#E6EFEA;border-color:#34443D}
+#dgq.dgq-dk header{background:#2A3B34;color:#E6EFEA}#dgq.dgq-dk .dgq-x{color:#E6EFEA}
+#dgq.dgq-dk .dgq-body{background:#141C19}
+#dgq.dgq-dk .dgq-bot{background:#1C2622;border-color:#34443D}
+#dgq.dgq-dk .dgq-me{background:#2A3B34;color:#E6EFEA}
+#dgq.dgq-dk .dgq-chip{background:#22302A;color:#BFE0CE;border-color:#4C7A63}
+#dgq.dgq-dk .dgq-go a{color:#BFE0CE;border-color:#7FB39A}
+#dgq.dgq-dk a{color:#BFE0CE}#dgq.dgq-dk .dgq-ref,#dgq.dgq-dk .dgq-note{color:#9FB2A9}
+#dgq.dgq-dk .dgq-form{border-color:#34443D}#dgq.dgq-dk .dgq-in{background:#141C19;color:#E6EFEA;border-color:#34443D}
+@media (max-width:700px){#dgq{right:12px;bottom:12px}#dgq .dgq-panel{position:fixed;left:8px;right:8px;bottom:8px;width:auto;max-width:none;height:72vh}}
+@media print{#dgq{display:none}}</style>
 <style id="page-style"></style>
 </head>
 <body>
@@ -67,6 +98,7 @@
 <div style="font-size: 13px; color: #4F6B5E; font-weight: 700">本站要回答的問題</div>
 <div style="font-size: 24px; font-weight: 700; line-height: 1.45">北美星巴克現在的經營狀況如何？</div>
 <div style="background: #F1F6F3; border-radius: 12px; padding: 14px 16px; font-size: 16px; line-height: 1.8"><span class="inf">推論</span> <strong>顧客回來了，獲利還在恢復中。</strong>2026 財年同店銷售轉正，來客數回升；但營業利益率仍遠低於兩年前，主因是門市營運費用上升。</div>
+<sc-if value="{{ stale }}" hint-placeholder-val="{{ false }}"><div style="font-size: 12px; color: #8A6A1E">{{ staleZh }}</div></sc-if>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px">
 <sc-for list="{{ evid }}" as="e" hint-placeholder-count="3">
 <div style="border: 1px solid #DCE3DF; border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px">
@@ -82,7 +114,7 @@
 <h2 style="margin: 0; font-size: 22px">一、關鍵數字</h2>
 <a href="#financials" style="font-size: 13px">看完整財務表現 →</a>
 </div>
-<div style="font-size: 12px; color: #5B6B64">北美部門・2026 財年（括號為前一年）</div>
+<div style="font-size: 12px; color: #5B6B64">{{ kpiSubZh }}</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px">
 <sc-for list="{{ kpis }}" as="k" hint-placeholder-count="4">
 <a href="#financials" class="card" style="padding: 16px; gap: 2px; text-decoration: none; color: #1F2A26">
@@ -195,6 +227,7 @@
 <div style="font-size: 13px; color: #4F6B5E; font-weight: 700">The question this site answers</div>
 <div style="font-size: 24px; font-weight: 700; line-height: 1.45">How is Starbucks North America doing right now?</div>
 <div style="background: #F1F6F3; border-radius: 12px; padding: 14px 16px; font-size: 16px; line-height: 1.8"><span class="inf">Inference</span> <strong>Customers are back; profits are still recovering.</strong> In fiscal 2026, comparable store sales turned positive and transactions rose, but operating margin is still far below two years ago, mainly because store operating expenses went up.</div>
+<sc-if value="{{ stale }}" hint-placeholder-val="{{ false }}"><div style="font-size: 12px; color: #8A6A1E">{{ staleEn }}</div></sc-if>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px">
 <sc-for list="{{ evidEn }}" as="e" hint-placeholder-count="3">
 <div style="border: 1px solid #DCE3DF; border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px">
@@ -210,7 +243,7 @@
 <h2 style="margin: 0; font-size: 22px">1. Key Figures</h2>
 <a href="#financials" style="font-size: 13px">See full financial performance →</a>
 </div>
-<div style="font-size: 12px; color: #5B6B64">North America segment · FY2026 (prior year in brackets)</div>
+<div style="font-size: 12px; color: #5B6B64">{{ kpiSubEn }}</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px">
 <sc-for list="{{ kpisEn }}" as="k" hint-placeholder-count="4">
 <a href="#financials" class="card" style="padding: 16px; gap: 2px; text-decoration: none; color: #1F2A26">
@@ -1120,10 +1153,10 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 
 <header style="display: flex; flex-direction: column; gap: 10px">
 <h1 style="margin: 0; font-size: 30px; line-height: 1.4">星巴克北美的錢從哪裡來、花到哪裡去？</h1>
-<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3C4A44">營收連續成長，但門市營運費用從 46.2% 升到 51.5%，北美營業利益率從 FY2024 的 19.8% 降到 FY2026 的 12.0%。</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3C4A44">{{ hdr.sub }}</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px">
 <span style="padding: 4px 10px; border-radius: 12px; background: #E2EFE8; color: #1E5A43; font-weight: 700">✓ 本次有更新</span>
-<span style="padding: 4px 10px; color: #5B6B64">資料期間 FY2022–FY2026、最新一季 FY2026 Q4 ・ 範圍：北美部門</span>
+<span style="padding: 4px 10px; color: #5B6B64">{{ hdr.period }}</span>
 <span style="padding: 4px 10px; border-radius: 12px; border: 1px solid #C9D3CE; color: #3C4A44">數字由程式核對財報・未經人工審核</span>
 </div>
 </header>
@@ -1140,14 +1173,14 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 <h2 style="margin: 0; font-size: 22px">一、本期最大變化</h2>
 <div class="card" style="flex-direction: row; flex-wrap: wrap; gap: 20px; align-items: center">
 <div style="flex: 1 1 260px">
-<div style="font-size: 15px">北美<button type="button" class="term" onClick="{{ t_om }}">營業利益率</button>（FY2026 第四季）</div>
-<div style="font-size: 34px; font-weight: 700; line-height: 1.3">4.5% → 12.3%</div>
-<div style="font-size: 14px; color: #1E5A43; font-weight: 700">+780 <button type="button" class="term" onClick="{{ t_bps }}">bps</button>（與去年同季比較）</div>
+<div style="font-size: 15px">北美<button type="button" class="term" onClick="{{ t_om }}">營業利益率</button>（{{ bc.when }}）</div>
+<div style="font-size: 34px; font-weight: 700; line-height: 1.3">{{ bc.val }}</div>
+<div style="font-size: 14px; color: #1E5A43; font-weight: 700">{{ bc.bps }} <button type="button" class="term" onClick="{{ t_bps }}">bps</button>（與去年同季比較）</div>
 </div>
 <div style="flex: 2 1 380px; font-size: 14px; line-height: 1.8; color: #3C4A44; border-left: 3px solid #CFE3D7; padding-left: 16px">
 <div style="font-weight: 700; color: #1F2A26">原因 <span class="cal">由財報項目計算</span></div>
-<div>・重組與減損占營收比例從 9.1% 降到 3.7%（去年同季的大筆重組費用不再出現）<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div>
-<div>・門市營運費用占比從 51.2% 降到 49.3%<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div>
+<sc-for list="{{ bc.drivers }}" as="d" hint-placeholder-count="2"><div>・{{ d.t }}<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div></sc-for>
+</div>
 </div>
 </div>
 </section>
@@ -1161,25 +1194,20 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 <div style="background: #E3F0E8; border-radius: 10px; padding: 12px 6px">③ 倉儲與配送</div>
 <div style="background: #E3F0E8; border-radius: 10px; padding: 12px 6px; border: 2px dashed #5E9C7E">④ 門市營運</div>
 <div style="background: #E3F0E8; border-radius: 10px; padding: 12px 6px">⑤ App、得來速、外送</div>
-<div style="grid-column: 1 / 4; border-top: 2px solid #8DB8A2; padding-top: 6px; font-size: 13px"><strong>產品與配送成本 28.7%</strong></div>
-<div style="grid-column: 4 / 6; border-top: 2px solid #5E9C7E; padding-top: 6px; font-size: 13px"><strong>門市營運費用 51.5%</strong>（最大成本）</div>
+<div style="grid-column: 1 / 4; border-top: 2px solid #8DB8A2; padding-top: 6px; font-size: 13px"><strong>產品與配送成本 {{ vc.pd }}</strong></div>
+<div style="grid-column: 4 / 6; border-top: 2px solid #5E9C7E; padding-top: 6px; font-size: 13px"><strong>門市營運費用 {{ vc.so }}</strong>（最大成本）</div>
 </div>
-<div style="font-size: 12px; color: #5B6B64">占北美營收比例，FY2026<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a>。App 與外送的費用包含在門市營運與其他費用中。</div>
+<div style="font-size: 12px; color: #5B6B64">占北美營收比例，FY{{ vc.y }}<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a>。App 與外送的費用包含在門市營運與其他費用中。</div>
 </div>
 </section>
 
 <section aria-label="KPI 指標與圖表" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 22px">三、KPI 指標與圖表</h2>
-<div style="font-size: 14px; font-weight: 700; color: #3C4A44">KPI 總覽 ・ FY2026（括號為前一年）</div>
+<div style="font-size: 14px; font-weight: 700; color: #3C4A44">{{ kpiTitle }}</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px">
-<div class="card" style="gap: 2px; padding: 14px"><div style="font-size: 12px; color: #5B6B64">北美<button type="button" class="term" onClick="{{ t_rev }}">營收</button></div><div style="font-size: 22px; font-weight: 700">$28,897.8M</div><div style="font-size: 12px; color: #5B6B64">（$27,373.1M）<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div></div>
-<div class="card" style="gap: 2px; padding: 14px"><div style="font-size: 12px; color: #5B6B64"><button type="button" class="term" onClick="{{ t_growth }}">營收年增率</button></div><div style="font-size: 22px; font-weight: 700">+5.6%</div><div style="font-size: 12px; color: #5B6B64">（+1.3%）<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div></div>
-<div class="card" style="gap: 2px; padding: 14px"><div style="font-size: 12px; color: #5B6B64"><button type="button" class="term" onClick="{{ t_om }}">營業利益率</button></div><div style="font-size: 22px; font-weight: 700">12.0%</div><div style="font-size: 12px; color: #5B6B64">（11.5%）<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div></div>
-<div class="card" style="gap: 2px; padding: 14px"><div style="font-size: 12px; color: #5B6B64"><button type="button" class="term" onClick="{{ t_comp }}">同店銷售</button></div><div style="font-size: 22px; font-weight: 700">+6.6%</div><div style="font-size: 12px; color: #5B6B64">（−2%）<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div></div>
-<div class="card" style="gap: 2px; padding: 14px"><div style="font-size: 12px; color: #5B6B64">門市營運費用率</div><div style="font-size: 22px; font-weight: 700">51.5%</div><div style="font-size: 12px; color: #5B6B64">（51.0%）<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div></div>
-<div class="card" style="gap: 2px; padding: 14px"><div style="font-size: 12px; color: #5B6B64">自營門市數</div><div style="font-size: 22px; font-weight: 700">10,902 家</div><div style="font-size: 12px; color: #5B6B64">（11,018 家）<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div></div>
+<sc-for list="{{ kpis }}" as="k" hint-placeholder-count="6"><div class="card" style="gap: 2px; padding: 14px"><div style="font-size: 12px; color: #5B6B64"><sc-if value="{{ k.hasTerm }}" hint-placeholder-val="{{ true }}"><button type="button" class="term" onClick="{{ k.term }}">{{ k.name }}</button></sc-if><sc-if value="{{ k.noTerm }}" hint-placeholder-val="{{ false }}">{{ k.name }}</sc-if></div><div style="font-size: 22px; font-weight: 700">{{ k.v }}</div><div style="font-size: 12px; color: #5B6B64">（{{ k.prev }}）<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div></div></sc-for>
 </div>
-<div style="font-size: 12px; color: #5B6B64">最新一季 FY2026 Q4（與去年同季比較）：營收 $7,328.4M（+6%）・營業利益率 12.3%（+780 bps）・同店銷售 +7.9%（來客 +2.7%、客單價 +5.0%）<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div>
+<div style="font-size: 12px; color: #5B6B64">{{ qline }}<a class="ref" href="{{ s.A1 }}" target="_blank" rel="noopener">[A1]</a></div>
 
 <div style="font-size: 14px; font-weight: 700; color: #3C4A44; margin-top: 6px">選擇圖表</div>
 <div role="tablist" aria-label="選擇圖表" style="display: flex; flex-wrap: wrap; gap: 8px">
@@ -1195,11 +1223,11 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 <div style="display: grid; grid-template-columns: 14px 28px minmax(0, 1fr) 28px 14px; grid-template-rows: 200px auto auto; row-gap: 4px">
 <div style="grid-row: 1; grid-column: 1; writing-mode: vertical-rl; font-size: 10px; color: #3C4A44; text-align: center; letter-spacing: 1px">營收（USD B）</div>
 <div style="grid-row: 1; grid-column: 2; position: relative">
-<span style="position: absolute; right: 3px; top: 100%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">0</span>
-<span style="position: absolute; right: 3px; top: 75%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">8</span>
-<span style="position: absolute; right: 3px; top: 50%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">16</span>
-<span style="position: absolute; right: 3px; top: 25%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">24</span>
-<span style="position: absolute; right: 3px; top: 0%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">32</span>
+<span style="position: absolute; right: 3px; top: 100%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">{{ ax.r.0 }}</span>
+<span style="position: absolute; right: 3px; top: 75%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">{{ ax.r.1 }}</span>
+<span style="position: absolute; right: 3px; top: 50%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">{{ ax.r.2 }}</span>
+<span style="position: absolute; right: 3px; top: 25%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">{{ ax.r.3 }}</span>
+<span style="position: absolute; right: 3px; top: 0%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">{{ ax.r.4 }}</span>
 </div>
 <div style="grid-row: 1; grid-column: 3; position: relative; background-color: #FFFFFF; background-image: linear-gradient(to bottom, #E3E8E4 1px, transparent 1px), linear-gradient(to right, #EEF1EE 1px, transparent 1px); background-size: 100% 25%, 20% 100%; border-left: 1px solid #8A958F; border-bottom: 1px solid #8A958F">
 <div style="position: absolute; inset: 0; display: flex; align-items: flex-end">
@@ -1210,11 +1238,11 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 <sc-if value="{{ c1.tip.show }}" hint-placeholder-val="{{ false }}"><div style="{{ c1.tip.style }}"><sc-for list="{{ c1.tip.lines }}" as="l" hint-placeholder-count="2"><div>{{ l.t }}</div></sc-for></div></sc-if>
 </div>
 <div style="grid-row: 1; grid-column: 4; position: relative">
-<span style="position: absolute; left: 3px; top: 100%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">0%</span>
-<span style="position: absolute; left: 3px; top: 75%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">4%</span>
-<span style="position: absolute; left: 3px; top: 50%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">8%</span>
-<span style="position: absolute; left: 3px; top: 25%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">12%</span>
-<span style="position: absolute; left: 3px; top: 0%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">16%</span>
+<span style="position: absolute; left: 3px; top: 100%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">{{ ax.g.0 }}</span>
+<span style="position: absolute; left: 3px; top: 75%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">{{ ax.g.1 }}</span>
+<span style="position: absolute; left: 3px; top: 50%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">{{ ax.g.2 }}</span>
+<span style="position: absolute; left: 3px; top: 25%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">{{ ax.g.3 }}</span>
+<span style="position: absolute; left: 3px; top: 0%; transform: translateY(-50%); font-size: 9px; color: #5B6B64; white-space: nowrap">{{ ax.g.4 }}</span>
 </div>
 <div style="grid-row: 1; grid-column: 5; writing-mode: vertical-rl; font-size: 10px; color: #3C4A44; text-align: center">年增率（%）</div>
 <div style="grid-row: 2; grid-column: 3; display: flex; font-size: 10px; color: #5B6B64"><sc-for list="{{ years }}" as="y" hint-placeholder-count="5"><span style="flex: 1; text-align: center; font-size: 9.5px">{{ y.y }}</span></sc-for></div>
@@ -1245,7 +1273,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 </button>
 </sc-for>
 <div></div>
-<div style="display: flex; justify-content: space-between; font-size: 9px; color: #5B6B64; border-top: 1px solid #8A958F; padding-top: 2px"><span>−6</span><span>−3</span><span>0</span><span>+3</span><span>+6</span></div>
+<div style="display: flex; justify-content: space-between; font-size: 9px; color: #5B6B64; border-top: 1px solid #8A958F; padding-top: 2px"><span>{{ br.ax.0 }}</span><span>{{ br.ax.1 }}</span><span>{{ br.ax.2 }}</span><span>{{ br.ax.3 }}</span><span>{{ br.ax.4 }}</span></div>
 <div></div>
 <div style="text-align: center; font-size: 10px; color: #3C4A44">對營業利益率的影響（個百分點）</div>
 </div>
@@ -1282,7 +1310,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 <div style="grid-row: 2; grid-column: 3; display: flex; font-size: 10px; color: #5B6B64"><sc-for list="{{ years }}" as="y" hint-placeholder-count="5"><span style="flex: 1; text-align: center; font-size: 9.5px">{{ y.y }}</span></sc-for></div>
 <div style="grid-row: 3; grid-column: 3; text-align: center; font-size: 10px; color: #3C4A44">會計年度（FY）</div>
 </div>
-<div style="font-size: 11px; color: #5B6B64; line-height: 1.6">毛利率幾乎持平，利益率下滑來自營業費用率在 2025 年跳升。</div>
+<div style="font-size: 11px; color: #5B6B64; line-height: 1.6">{{ c2cap }}</div>
 </div>
 </sc-if>
 <sc-if value="{{ q.is4 }}" hint-placeholder-val="{{ false }}">
@@ -1391,7 +1419,7 @@ a{color:#1E5A43}a:hover{color:#123B2C}
 <section aria-label="參考來源" style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #DCE3DF; padding-top: 18px">
 <h2 style="margin: 0; font-size: 18px">參考來源</h2>
 <div style="font-size: 13px; color: #3C4A44">來源等級：A 星巴克與政府官方資料 ・ B 主流媒體、研究報告與對手官網 ・ C 社群媒體與其他網站（僅供參考）</div>
-<div style="font-size: 13px; line-height: 1.9; color: #3C4A44"><div>[10-K] <a href="https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm" target="_blank" rel="noopener">Starbucks FY2026 Form 10-K</a> ・ SEC EDGAR</div><sc-for list="{{ annual }}" as="f" hint-placeholder-count="5"><div>[{{ f.id }}] <a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.title }}</a> ・ Starbucks Investor Relations</div></sc-for></div>
+<div style="font-size: 13px; line-height: 1.9; color: #3C4A44"><div>[10-K] <a href="{{ tenk.url }}" target="_blank" rel="noopener">Starbucks FY{{ tenk.fy }} Form 10-K</a> ・ SEC EDGAR</div><sc-for list="{{ annual }}" as="f" hint-placeholder-count="5"><div>[{{ f.id }}] <a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.title }}</a> ・ Starbucks Investor Relations</div></sc-for></div>
 </section>
 
 <footer style="border-top: 1px solid #DCE3DF; padding-top: 18px; display: flex; flex-direction: column; gap: 12px; font-size: 12px; line-height: 1.7; color: #5B6B64">
@@ -3463,6 +3491,21 @@ window.DGFit = function (root) {
 window.addEventListener('resize', function () { var a = document.getElementById('app'); if (a) window.DGFit(a); });
 </script>
 <script>
+window.DG_PERF = {"_about": "Starbucks North America segment figures from official reports (tier A). Ratios are % of North America revenue. Add one object to 'years' after each annual report and replace 'latestQuarter' after each quarterly report; the website recalculates everything from this file.", "updated": "2026-10-29", "tenK": {"fy": 2026, "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm"}, "years": [{"fy": 2022, "rev": 23370.8, "growth": 14.3, "opInc": 4486.5, "om": 19.2, "pd": 28.6, "so": 46.5, "coShare": 90.8, "coRev": null, "comp": 12, "tx": 5, "tk": 7, "storesCo": 10216, "storesLi": 7079, "weeks53Prior": true, "det": null, "src": {"title": "FY2022 第四季與全年財報", "titleEn": "FY2022 Q4 and full-year results", "when": "2022-11", "url": "https://investor.starbucks.com/news/financial-releases/news-details/2022/Starbucks-Reports-Q4-and-Full-Year-Fiscal-2022-Results/default.aspx"}}, {"fy": 2023, "rev": 26569.6, "growth": 13.7, "opInc": 5495.7, "om": 20.7, "pd": 28.3, "so": 45.0, "coShare": 90.0, "coRev": 23905.4, "comp": 9, "tx": 3, "tk": 6, "storesCo": 10628, "storesLi": 7182, "det": null, "src": {"title": "FY2023 第四季與全年財報", "titleEn": "FY2023 Q4 and full-year results", "when": "2023-11", "url": "https://investor.starbucks.com/news/financial-releases/news-details/2023/Starbucks-Reports-Q4-and-Full-Year-Fiscal-2023-Results/default.aspx"}}, {"fy": 2024, "rev": 27009.5, "growth": 1.7, "opInc": 5355.3, "om": 19.8, "pd": 27.7, "so": 46.2, "coShare": 89.8, "coRev": 24258.7, "comp": -2, "tx": -5, "tk": 4, "storesCo": 11161, "storesLi": 7263, "det": null, "src": {"title": "FY2024 第四季與全年財報", "titleEn": "FY2024 Q4 and full-year results", "when": "2024-10-30", "url": "https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2024-Results/default.aspx"}}, {"fy": 2025, "rev": 27373.1, "growth": 1.3, "opInc": 3156.7, "om": 11.5, "pd": 27.9, "so": 51.0, "coShare": 90.6, "coRev": 24793.0, "comp": -2, "tx": -4, "tk": 2, "storesCo": 11018, "storesLi": 7293, "det": {"oth": 1.0, "da": 4.4, "ga": 1.8, "ri": 2.4}, "src": {"title": "FY2025 第四季與全年財報", "titleEn": "FY2025 Q4 and full-year results", "when": "2025-10-29", "url": "https://investor.starbucks.com/news/financial-releases/news-details/2025/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2025-Results/default.aspx"}}, {"fy": 2026, "rev": 28897.8, "growth": 5.6, "opInc": 3454.2, "om": 12.0, "pd": 28.7, "so": 51.5, "coShare": 91.2, "coRev": 26363.9, "comp": 6.6, "tx": 3.6, "tk": 3.0, "storesCo": 10902, "storesLi": 7274, "det": {"oth": 0.8, "da": 4.1, "ga": 1.3, "ri": 1.7}, "src": {"title": "FY2026 第四季與全年財報", "titleEn": "FY2026 Q4 and full-year results", "when": "2026-10-29", "url": "https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2026-Results/default.aspx"}}], "latestQuarter": {"fy": 2026, "q": 4, "rev": 7328.4, "revGrowth": 6, "om": 12.3, "omPrior": 4.5, "comp": 7.9, "tx": 2.7, "tk": 5.0, "date": "2026-10-29", "drivers": [{"zh": "重組與減損", "en": "Restructuring and impairment", "prior": 9.1, "now": 3.7, "noteZh": "去年同季的大筆重組費用不再出現", "noteEn": "last year's large restructuring charges did not recur"}, {"zh": "門市營運費用", "en": "Store operating expenses", "prior": 51.2, "now": 49.3}]}, "quarterlyFilings": [{"when": "2026-07-29", "title": "FY2026 第三季財報（8-K）", "titleEn": "FY2026 Q3 results (8-K)", "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-20260729.htm"}, {"when": "2026-04-28", "title": "FY2026 第二季財報（8-K）", "titleEn": "FY2026 Q2 results (8-K)", "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000078/sbux-20260428.htm"}, {"when": "2026-01-28", "title": "FY2026 第一季財報（8-K）", "titleEn": "FY2026 Q1 results (8-K)", "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000010/sbux-20260128.htm"}, {"when": "2025-07-29", "title": "FY2025 第三季財報（8-K）", "titleEn": "FY2025 Q3 results (8-K)", "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000057/sbux-20250729.htm"}, {"when": "2025-04-29", "title": "FY2025 第二季財報（8-K）", "titleEn": "FY2025 Q2 results (8-K)", "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000033/sbux-20250429.htm"}, {"when": "2025-01-28", "title": "FY2025 第一季財報（8-K）", "titleEn": "FY2025 Q1 results (8-K)", "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000013/sbux-20250128.htm"}], "analysis": {"asOf": 2026, "c1": {"title": {"zh": "營收：一直在長，但 2024–2025 幾乎停住", "en": "Revenue: always growing, but nearly flat in 2024–2025"}, "ai": {"zh": "2024–2025 年來客數下滑，營收只靠客單價撐住，所以幾乎沒有成長；2026 年來客回升，營收成長才加速。這和 Back to Starbucks 改革的時間點一致，但同時發生不代表就是因果。", "en": "In 2024–2025 transactions fell and revenue was held up only by average ticket, so growth was nearly flat; in 2026 transactions recovered and revenue growth picked up. This lines up with the timing of the Back to Starbucks turnaround, but happening at the same time does not prove cause and effect."}}, "b1": {"title": {"zh": "利潤：近 1 年小幅回升", "en": "Profit: slight recovery over the last year"}, "ai": {"zh": "回升主要來自去年一次性的重組費用減少與行政效率，門市人力成本仍在上升。利潤還沒有「真正」回來，要看門市營運費用率能不能開始下降。", "en": "The recovery comes mainly from lower one-time restructuring charges and administrative efficiency; store labor costs are still rising. Profit hasn't truly come back yet; watch whether the store operating expense ratio starts to fall."}, "official": {"zh": "FY2026 年報：營收槓桿帶來約 290 bps 的改善，被 Back to Starbucks 的人力投資約 180 bps 部分抵銷。", "en": "FY2026 10-K: sales leverage added about 290 bps, partly offset by about 180 bps of Back to Starbucks labor investment.", "src": "10-K"}}, "b5": {"title": {"zh": "利潤：近 5 年下降 7.2 個百分點", "en": "Profit: down 7.2 percentage points over 5 years"}, "ai": {"zh": "星巴克用利潤換服務：增加門市人力是改革的核心，代價就是利益率。產品成本幾乎沒變，所以問題在門市，不在咖啡豆。", "en": "Starbucks is trading profit for service: adding store staff is at the heart of the turnaround, and margin is the price. Product costs barely changed, so the issue is in the stores, not the coffee beans."}, "official": {"zh": "FY2025 第四季財報：重組成本、營收不足造成的負槓桿，以及 Back to Starbucks 的人力投資壓低了利益率。", "en": "FY2025 Q4 results: restructuring costs, deleverage from weak sales, and Back to Starbucks labor investment pushed margins down.", "src": "FY2025"}}, "c2": {"title": {"zh": "毛利穩定，問題出在營運費用", "en": "Gross margin is stable; the problem is operating expenses"}, "ai": {"zh": "咖啡豆、乳品等產品成本沒有明顯變化，利益率下滑幾乎全部來自營業費用，尤其是門市營運。關稅與氣候的壓力目前還沒有明顯反映在毛利率上。", "en": "Product costs such as coffee and dairy barely changed; almost all of the margin decline came from operating expenses, especially store operations. Tariff and climate pressure has not yet clearly shown up in gross margin."}}, "cs": {"title": {"zh": "每賺 100 元，門市花掉 51.5 元", "en": "For every $100 earned, stores spend $51.50"}, "ai": {"zh": "成本結構最大的變化是門市營運費用，主要是人力投資。這一格決定了星巴克北美的獲利能力。", "en": "The biggest change in the cost structure is store operating expenses, mainly labor investment. This block determines Starbucks North America's profitability."}}, "rs": {"title": {"zh": "收入幾乎全靠自營門市", "en": "Revenue comes almost entirely from company-operated stores"}, "ai": {"zh": "收入越來越集中在自營門市，所以門市的營運效率會直接決定獲利，授權門市的影響相對小。", "en": "Revenue is increasingly concentrated in company-operated stores, so store efficiency directly drives profit; licensed stores matter less."}}}};
+(function () {
+  function ok(p) {
+    if (!p || !Array.isArray(p.years) || p.years.length < 2 || !p.latestQuarter || !Array.isArray(p.quarterlyFilings) || !p.tenK) return false;
+    var keys = ['fy', 'rev', 'growth', 'om', 'pd', 'so', 'coShare', 'comp', 'tx', 'storesCo'];
+    return p.years.every(function (y) { return y && y.src && y.src.url && keys.every(function (k) { return typeof y[k] === 'number' && isFinite(y[k]); }); });
+  }
+  window.DG_PERF_READY = fetch('data/performance.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (p) {
+    if (!ok(p) || JSON.stringify(p) === JSON.stringify(window.DG_PERF)) return;
+    window.DG_PERF = p;
+    if (window.DCLite && window.DCLite.current && window.DCLite.current._render) window.DCLite.current._render();
+  }).catch(function () {});
+})();
+</script>
+<script>
 var PAGES = {};
 PAGES["overview"] = { title: "總覽", en: "Overview" };
 PAGES["overview"].Comp = class extends DCLogic {
@@ -3509,20 +3552,39 @@ PAGES["overview"].Comp = class extends DCLogic {
       shRdStr: __rd ? 'true' : 'false', shIcoErr: !!__s.shRdErr, shIcoStop: !__s.shRdErr && __rd, shIcoSpk: !__s.shRdErr && !__rd };
 
     const st = this.state || {};
-    const A1 = 'https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2026-Results/default.aspx';
-    const evid = [
-      { k: '顧客：同店銷售', v: '−2%（2025）→ +6.6%（2026）', src: A1 },
-      { k: '顧客：來客數', v: '−4%（2025）→ +3.6%（2026）', src: A1 },
-      { k: '獲利：營業利益率', v: '19.8%（2024）→ 12.0%（2026）', src: A1 }
-    ];
+    const PF = window.DG_PERF;
+    const YS = PF.years.slice().sort((a, b) => a.fy - b.fy);
+    const LT = YS[YS.length - 1], PV = YS[YS.length - 2], Y2 = YS[Math.max(0, YS.length - 3)];
+    const A1 = LT.src.url;
+    const sgn = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(+(+v).toFixed(1));
+    const pct = (v) => (+v).toFixed(1) + '%';
+    const money = (v) => '$' + v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + 'M';
     const up = 'font-size:12px;font-weight:700;margin-top:6px;color:#1E5A43;';
     const dn = 'font-size:12px;font-weight:700;margin-top:6px;color:#5B6B64;';
-    const kpis = [
-      { name: '北美營收', v: '$28,897.8M', prev: '$27,373.1M', tag: '▲ +5.6%', tagStyle: up },
-      { name: '營業利益率', v: '12.0%', prev: '11.5%', tag: '▲ +50 bps', tagStyle: up },
-      { name: '同店銷售', v: '+6.6%', prev: '−2%', tag: '▲ 轉正', tagStyle: up },
-      { name: '自營門市數', v: '10,902 家', prev: '11,018 家', tag: '▼ 116 家', tagStyle: dn }
-    ];
+    const ar = (d) => (d > 0 ? '▲ ' : d < 0 ? '▼ ' : '－ ');
+    const omB = Math.round((LT.om - PV.om) * 100), stD = LT.storesCo - PV.storesCo, cpD = +(LT.comp - PV.comp).toFixed(1);
+    const mk = (en) => {
+      const L = (zh, e) => (en ? e : zh);
+      return {
+        evid: [
+          { k: L('顧客：同店銷售', 'Customers: comparable store sales'), v: sgn(PV.comp) + '%' + L('（' + PV.fy + '）', ' (' + PV.fy + ')') + ' → ' + sgn(LT.comp) + '%' + L('（' + LT.fy + '）', ' (' + LT.fy + ')'), src: A1 },
+          { k: L('顧客：來客數', 'Customers: transactions'), v: sgn(PV.tx) + '%' + L('（' + PV.fy + '）', ' (' + PV.fy + ')') + ' → ' + sgn(LT.tx) + '%' + L('（' + LT.fy + '）', ' (' + LT.fy + ')'), src: A1 },
+          { k: L('獲利：營業利益率', 'Profit: operating margin'), v: pct(Y2.om) + L('（' + Y2.fy + '）', ' (' + Y2.fy + ')') + ' → ' + pct(LT.om) + L('（' + LT.fy + '）', ' (' + LT.fy + ')'), src: A1 }
+        ],
+        kpis: [
+          { name: L('北美營收', 'North America revenue'), v: money(LT.rev), prev: money(PV.rev), tag: ar(LT.growth) + sgn(LT.growth) + '%', tagStyle: LT.growth >= 0 ? up : dn },
+          { name: L('營業利益率', 'Operating margin'), v: pct(LT.om), prev: pct(PV.om), tag: ar(omB) + (omB >= 0 ? '+' : '−') + Math.abs(omB) + ' bps', tagStyle: omB >= 0 ? up : dn },
+          { name: L('同店銷售', 'Comparable store sales'), v: sgn(LT.comp) + '%', prev: sgn(PV.comp) + '%', tag: PV.comp < 0 && LT.comp > 0 ? L('▲ 轉正', '▲ Turned positive') : PV.comp > 0 && LT.comp < 0 ? L('▼ 轉負', '▼ Turned negative') : ar(cpD) + sgn(cpD) + L(' 個百分點', ' pp'), tagStyle: cpD >= 0 ? up : dn },
+          { name: L('自營門市數', 'Company-operated stores'), v: LT.storesCo.toLocaleString('en-US') + L(' 家', ''), prev: PV.storesCo.toLocaleString('en-US') + L(' 家', ''), tag: ar(stD) + Math.abs(stD) + L(' 家', ' stores'), tagStyle: stD >= 0 ? up : dn }
+        ],
+        kpiSub: L('北美部門・' + LT.fy + ' 財年（括號為前一年）', 'North America segment · FY' + LT.fy + ' (prior year in brackets)'),
+        thru: L('資料至 ' + PF.latestQuarter.fy + ' 財年第' + '一二三四'[PF.latestQuarter.q - 1] + '季', 'Data through FY' + PF.latestQuarter.fy + ' Q' + PF.latestQuarter.q)
+      };
+    };
+    const ZH = mk(false), EN = mk(true);
+    const aOf = (PF.analysis && PF.analysis.asOf) || LT.fy, stale = aOf !== LT.fy;
+    const staleZh = 'AI 回答與商業洞察是依 FY' + aOf + ' 資料撰寫，尚未依 FY' + LT.fy + ' 新數字更新（更新未完成）；上方與下方的數字已是最新。', staleEn = 'The AI answer and business insights were written from FY' + aOf + ' data and have not been updated for FY' + LT.fy + ' yet (update incomplete); the numbers shown are already the latest.';
+    const evid = ZH.evid, kpis = ZH.kpis;
     const pg = (k) => ({ pe: { t: '外部環境', href: '#environment' }, co: { t: '競爭分析', href: '#competition' }, bm: { t: '商業模式', href: '#business-model' }, pf: { t: '財務表現', href: '#financials' }, in: { t: '最新動態', href: '#updates' } })[k];
     const insights = [
       { title: '顧客回流，靠的是來客數而不只是漲價', fact: '2026 財年同店銷售 +6.6%，其中來客數 +3.6%、客單價 +3.0%。', mean: '成長有一半以上來自更多顧客上門，改革對顧客端已經有效果。', act: '持續投入服務速度與門市體驗，避免改用大幅漲價來推動成長。', pages: ['pf', 'bm'] },
@@ -3535,21 +3597,11 @@ PAGES["overview"].Comp = class extends DCLogic {
       { n: '02', t: '外部環境', href: '#environment', d: 'PESTEL 六個面向的洞察與最新動態。', s: '本週 2 個面向有新消息' },
       { n: '03', t: '競爭分析', href: '#competition', d: '四個主要對手的比較表與市場定位圖。', s: '競爭對手動態已更新' },
       { n: '04', t: '商業模式', href: '#business-model', d: '九格商業模式圖，可切換自營與授權。', s: '關鍵資源（KR）重大更新' },
-      { n: '05', t: '財務表現', href: '#financials', d: 'KPI、利益率拆解、成本結構與收入來源。', s: '資料至 2026 財年第四季' }
+      { n: '05', t: '財務表現', href: '#financials', d: 'KPI、利益率拆解、成本結構與收入來源。', s: ZH.thru }
     ];
     const navOpen = st.navOpen == null ? (typeof window !== 'undefined' && window.innerWidth >= 1100) : st.navOpen;
     const navStyle = navOpen ? 'flex:0 0 232px;background:#16352B;color:#E6EFEA;padding:24px 18px;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;' : 'display:none;';
-    const evidEn = [
-      { k: 'Customers: comparable store sales', v: '−2% (2025) → +6.6% (2026)', src: A1 },
-      { k: 'Customers: transactions', v: '−4% (2025) → +3.6% (2026)', src: A1 },
-      { k: 'Profit: operating margin', v: '19.8% (2024) → 12.0% (2026)', src: A1 }
-    ];
-    const kpisEn = [
-      { name: 'North America revenue', v: '$28,897.8M', prev: '$27,373.1M', tag: '▲ +5.6%', tagStyle: up },
-      { name: 'Operating margin', v: '12.0%', prev: '11.5%', tag: '▲ +50 bps', tagStyle: up },
-      { name: 'Comparable store sales', v: '+6.6%', prev: '−2%', tag: '▲ Turned positive', tagStyle: up },
-      { name: 'Company-operated stores', v: '10,902', prev: '11,018', tag: '▼ 116 stores', tagStyle: dn }
-    ];
+    const evidEn = EN.evid, kpisEn = EN.kpis;
     const pgEn = (k) => ({ pe: { t: 'External Environment', href: '#environment' }, co: { t: 'Competition', href: '#competition' }, bm: { t: 'Business Model', href: '#business-model' }, pf: { t: 'Financial Performance', href: '#financials' }, in: { t: 'Latest Updates', href: '#updates' } })[k];
     const insightsEn = [
       { title: 'Customers are returning, driven by visits, not just price', fact: 'FY2026 comparable store sales +6.6%: transactions +3.6%, average ticket +3.0%.', mean: 'More than half of the growth came from more customers coming in, so the turnaround is working on the customer side.', act: 'Keep investing in service speed and store experience rather than relying on big price increases.', pages: ['pf', 'bm'] },
@@ -3562,9 +3614,10 @@ PAGES["overview"].Comp = class extends DCLogic {
       { n: '02', t: 'External Environment', href: '#environment', d: 'Insights and updates across the six PESTEL factors.', s: '2 factors with new items this week' },
       { n: '03', t: 'Competition', href: '#competition', d: 'Comparison table and positioning map of four key rivals.', s: 'Competitor updates refreshed' },
       { n: '04', t: 'Business Model', href: '#business-model', d: 'Nine-block business model canvas, company-operated or licensed.', s: 'Key Resources (KR): major update' },
-      { n: '05', t: 'Financial Performance', href: '#financials', d: 'KPIs, margin bridge, cost structure and revenue streams.', s: 'Data through FY2026 Q4' }
+      { n: '05', t: 'Financial Performance', href: '#financials', d: 'KPIs, margin bridge, cost structure and revenue streams.', s: EN.thru }
     ];
     return Object.assign(__sh, {
+      kpiSubZh: ZH.kpiSub, kpiSubEn: EN.kpiSub, stale: stale, staleZh: staleZh, staleEn: staleEn,
       evid: evid, kpis: kpis, insights: insights, news: news, evidEn: evidEn, kpisEn: kpisEn, insightsEn: insightsEn, newsEn: newsEn, pagesNavEn: pagesNavEn, shZh: !__en, pagesNav: pagesNav,
       mainStyle: 'flex:1 1 auto;min-width:0;padding:' + (navOpen ? '24px' : '68px') + ' clamp(14px, 3vw, 40px) 48px;box-sizing:border-box;',
       navOpen: navOpen, navClosed: !navOpen, navStyle: navStyle, toggleNav: () => this.setState({ navOpen: !navOpen })
@@ -3945,56 +3998,69 @@ PAGES["financials"].Comp = class extends DCLogic {
       shRdStr: __rd ? 'true' : 'false', shIcoErr: !!__s.shRdErr, shIcoStop: !__s.shRdErr && __rd, shIcoSpk: !__s.shRdErr && !__rd };
 
     const st = this.state || {};
-    const base = 'https://investor.starbucks.com/news/financial-releases/news-details/';
-    const sec = 'https://www.sec.gov/Archives/edgar/data/829224/';
-    const ANN = [
-      { id: 'A1', when: '2026-10-29', title: 'FY2026 第四季與全年財報', url: base + '2026/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2026-Results/default.aspx' },
-      { id: 'A2', when: '2025-10-29', title: 'FY2025 第四季與全年財報', url: base + '2025/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2025-Results/default.aspx' },
-      { id: 'A3', when: '2024-10-30', title: 'FY2024 第四季與全年財報', url: base + '2024/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2024-Results/default.aspx' },
-      { id: 'A4', when: '2023-11', title: 'FY2023 第四季與全年財報', url: base + '2023/Starbucks-Reports-Q4-and-Full-Year-Fiscal-2023-Results/default.aspx' },
-      { id: 'A5', when: '2022-11', title: 'FY2022 第四季與全年財報', url: base + '2022/Starbucks-Reports-Q4-and-Full-Year-Fiscal-2022-Results/default.aspx' }
+    const PF = window.DG_PERF;
+    const L = (zh, en) => (__en ? en : zh);
+    const ALL = PF.years.slice().sort((a, b) => a.fy - b.fy);
+    const D = ALL.slice(-5).map((x) => ({ y: x.fy, rev: x.rev, g: x.growth, pd: x.pd, so: x.so, om: x.om, co: x.coShare, coRev: x.coRev, raw: x }));
+    const n = D.length, LT = D[n - 1], PV = D[n - 2], FIRST = D[0], Y2 = D[Math.max(0, n - 3)];
+    const SRC = {}, s = {};
+    const ANN = ALL.slice().reverse().map((x, i) => { const id = 'A' + (i + 1); SRC[x.fy] = id; s[id] = x.src.url; return { id: id, when: x.src.when, title: L(x.src.title, x.src.titleEn), url: x.src.url }; });
+    const QTR = PF.quarterlyFilings.map((x) => ({ when: x.when, title: L(x.title, x.titleEn), url: x.url }));
+    const TENK = PF.tenK.url;
+    const fmt = (v) => v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    const sgn = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(+(+v).toFixed(1));
+    const sg1 = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1);
+    const pct = (v) => (+v).toFixed(1) + '%';
+    const dirZ = (a, b) => (b > a ? '升到' : b < a ? '降到' : '維持在'), dirE = (a, b) => (b > a ? 'rose' : b < a ? 'fell' : 'stayed');
+    const LQ = PF.latestQuarter;
+    const hdr = {
+      sub: L('北美營收 FY' + LT.y + ' 為 $' + fmt(LT.rev) + 'M（年增 ' + LT.g + '%）；門市營運費用占營收從 FY' + Y2.y + ' 的 ' + pct(Y2.so) + dirZ(Y2.so, LT.so) + ' FY' + LT.y + ' 的 ' + pct(LT.so) + '，北美營業利益率從 ' + pct(Y2.om) + dirZ(Y2.om, LT.om) + ' ' + pct(LT.om) + '。',
+        'North America revenue was $' + fmt(LT.rev) + 'M in FY' + LT.y + ' (' + sgn(LT.g) + '%); store operating expenses ' + dirE(Y2.so, LT.so) + ' from ' + pct(Y2.so) + ' of revenue in FY' + Y2.y + ' to ' + pct(LT.so) + ' in FY' + LT.y + ', and the North America operating margin ' + dirE(Y2.om, LT.om) + ' from ' + pct(Y2.om) + ' to ' + pct(LT.om) + '.'),
+      period: L('資料期間 FY' + FIRST.y + '–FY' + LT.y + '、最新一季 FY' + LQ.fy + ' Q' + LQ.q + ' ・ 範圍：北美部門', 'Data period FY' + FIRST.y + '–FY' + LT.y + ', latest quarter FY' + LQ.fy + ' Q' + LQ.q + ' ・ Scope: North America segment')
+    };
+    const bps = Math.round((LQ.om - LQ.omPrior) * 100);
+    const bc = { when: L('FY' + LQ.fy + ' 第' + '一二三四'[LQ.q - 1] + '季', 'FY' + LQ.fy + ' Q' + LQ.q), val: pct(LQ.omPrior) + ' → ' + pct(LQ.om), bps: (bps >= 0 ? '+' : '−') + Math.abs(bps),
+      drivers: LQ.drivers.map((x) => ({ t: L(x.zh + '占營收比例從 ' + pct(x.prior) + dirZ(x.prior, x.now) + ' ' + pct(x.now) + (x.noteZh ? '（' + x.noteZh + '）' : ''), x.en + ' ' + dirE(x.prior, x.now) + ' from ' + pct(x.prior) + ' to ' + pct(x.now) + ' of revenue' + (x.noteEn ? ' (' + x.noteEn + ')' : '')) })) };
+    const vc = { pd: pct(LT.pd), so: pct(LT.so), y: LT.y };
+    const kN = (zh, en, k) => ({ name: L(zh, en), term: k ? () => this.setState({ term: k }) : null, hasTerm: !!k, noTerm: !k });
+    const kpis = [
+      Object.assign(kN('北美營收', 'North America revenue', 'rev'), { v: '$' + fmt(LT.rev) + 'M', prev: '$' + fmt(PV.rev) + 'M' }),
+      Object.assign(kN('營收年增率', 'Revenue growth', 'growth'), { v: sgn(LT.g) + '%', prev: sgn(PV.g) + '%' }),
+      Object.assign(kN('營業利益率', 'Operating margin', 'om'), { v: pct(LT.om), prev: pct(PV.om) }),
+      Object.assign(kN('同店銷售', 'Comparable store sales', 'comp'), { v: sgn(LT.raw.comp) + '%', prev: sgn(PV.raw.comp) + '%' }),
+      Object.assign(kN('門市營運費用率', 'Store operating expense ratio', null), { v: pct(LT.so), prev: pct(PV.so) }),
+      Object.assign(kN('自營門市數', 'Company-operated stores', null), { v: LT.raw.storesCo.toLocaleString('en-US') + L(' 家', ''), prev: PV.raw.storesCo.toLocaleString('en-US') + L(' 家', '') })
     ];
-    const QTR = [
-      { when: '2026-07-29', title: 'FY2026 第三季財報（8-K）', url: sec + '000082922426000129/sbux-20260729.htm' },
-      { when: '2026-04-28', title: 'FY2026 第二季財報（8-K）', url: sec + '000082922426000078/sbux-20260428.htm' },
-      { when: '2026-01-28', title: 'FY2026 第一季財報（8-K）', url: sec + '000082922426000010/sbux-20260128.htm' },
-      { when: '2025-07-29', title: 'FY2025 第三季財報（8-K）', url: sec + '000082922425000057/sbux-20250729.htm' },
-      { when: '2025-04-29', title: 'FY2025 第二季財報（8-K）', url: sec + '000082922425000033/sbux-20250429.htm' },
-      { when: '2025-01-28', title: 'FY2025 第一季財報（8-K）', url: sec + '000082922425000013/sbux-20250128.htm' }
-    ];
-    const s = {}; ANN.forEach((f) => { s[f.id] = f.url; });
-    const SRC = { 2026: 'A1', 2025: 'A2', 2024: 'A3', 2023: 'A4', 2022: 'A5' };
-    const D = [
-      { y: 2022, rev: 23370.8, g: 14.3, pd: 28.6, so: 46.5, om: 19.2, co: 90.8, coRev: null },
-      { y: 2023, rev: 26569.6, g: 13.7, pd: 28.3, so: 45.0, om: 20.7, co: 90.0, coRev: 23905.4 },
-      { y: 2024, rev: 27009.5, g: 1.7, pd: 27.7, so: 46.2, om: 19.8, co: 89.8, coRev: 24258.7 },
-      { y: 2025, rev: 27373.1, g: 1.3, pd: 27.9, so: 51.0, om: 11.5, co: 90.6, coRev: 24793.0 },
-      { y: 2026, rev: 28897.8, g: 5.6, pd: 28.7, so: 51.5, om: 12.0, co: 91.2, coRev: 26363.9 }
-    ];
-    const n = D.length;
+    const kpiTitle = L('KPI 總覽 ・ FY' + LT.y + '（括號為前一年）', 'KPI overview ・ FY' + LT.y + ' (prior year in brackets)');
+    const qline = L('最新一季 FY' + LQ.fy + ' Q' + LQ.q + '（與去年同季比較）：營收 $' + fmt(LQ.rev) + 'M（' + sgn(LQ.revGrowth) + '%）・營業利益率 ' + pct(LQ.om) + '（' + bc.bps + ' bps）・同店銷售 ' + sgn(LQ.comp) + '%（來客 ' + sgn(LQ.tx) + '%、客單價 ' + sgn(LQ.tk) + '%）',
+      'Latest quarter FY' + LQ.fy + ' Q' + LQ.q + ' (vs. same quarter last year): revenue $' + fmt(LQ.rev) + 'M (' + sgn(LQ.revGrowth) + '%) ・ operating margin ' + pct(LQ.om) + ' (' + bc.bps + ' bps) ・ comparable store sales ' + sgn(LQ.comp) + '% (transactions ' + sgn(LQ.tx) + '%, ticket ' + sgn(LQ.tk) + '%)');
     const cx = (i) => ((i + 0.5) / n * 100);
     const tipSt = (x, y) => 'position:absolute;left:' + x + '%;top:' + y + '%;transform:translate(' + (x < 25 ? '-12%' : x > 75 ? '-88%' : '-50%') + ',calc(-100% - 12px));background:rgba(30,90,67,0.62);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);color:#FFFFFF;text-shadow:0 1px 1px rgba(0,0,0,0.25);border-radius:8px;padding:6px 10px;font-size:12px;line-height:1.6;white-space:nowrap;pointer-events:none;z-index:5;box-shadow:0 4px 12px rgba(0,0,0,0.15);';
     const tip = st.tip || null;
     const noTip = { show: false, style: '', lines: [] };
-    const fmt = (v) => v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
     const years = D.map((d) => ({ y: String(d.y) }));
     const setTip = (c, i, k) => () => this.setState({ tip: { c: c, i: i, k: k } });
-    const GR = ['#CEE2D6', '#A9CDB8', '#7FB39A', '#4F8F72', '#1E5A43'];
-    const gy = (g) => 100 - g / 16 * 100;
+    const GR = ['#CEE2D6', '#A9CDB8', '#7FB39A', '#4F8F72', '#1E5A43'].slice(-n);
+    const revTop = Math.ceil(Math.max.apply(null, D.map((d) => d.rev)) / 8000) * 8000;
+    const gMin = Math.min(0, Math.floor(Math.min.apply(null, D.map((d) => d.g)) / 4) * 4);
+    const gStep = Math.max(4, Math.ceil((Math.max(16, Math.ceil(Math.max.apply(null, D.map((d) => d.g)) / 4) * 4) - gMin) / 4 / 2) * 2);
+    const gy = (g) => 100 - (g - gMin) / (gStep * 4) * 100;
+    const ry = (v) => v / revTop * 100;
+    const ax = { r: [0, 1, 2, 3, 4].map((k) => String(revTop / 1000 * k / 4)), g: [0, 1, 2, 3, 4].map((k) => (gMin + gStep * k) + '%') };
     const c1 = {
       bars: D.map((d, i) => ({ aria: d.y + ' 年北美營收', pick: setTip('c1', i, 'bar'),
-        style: 'width:50%;height:' + (d.rev / 32000 * 100).toFixed(1) + '%;border:none;border-radius:3px 3px 0 0;cursor:pointer;padding:0;background:' + GR[i] + ';' + (tip && tip.c === 'c1' && tip.i === i ? 'outline:2px solid #1E5A43;outline-offset:1px;' : '') })),
+        style: 'width:50%;height:' + ry(d.rev).toFixed(1) + '%;border:none;border-radius:3px 3px 0 0;cursor:pointer;padding:0;background:' + GR[i] + ';' + (tip && tip.c === 'c1' && tip.i === i ? 'outline:2px solid #1E5A43;outline-offset:1px;' : '') })),
       line: D.map((d, i) => cx(i).toFixed(1) + ',' + gy(d.g).toFixed(1)).join(' '),
       dots: D.map((d, i) => ({ aria: d.y + ' 年增率', pick: setTip('c1', i, 'dot'),
         style: 'position:absolute;left:' + cx(i).toFixed(1) + '%;top:' + gy(d.g).toFixed(1) + '%;transform:translate(-50%,-50%);width:12px;height:12px;border-radius:50%;border:2px solid #FFFFFF;background:#1E5A43;box-shadow:0 0 0 1px #1E5A43;padding:0;cursor:pointer;z-index:2;' })),
       tip: noTip
     };
-    if (tip && tip.c === 'c1') {
+    if (tip && tip.c === 'c1' && D[tip.i]) {
       const d = D[tip.i];
       const lines = [{ t: d.y + ' 年（' + SRC[d.y] + '）' }, { t: '北美營收：$' + fmt(d.rev) + 'M' }];
       if (tip.i > 0) lines.push({ t: '比前一年多：$' + fmt(d.rev - D[tip.i - 1].rev) + 'M' });
-      lines.push({ t: '年增率：' + d.g + '%' + (d.y === 2022 ? '（前一年有 53 週）' : '') });
-      c1.tip = { show: true, lines: lines, style: tipSt(cx(tip.i), tip.k === 'dot' ? gy(d.g) : 100 - d.rev / 32000 * 100) };
+      lines.push({ t: '年增率：' + d.g + '%' + (d.raw.weeks53Prior ? '（前一年有 53 週）' : '') });
+      c1.tip = { show: true, lines: lines, style: tipSt(cx(tip.i), tip.k === 'dot' ? gy(d.g) : 100 - ry(d.rev)) };
     }
     const SER = [
       { k: 'gm', name: '毛利率', c: '#8DB8A2', v: (d) => +(100 - d.pd).toFixed(1) },
@@ -4010,23 +4076,33 @@ PAGES["financials"].Comp = class extends DCLogic {
           style: 'position:absolute;left:' + cx(i).toFixed(1) + '%;top:' + yy(se.v(d)).toFixed(1) + '%;transform:translate(-50%,-50%);width:11px;height:11px;border-radius:50%;border:2px solid #FFFFFF;background:' + se.c + ';cursor:pointer;padding:0;box-shadow:0 0 0 1px ' + se.c + ';z-index:2;' });
       });
     });
-    if (tip && tip.c === 'c2') {
+    if (tip && tip.c === 'c2' && D[tip.i]) {
       const d = D[tip.i];
       c2.tip = { show: true, style: tipSt(cx(tip.i), yy(SER[tip.k].v(d))),
         lines: [{ t: d.y + ' 年（' + SRC[d.y] + '）' }, { t: '毛利率：' + SER[0].v(d) + '%' }, { t: '營業費用率：' + SER[1].v(d) + '%' }, { t: '營業利益率：' + d.om + '%' }] };
     }
+    const gmV = D.map((d) => SER[0].v(d)), oxV = D.map((d) => SER[1].v(d));
+    let jx = 1; for (let i = 1; i < n; i++) if (Math.abs(oxV[i] - oxV[i - 1]) > Math.abs(oxV[jx] - oxV[jx - 1])) jx = i;
+    const c2cap = L('毛利率（計算值）' + FIRST.y + '–' + LT.y + ' 年在 ' + Math.min.apply(null, gmV).toFixed(1) + '%–' + Math.max.apply(null, gmV).toFixed(1) + '% 之間；營業費用率（計算值）變化最大的是 ' + D[jx - 1].y + ' → ' + D[jx].y + ' 年（' + oxV[jx - 1] + '% → ' + oxV[jx] + '%）。',
+      'Gross margin (calculated) stayed between ' + Math.min.apply(null, gmV).toFixed(1) + '% and ' + Math.max.apply(null, gmV).toFixed(1) + '% in ' + FIRST.y + '–' + LT.y + '; the largest change in the operating expense ratio (calculated) was ' + D[jx - 1].y + ' → ' + D[jx].y + ' (' + oxV[jx - 1] + '% → ' + oxV[jx] + '%).');
     const bmode = st.bmode || 1;
-    const B1 = [['產品與配送', -0.8, 27.9, 28.7], ['門市營運費用', -0.5, 51.0, 51.5], ['其他營業費用', 0.2, 1.0, 0.8], ['折舊與攤銷', 0.3, 4.4, 4.1], ['一般及行政', 0.5, 1.8, 1.3], ['重組與減損', 0.7, 2.4, 1.7]];
-    const B5 = [['產品與配送', -0.1, 28.6, 28.7], ['門市營運費用', -5.0, 46.5, 51.5], ['其他費用合計', -2.2, 5.7, 7.9]];
-    const y0 = bmode === 1 ? 2025 : 2022;
-    const rows = (bmode === 1 ? B1 : B5).map((r, j) => {
+    const NM = { pd: ['產品與配送', 'Product & distribution'], so: ['門市營運費用', 'Store operating expenses'], oth: ['其他營業費用', 'Other operating expenses'], da: ['折舊與攤銷', 'Depreciation & amortization'], ga: ['一般及行政', 'General & administrative'], ri: ['重組與減損', 'Restructuring & impairment'], rest: ['其他費用合計', 'Other expenses (total)'] };
+    const shares = (x, det) => det ? { pd: x.pd, so: x.so, oth: x.det.oth, da: x.det.da, ga: x.det.ga, ri: x.det.ri } : { pd: x.pd, so: x.so, rest: +(100 - x.pd - x.so - x.om).toFixed(1) };
+    const BA = bmode === 1 ? PV : FIRST, BB = LT;
+    const bDet = !!(BA.raw.det && BB.raw.det);
+    const SA = shares(BA.raw, bDet), SB = shares(BB.raw, bDet);
+    const BR = Object.keys(SA).map((k) => [NM[k][__en ? 1 : 0], +(SA[k] - SB[k]).toFixed(1), SA[k], SB[k]]).sort((a, b) => a[1] - b[1]);
+    const bMax = Math.max(6, Math.ceil(Math.max.apply(null, BR.map((r) => Math.abs(r[1]))) / 3) * 3);
+    const bTot = +BR.reduce((t, r) => t + r[1], 0).toFixed(1), bAct = +(BB.om - BA.om).toFixed(1), bDiff = +Math.abs(bTot - bAct).toFixed(1);
+    const worst = BR[0];
+    const rows = BR.map((r, j) => {
       const open = !!(tip && tip.c === 'br' && tip.i === j);
-      const w = (Math.abs(r[1]) / 6 * 100).toFixed(1);
+      const w = (Math.abs(r[1]) / bMax * 100).toFixed(1);
       const neg = r[1] < 0;
       return { name: r[0], lt: neg ? r[1].toFixed(1) : '', rt: neg ? '' : '+' + r[1].toFixed(1),
         open: open, aria: r[0] + ' 對利益率的影響', pick: setTip('br', j, 0),
         tipStyle: 'position:absolute;left:50%;top:100%;transform:translate(-50%,6px);background:rgba(30,90,67,0.62);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);color:#FFFFFF;text-shadow:0 1px 1px rgba(0,0,0,0.25);border-radius:8px;padding:6px 10px;font-size:12px;line-height:1.6;white-space:nowrap;pointer-events:none;z-index:6;text-align:left;',
-        lines: [{ t: r[0] }, { t: '占營收：' + y0 + ' 年 ' + r[2].toFixed(1) + '% → 2026 年 ' + r[3].toFixed(1) + '%' }, { t: '對利益率的影響：' + (neg ? '' : '+') + r[1].toFixed(1) + ' 個百分點' }],
+        lines: [{ t: r[0] }, { t: L('占營收：' + BA.y + ' 年 ' + r[2].toFixed(1) + '% → ' + BB.y + ' 年 ' + r[3].toFixed(1) + '%', 'Share of revenue: ' + BA.y + ' ' + r[2].toFixed(1) + '% → ' + BB.y + ' ' + r[3].toFixed(1) + '%') }, { t: L('對利益率的影響：' + (neg ? '' : '+') + r[1].toFixed(1) + ' 個百分點', 'Effect on margin: ' + (neg ? '' : '+') + r[1].toFixed(1) + ' pp') }],
         ls: neg ? 'display:block;height:14px;width:' + w + '%;background:#B9C7BF;border-radius:3px 0 0 3px;flex:0 0 auto;' : 'display:none;',
         rs: neg ? 'display:none;' : 'display:block;height:14px;width:' + w + '%;background:#2E6B50;border-radius:0 3px 3px 0;flex:0 0 auto;' };
     });
@@ -4034,9 +4110,12 @@ PAGES["financials"].Comp = class extends DCLogic {
     const br = {
       rows: rows, set1: () => this.setState({ bmode: 1, tip: null }), set5: () => this.setState({ bmode: 5, tip: null }),
       p1: bmode === 1 ? 'true' : 'false', p5: bmode === 5 ? 'true' : 'false', s1: btn(bmode === 1), s5: btn(bmode === 5),
-      title: bmode === 1 ? '2025 → 2026 年：11.5% → 12.0%' : '2022 → 2026 年：19.2% → 12.0%',
-      sum: bmode === 1 ? '合計 +0.4 個百分點（實際 +0.5，差 0.1 為四捨五入）。' : '合計 −7.3 個百分點（實際 −7.2，差 0.1 為四捨五入）。門市營運費用是主因。',
-      note: bmode === 1 ? '各項成本占北美營收比例的變化，由 FY2026 財報計算 [A1]。' : 'FY2022 只揭露產品與配送、門市營運兩項，其餘合併為「其他費用合計」[A1][A5]。'
+      ax: [-bMax, -bMax / 2, 0, bMax / 2, bMax].map((v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v)),
+      title: L(BA.y + ' → ' + BB.y + ' 年：' + pct(BA.om) + ' → ' + pct(BB.om), BA.y + ' → ' + BB.y + ': ' + pct(BA.om) + ' → ' + pct(BB.om)),
+      sum: L('合計 ' + sg1(bTot) + ' 個百分點' + (bDiff > 0.2 ? '（實際 ' + sg1(bAct) + '；差距 ' + bDiff.toFixed(1) + ' 個百分點，細項資料可能不完整）' : bDiff > 0 ? '（實際 ' + sg1(bAct) + '，差 ' + bDiff.toFixed(1) + ' 為四捨五入）' : '') + '。' + (worst[1] <= -1 ? worst[0] + '是主因。' : ''),
+        'Total ' + sg1(bTot) + ' pp' + (bDiff > 0.2 ? ' (actual ' + sg1(bAct) + '; the ' + bDiff.toFixed(1) + ' pp gap suggests the cost details are incomplete)' : bDiff > 0 ? ' (actual ' + sg1(bAct) + '; the ' + bDiff.toFixed(1) + ' difference is rounding)' : '') + '.' + (worst[1] <= -1 ? ' ' + worst[0] + ' is the main cause.' : '')),
+      note: bDet ? L('各項成本占北美營收比例的變化，由 FY' + BB.y + ' 財報計算 [' + SRC[BB.y] + ']。', 'Change in each cost as a share of North America revenue, calculated from the FY' + BB.y + ' report [' + SRC[BB.y] + '].')
+        : L('FY' + BA.y + ' 沒有登錄細項費用，所以只拆成產品與配送、門市營運兩項，其餘合併為「其他費用合計」[' + SRC[BB.y] + '][' + SRC[BA.y] + ']。', 'FY' + BA.y + ' has no detailed cost items on file, so only product & distribution and store operating expenses are shown; the rest are combined as "Other expenses (total)" [' + SRC[BB.y] + '][' + SRC[BA.y] + '].')
     };
     const seg = (v, bg, fg, t) => ({ v: v >= 9 ? v.toFixed(1) + '%' : '', t: t + ' ' + v.toFixed(1) + '%', s: 'height:' + v + '%;background:' + bg + ';color:' + fg + ';display:flex;align-items:center;justify-content:center;font-size:10px;overflow:hidden;white-space:nowrap;' });
     const colSt = (on) => 'width:56%;height:100%;display:flex;flex-direction:column-reverse;border:none;padding:0;cursor:pointer;background:none;font:inherit;' + (on ? 'outline:2px solid #1E5A43;outline-offset:1px;' : '');
@@ -4046,18 +4125,18 @@ PAGES["financials"].Comp = class extends DCLogic {
     });
     const rs = D.map((d, i) => ({ aria: d.y + ' 年收入來源', pick: setTip('rsT', i, 0), st: colSt(tip && tip.c === 'rsT' && tip.i === i), parts: [seg(d.co, '#2E6B50', '#FFFFFF', '自營門市'), seg(+(100 - d.co).toFixed(1), '#BFD9C9', '#1F2A26', '授權門市')] }));
     let csT = noTip, rsT = noTip;
-    if (tip && tip.c === 'csT') {
+    if (tip && tip.c === 'csT' && D[tip.i]) {
       const d = D[tip.i];
       csT = { show: true, style: tipSt(cx(tip.i), 8).replace('calc(-100% - 12px)', '0'), lines: [{ t: d.y + ' 年（' + SRC[d.y] + '）' }, { t: '產品與配送：' + d.pd + '%' }, { t: '門市營運費用：' + d.so + '%' }, { t: '其他費用：' + (100 - d.pd - d.so - d.om).toFixed(1) + '%' }, { t: '營業利益：' + d.om + '%' }] };
     }
-    if (tip && tip.c === 'rsT') {
+    if (tip && tip.c === 'rsT' && D[tip.i]) {
       const d = D[tip.i];
       rsT = { show: true, style: tipSt(cx(tip.i), 8).replace('calc(-100% - 12px)', '0'), lines: [{ t: d.y + ' 年（' + SRC[d.y] + '）' }, { t: '自營門市：' + d.co + '%' + (d.coRev ? '（$' + fmt(d.coRev) + 'M）' : '') }, { t: '授權門市：' + (100 - d.co).toFixed(1) + '%' }] };
     }
     const fmode = st.fmode || 'all';
     const items = [];
-    if (fmode !== 'q') ANN.forEach((f) => items.push({ when: f.when, kind: '年度', title: f.title, url: f.url }));
-    if (fmode !== 'yr') QTR.forEach((f) => items.push({ when: f.when, kind: '季度', title: f.title, url: f.url }));
+    if (fmode !== 'q') ANN.forEach((f) => items.push({ when: f.when, kind: L('年度', 'Annual'), title: f.title, url: f.url }));
+    if (fmode !== 'yr') QTR.forEach((f) => items.push({ when: f.when, kind: L('季度', 'Quarterly'), title: f.title, url: f.url }));
     items.sort((x, y) => (x.when < y.when ? 1 : -1));
     const fl = { items: items,
       all: () => this.setState({ fmode: 'all' }), yr: () => this.setState({ fmode: 'yr' }), q: () => this.setState({ fmode: 'q' }),
@@ -4078,35 +4157,47 @@ PAGES["financials"].Comp = class extends DCLogic {
     const navOpen = st.navOpen == null ? (typeof window !== 'undefined' && window.innerWidth >= 1100) : st.navOpen;
     const navStyle = navOpen ? 'flex:0 0 232px;background:#16352B;color:#E6EFEA;padding:24px 18px;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;' : 'display:none;';
     const A = (id) => s[id];
-    const TENK = 'https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm';
     const qsel = st.q || 1;
     const QL = [[1, '① 營收與年增率'], [3, '② 毛利率、營業費用率、營業利益率'], [2, '③ 利益率變動拆解'], [4, '④ 成本結構（CS）'], [5, '⑤ 收入來源（RS）']];
-    const f = (t, ...ids) => ({ t: t, refs: ids.map((id) => ({ ref: '[' + id + ']', url: id === '10-K' ? TENK : A(id) })) });
+    const f = (zh, en, ...ys) => ({ t: L(zh, en), refs: ys.map((y) => { const id = y === '10-K' ? '10-K' : SRC[y]; return { ref: '[' + id + ']', url: id === '10-K' ? TENK : A(id) }; }) });
     const P = '#environment', BM = '#business-model', CP = '#competition';
-    const AN = {
-      1: { title: '營收：一直在長，但 2024–2025 幾乎停住', facts: [f('北美營收從 2022 年 $23,370.8M 增加到 2026 年 $28,897.8M。', 'A5', 'A1'), f('年增率 2024 年 1.7%、2025 年 1.3%，2026 年回到 5.6%。', 'A3', 'A2', 'A1'), f('來客數 2024 年 −5%、2025 年 −4%，2026 年 +3.6%。', 'A3', 'A2', 'A1')],
-        ai: '2024–2025 年來客數下滑，營收只靠客單價撐住，所以幾乎沒有成長；2026 年來客回升，營收成長才加速。這和 Back to Starbucks 改革的時間點一致，但同時發生不代表就是因果。',
-        cross: [{ t: '競爭分析：對手同店銷售 →', href: CP }, { t: 'PESTEL：經濟（顧客更在意價格）→', href: P }, { t: 'BMC：收入來源（RS）→', href: BM }] },
-      21: { title: '利潤：近 1 年小幅回升', facts: [f('營業利益率 11.5% → 12.0%。', 'A1'), f('重組與減損 2.4% → 1.7%、一般及行政 1.8% → 1.3%，改善利益率。', 'A1'), f('產品與配送 27.9% → 28.7%、門市營運費用 51.0% → 51.5%，壓低利益率。', 'A1')],
-        official: 'FY2026 年報：營收槓桿帶來約 290 bps 的改善，被 Back to Starbucks 的人力投資約 180 bps 部分抵銷。', offId: '10-K',
-        ai: '回升主要來自去年一次性的重組費用減少與行政效率，門市人力成本仍在上升。利潤還沒有「真正」回來，要看門市營運費用率能不能開始下降。',
-        cross: [{ t: 'PESTEL：社會（工會）→', href: P }, { t: 'BMC：成本結構（CS）→', href: BM }, { t: 'BMC：關鍵資源（KR）→', href: BM }] },
-      25: { title: '利潤：近 5 年下降 7.2 個百分點', facts: [f('營業利益率 2022 年 19.2% → 2026 年 12.0%。', 'A5', 'A1'), f('門市營運費用占營收增加 5.0 個百分點（46.5% → 51.5%），是最大原因。', 'A4', 'A1'), f('其他費用合計增加 2.2 個百分點（含重組與減損）。', 'A5', 'A1')],
-        official: 'FY2025 第四季財報：重組成本、營收不足造成的負槓桿，以及 Back to Starbucks 的人力投資壓低了利益率。', offId: 'A2',
-        ai: '星巴克用利潤換服務：增加門市人力是改革的核心，代價就是利益率。產品成本幾乎沒變，所以問題在門市，不在咖啡豆。',
-        cross: [{ t: 'PESTEL：法律（勞動法）→', href: P }, { t: 'BMC：關鍵活動（KA）→', href: BM }, { t: '新聞時間軸：2025-09 關店重組公告', href: '#' }] },
-      3: { title: '毛利穩定，問題出在營運費用', facts: [f('毛利率（計算值）2022–2026 年一直在 71%–72% 之間。', 'A5', 'A1'), f('營業費用率（計算值）2024 年 52.5% → 2025 年 60.6%。', 'A2'), f('營業利益率 2024 年 19.8% → 2025 年 11.5%。', 'A2')],
-        ai: '咖啡豆、乳品等產品成本沒有明顯變化，利益率下滑幾乎全部來自營業費用，尤其是門市營運。關稅與氣候的壓力目前還沒有明顯反映在毛利率上。',
-        cross: [{ t: 'PESTEL：政治（關稅）→', href: P }, { t: 'PESTEL：環境（咖啡價格）→', href: P }, { t: '價值鏈：門市營運 ↑', href: '#' }] },
-      4: { title: '每賺 100 元，門市花掉 51.5 元', facts: [f('門市營運費用占營收：2023 年 45.0%（最低）→ 2026 年 51.5%。', 'A4', 'A1'), f('產品與配送成本大約維持在 28%。', 'A5', 'A1')],
-        ai: '成本結構最大的變化是門市營運費用，主要是人力投資。這一格決定了星巴克北美的獲利能力。',
-        cross: [{ t: 'BMC：成本結構（CS）→', href: BM }, { t: 'PESTEL：法律（勞動法）→', href: P }] },
-      5: { title: '收入幾乎全靠自營門市', facts: [f('自營門市占北美營收 89.8%–91.2%，2026 年最高。', 'A3', 'A1'), f('授權門市占 8.8%（2026 年）。', 'A1')],
-        ai: '收入越來越集中在自營門市，所以門市的營運效率會直接決定獲利，授權門市的影響相對小。',
-        cross: [{ t: 'BMC：收入來源（RS）→', href: BM }, { t: 'BMC：自營／授權切換 →', href: BM }] }
+    const L3 = D.slice(-3);
+    const rng = (arr) => Math.min.apply(null, arr).toFixed(1) + '%–' + Math.max.apply(null, arr).toFixed(1) + '%';
+    const soMin = D.reduce((m, d) => (d.so < m.so ? d : m), D[0]);
+    const coMax = D.reduce((m, d) => (d.co > m.co ? d : m), D[0]);
+    const FACTS = {
+      c1: [f('北美營收從 ' + FIRST.y + ' 年 $' + fmt(FIRST.rev) + 'M ' + (LT.rev >= FIRST.rev ? '增加' : '減少') + '到 ' + LT.y + ' 年 $' + fmt(LT.rev) + 'M。', 'North America revenue ' + (LT.rev >= FIRST.rev ? 'grew' : 'fell') + ' from $' + fmt(FIRST.rev) + 'M in ' + FIRST.y + ' to $' + fmt(LT.rev) + 'M in ' + LT.y + '.', FIRST.y, LT.y),
+        f('年增率 ' + L3.map((d) => d.y + ' 年 ' + d.g + '%').join('、') + '。', 'Revenue growth: ' + L3.map((d) => d.y + ' ' + d.g + '%').join(', ') + '.', ...L3.map((d) => d.y)),
+        f('來客數 ' + L3.map((d) => d.y + ' 年 ' + sgn(d.raw.tx) + '%').join('、') + '。', 'Transactions: ' + L3.map((d) => d.y + ' ' + sgn(d.raw.tx) + '%').join(', ') + '.', ...L3.map((d) => d.y))],
+      b1: [f('營業利益率 ' + pct(PV.om) + ' → ' + pct(LT.om) + '。', 'Operating margin ' + pct(PV.om) + ' → ' + pct(LT.om) + '.', LT.y)].concat(
+        BR.filter((r) => r[1] > 0).length ? [f(BR.filter((r) => r[1] > 0).map((r) => r[0] + ' ' + pct(r[2]) + ' → ' + pct(r[3])).join('、') + '，改善利益率。', BR.filter((r) => r[1] > 0).map((r) => r[0] + ' ' + pct(r[2]) + ' → ' + pct(r[3])).join(', ') + ' improved the margin.', LT.y)] : [],
+        BR.filter((r) => r[1] < 0).length ? [f(BR.filter((r) => r[1] < 0).map((r) => r[0] + ' ' + pct(r[2]) + ' → ' + pct(r[3])).join('、') + '，壓低利益率。', BR.filter((r) => r[1] < 0).map((r) => r[0] + ' ' + pct(r[2]) + ' → ' + pct(r[3])).join(', ') + ' pushed the margin down.', LT.y)] : []),
+      b5: [f('營業利益率 ' + FIRST.y + ' 年 ' + pct(FIRST.om) + ' → ' + LT.y + ' 年 ' + pct(LT.om) + '。', 'Operating margin ' + pct(FIRST.om) + ' in ' + FIRST.y + ' → ' + pct(LT.om) + ' in ' + LT.y + '.', FIRST.y, LT.y)].concat(
+        BR.slice(0, 2).filter((r) => r[1] < 0).map((r, i) => f(r[0] + '占營收' + (r[3] > r[2] ? '增加 ' : '減少 ') + Math.abs(r[3] - r[2]).toFixed(1) + ' 個百分點（' + pct(r[2]) + ' → ' + pct(r[3]) + '）' + (i === 0 ? '，是最大原因。' : '。'), r[0] + ' ' + (r[3] > r[2] ? 'rose' : 'fell') + ' by ' + Math.abs(r[3] - r[2]).toFixed(1) + ' pp of revenue (' + pct(r[2]) + ' → ' + pct(r[3]) + ')' + (i === 0 ? ', the biggest cause.' : '.'), FIRST.y, LT.y))),
+      c2: [f('毛利率（計算值）' + FIRST.y + '–' + LT.y + ' 年在 ' + rng(gmV) + ' 之間。', 'Gross margin (calculated) stayed between ' + rng(gmV).replace('–', ' and ') + ' in ' + FIRST.y + '–' + LT.y + '.', FIRST.y, LT.y),
+        f('營業費用率（計算值）' + D[jx - 1].y + ' 年 ' + oxV[jx - 1] + '% → ' + D[jx].y + ' 年 ' + oxV[jx] + '%。', 'Operating expense ratio (calculated) ' + oxV[jx - 1] + '% in ' + D[jx - 1].y + ' → ' + oxV[jx] + '% in ' + D[jx].y + '.', D[jx].y),
+        f('營業利益率 ' + D[jx - 1].y + ' 年 ' + pct(D[jx - 1].om) + ' → ' + D[jx].y + ' 年 ' + pct(D[jx].om) + '。', 'Operating margin ' + pct(D[jx - 1].om) + ' in ' + D[jx - 1].y + ' → ' + pct(D[jx].om) + ' in ' + D[jx].y + '.', D[jx].y)],
+      cs: [f('門市營運費用占營收：' + soMin.y + ' 年 ' + pct(soMin.so) + '（最低）→ ' + LT.y + ' 年 ' + pct(LT.so) + '。', 'Store operating expenses as a share of revenue: ' + pct(soMin.so) + ' in ' + soMin.y + ' (lowest) → ' + pct(LT.so) + ' in ' + LT.y + '.', soMin.y, LT.y),
+        f('產品與配送成本在 ' + rng(D.map((d) => d.pd)) + ' 之間。', 'Product and distribution costs stayed between ' + rng(D.map((d) => d.pd)).replace('–', ' and ') + '.', FIRST.y, LT.y)],
+      rs: [f('自營門市占北美營收 ' + rng(D.map((d) => d.co)) + '，' + coMax.y + ' 年最高。', 'Company-operated stores made up ' + rng(D.map((d) => d.co)) + ' of North America revenue, highest in ' + coMax.y + '.', FIRST.y, LT.y),
+        f('授權門市占 ' + (100 - LT.co).toFixed(1) + '%（' + LT.y + ' 年）。', 'Licensed stores made up ' + (100 - LT.co).toFixed(1) + '% (' + LT.y + ').', LT.y)]
     };
-    const key = qsel === 2 ? (bmode === 1 ? 21 : 25) : qsel;
-    const an = AN[key];
+    const CROSS = {
+      c1: [{ t: '競爭分析：對手同店銷售 →', href: CP }, { t: 'PESTEL：經濟（顧客更在意價格）→', href: P }, { t: 'BMC：收入來源（RS）→', href: BM }],
+      b1: [{ t: 'PESTEL：社會（工會）→', href: P }, { t: 'BMC：成本結構（CS）→', href: BM }, { t: 'BMC：關鍵資源（KR）→', href: BM }],
+      b5: [{ t: 'PESTEL：法律（勞動法）→', href: P }, { t: 'BMC：關鍵活動（KA）→', href: BM }, { t: '新聞時間軸：2025-09 關店重組公告', href: '#' }],
+      c2: [{ t: 'PESTEL：政治（關稅）→', href: P }, { t: 'PESTEL：環境（咖啡價格）→', href: P }, { t: '價值鏈：門市營運 ↑', href: '#' }],
+      cs: [{ t: 'BMC：成本結構（CS）→', href: BM }, { t: 'PESTEL：法律（勞動法）→', href: P }],
+      rs: [{ t: 'BMC：收入來源（RS）→', href: BM }, { t: 'BMC：自營／授權切換 →', href: BM }]
+    };
+    const GEN = { c1: ['營收與年增率', 'Revenue and growth'], b1: ['利潤：近 1 年變化', 'Profit: change over the last year'], b5: ['利潤：近 5 年變化', 'Profit: change over 5 years'], c2: ['毛利率與營業費用率', 'Gross margin and operating expenses'], cs: ['成本結構', 'Cost structure'], rs: ['收入來源', 'Revenue streams'] };
+    const key = qsel === 2 ? (bmode === 1 ? 'b1' : 'b5') : { 1: 'c1', 3: 'c2', 4: 'cs', 5: 'rs' }[qsel];
+    const AX = PF.analysis || {}, fresh = AX.asOf === LT.y && AX[key];
+    const ana = fresh ? AX[key] : null;
+    const offY = ana && ana.official ? (ana.official.src === '10-K' ? '10-K' : +String(ana.official.src).replace('FY', '')) : null;
+    const an = { title: ana ? L(ana.title.zh, ana.title.en) : L(GEN[key][0], GEN[key][1]), facts: FACTS[key],
+      ai: ana ? L(ana.ai.zh, ana.ai.en) : L('AI 分析尚未依 FY' + LT.y + ' 數字更新（更新未完成）；上方事實已是最新數字。', 'The AI analysis has not been updated for FY' + LT.y + ' yet (update incomplete); the facts above already use the latest figures.'),
+      cross: CROSS[key], official: ana && ana.official ? L(ana.official.zh, ana.official.en) : '', offId: offY ? (offY === '10-K' ? '10-K' : SRC[offY]) : null };
     const tabSt = (on) => 'min-height:40px;padding:0 16px;border-radius:20px;font:inherit;font-size:13px;cursor:pointer;' + (on ? 'background:#1E5A43;color:#FFFFFF;border:1px solid #1E5A43;font-weight:700;' : 'background:#FFFFFF;color:#1F2A26;border:1px solid #C9D3CE;');
     const q = { is1: qsel === 1, is2: qsel === 2, is3: qsel === 3, is4: qsel === 4, is5: qsel === 5,
       tabs: QL.map((x) => ({ label: x[1], sel: qsel === x[0] ? 'true' : 'false', style: tabSt(qsel === x[0]), pick: () => this.setState({ q: x[0], tip: null }) })),
@@ -4115,6 +4206,7 @@ PAGES["financials"].Comp = class extends DCLogic {
     const gk = st.term;
     const term = (k) => () => this.setState({ term: k });
     return Object.assign(__sh, {
+      tenk: PF.tenK, hdr: hdr, bc: bc, vc: vc, kpis: kpis, kpiTitle: kpiTitle, qline: qline, ax: ax, c2cap: c2cap,
       s: s, annual: ANN, c1: c1, c2: c2, br: br, cs: cs, rs: rs, fl: fl, years: years, csT: { tip: csT }, rsT: { tip: rsT },
       t_om: term('om'), t_gm: term('gm'), t_opex: term('opex'), t_comp: term('comp'), t_growth: term('growth'), t_bps: term('bps'), t_bridge: term('bridge'), t_rev: term('rev'), t_cs: term('cs'), t_rs: term('rs'),
       q: q, mainStyle: 'flex:1 1 auto;min-width:0;padding:' + (navOpen ? '24px' : '68px') + ' clamp(14px, 3vw, 40px) 48px;box-sizing:border-box;',
@@ -4616,6 +4708,179 @@ PAGES["glossary"].Comp = class extends DCLogic {
   });
   window.addEventListener('hashchange', route);
   route();
+})();
+
+</script>
+<script>
+/* Daily Grind 導覽小幫手 Site Guide — rule-based Q&A, no AI call, no API key */
+(function () {
+  var PG = {
+    overview: ['01 總覽', '01 Overview'], environment: ['02 外部環境', '02 External Environment'], competition: ['03 競爭分析', '03 Competition'],
+    'business-model': ['04 商業模式', '04 Business Model'], financials: ['05 財務表現', '05 Financial Performance'], updates: ['06 最新動態', '06 Latest Updates'],
+    'how-it-works': ['07 運作方式', '07 How It Works'], team: ['08 團隊分工', '08 Team'], glossary: ['09 名詞解釋', '09 Glossary']
+  };
+
+  function P() { return window.DG_PERF; }
+  function YS() { return P().years.slice().sort(function (a, b) { return a.fy - b.fy; }); }
+  function LT() { var y = YS(); return y[y.length - 1]; }
+  function PVY() { var y = YS(); return y[y.length - 2]; }
+  function sg(v) { return (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(+(+v).toFixed(1)); }
+  function pc(v) { return (+v).toFixed(1) + '%'; }
+  function mo(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + 'M'; }
+  function bil(v) { return (v / 1000).toFixed(1); }
+  function SRCU() { return ['A1', LT().src.url]; }
+  var MARGIN = ['利益率', '利潤率', '收益率', '獲利率', '盈利率', '利潤', '獲利', '賺', 'margin', 'profit'];
+  var QTR = ['季', 'quarter', 'q4', 'qtr'];
+  var REV = ['營收', '收入', '營業額', '銷售額', 'revenue', 'sales'];
+  /* each item: q = suggested question [zh,en]; k = keyword groups (all groups must match); a = answer [zh,en]; go = pages; src = citation */
+  var QA = [
+    { id: 'qmargin', q: ['最新一季北美營業利益率是多少？', 'What was the latest quarter\'s North America operating margin?'],
+      k: [MARGIN, QTR], a: function () { var q = P().latestQuarter, b = Math.round((q.om - q.omPrior) * 100), dr = q.drivers.map(function (d) { return [d.zh + '占比從 ' + pc(d.prior) + ' 到 ' + pc(d.now), d.en + ' went from ' + pc(d.prior) + ' to ' + pc(d.now)]; }); return [q.fy + ' 財年第' + '一二三四'[q.q - 1] + '季北美營業利益率是 <b>' + pc(q.om) + '</b>，去年同季是 ' + pc(q.omPrior) + '，' + (b >= 0 ? '增加' : '減少') + ' ' + Math.abs(b) + ' bps（' + (Math.abs(b) / 100).toFixed(1) + ' 個百分點）。主要變化：' + dr.map(function (x) { return x[0]; }).join('；') + '。', 'The North America operating margin in FY' + q.fy + ' Q' + q.q + ' was <b>' + pc(q.om) + '</b>, vs. ' + pc(q.omPrior) + ' a year earlier (' + (b >= 0 ? '+' : '−') + Math.abs(b) + ' bps). Main changes: ' + dr.map(function (x) { return x[1]; }).join('; ') + '.']; }, go: ['financials'], src: 'latest' },
+    { id: 'margin', q: ['北美營業利益率這幾年怎麼變化？', 'How has the North America operating margin changed?'],
+      k: [MARGIN], a: function () { var y = YS().slice(-5); return ['北美營業利益率：' + y.map(function (d) { return 'FY' + d.fy + ' ' + pc(d.om); }).join(' → ') + '。最新一年是 <b>' + pc(LT().om) + '</b>。', 'North America operating margin: ' + y.map(function (d) { return 'FY' + d.fy + ' ' + pc(d.om); }).join(' → ') + '. The latest year is <b>' + pc(LT().om) + '</b>.']; }, go: ['financials'], src: 'latest' },
+    { id: 'qrev', q: ['最新一季北美營收是多少？', 'What was North America revenue in the latest quarter?'],
+      k: [REV, QTR], a: function () { var q = P().latestQuarter; return [q.fy + ' 財年第' + '一二三四'[q.q - 1] + '季北美營收 <b>' + mo(q.rev) + '</b>，比去年同季 ' + sg(q.revGrowth) + '%。', 'North America revenue in FY' + q.fy + ' Q' + q.q + ' was <b>' + mo(q.rev) + '</b>, ' + sg(q.revGrowth) + '% vs. the same quarter last year.']; }, go: ['financials'], src: 'latest' },
+    { id: 'rev', q: ['北美營收有多少？成長多少？', 'How much is North America revenue and how fast is it growing?'],
+      k: [REV], a: function () { var l = LT(), y = YS().slice(-3, -1); return [l.fy + ' 財年北美營收 <b>' + mo(l.rev) + '</b>，年增 ' + sg(l.growth) + '%。前兩年：' + y.map(function (d) { return 'FY' + d.fy + ' ' + sg(d.growth) + '%'; }).join('、') + '。', 'FY' + l.fy + ' North America revenue was <b>' + mo(l.rev) + '</b>, ' + sg(l.growth) + '% year over year. The two years before: ' + y.map(function (d) { return 'FY' + d.fy + ' ' + sg(d.growth) + '%'; }).join(', ') + '.']; }, go: ['financials'], src: 'latest' },
+    { id: 'comp', q: ['同店銷售是成長還是衰退？', 'Are comparable store sales growing?'],
+      k: [['同店', '來客', '客單', 'comparable', 'comp sales', 'same-store', 'same store', 'transaction', 'traffic', 'ticket']],
+      a: function () { var l = LT(), p = PVY(), q = P().latestQuarter; return [l.fy + ' 財年北美同店銷售 <b>' + sg(l.comp) + '%</b>（來客數 ' + sg(l.tx) + '%、客單價 ' + sg(l.tk) + '%），前一年是 ' + sg(p.comp) + '%。最新一季（FY' + q.fy + ' Q' + q.q + '）為 ' + sg(q.comp) + '%（來客數 ' + sg(q.tx) + '%、客單價 ' + sg(q.tk) + '%）。', 'FY' + l.fy + ' North America comparable store sales were <b>' + sg(l.comp) + '%</b> (transactions ' + sg(l.tx) + '%, ticket ' + sg(l.tk) + '%), vs. ' + sg(p.comp) + '% the year before. In the latest quarter (FY' + q.fy + ' Q' + q.q + ') they were ' + sg(q.comp) + '% (transactions ' + sg(q.tx) + '%, ticket ' + sg(q.tk) + '%).']; }, go: ['financials'], src: 'latest' },
+    { id: 'stores', q: ['北美有幾家門市？', 'How many stores are there in North America?'],
+      k: [['門市數', '幾家', '多少家', '店數', '家門市', 'store count', 'how many stores', 'number of stores']],
+      a: function () { var l = LT(), d = l.storesCo - PVY().storesCo; return [l.fy + ' 財年底北美有自營門市 <b>' + l.storesCo.toLocaleString('en-US') + ' 家</b>（比前一年' + (d >= 0 ? '多 ' : '少 ') + Math.abs(d) + ' 家）、授權門市 ' + l.storesLi.toLocaleString('en-US') + ' 家。', 'At the end of FY' + l.fy + ' North America had <b>' + l.storesCo.toLocaleString('en-US') + '</b> company-operated stores (' + (d >= 0 ? d + ' more' : Math.abs(d) + ' fewer') + ' than a year earlier) and ' + l.storesLi.toLocaleString('en-US') + ' licensed stores.']; }, go: ['financials', 'business-model'], src: 'latest' },
+    { id: 'cost', q: ['獲利為什麼下降？最大的成本是什麼？', 'Why did profit fall? What is the biggest cost?'],
+      k: [['成本', '費用', '為什麼', '原因', '下降', '變差', 'cost', 'expense', 'why']],
+      a: function () { var l = LT(), y = YS(), b = y[Math.max(0, y.length - 3)]; return ['最大的成本是<b>門市營運費用</b>（主要是人力與門市支出），占北美營收從 FY' + b.fy + ' 的 ' + pc(b.so) + ' 到 FY' + l.fy + ' 的 ' + pc(l.so) + '；同期營業利益率從 ' + pc(b.om) + ' 到 ' + pc(l.om) + '。原因分析請看財務表現頁的利益率變動拆解。', 'The biggest cost is <b>store operating expenses</b> (mainly labor and store costs), which went from ' + pc(b.so) + ' of North America revenue in FY' + b.fy + ' to ' + pc(l.so) + ' in FY' + l.fy + '; over the same period the operating margin went from ' + pc(b.om) + ' to ' + pc(l.om) + '. See the margin bridge on Financial Performance for the breakdown.']; }, go: ['financials', 'overview'], src: 'latest' },
+    { id: 'core', q: ['北美星巴克現在經營得好嗎？', 'How is Starbucks North America doing right now?'],
+      k: [['經營', '狀況', '現在', '好嗎', '表現', '整體', '總結', 'doing', 'overall', 'performance', 'summary', 'how is']],
+      a: function () { var l = LT(), p = PVY(), y = YS(), b = y[Math.max(0, y.length - 3)]; return ['總覽頁的回答（推論）是：<b>顧客回來了，獲利還在恢復中</b>。數字上，FY' + l.fy + ' 同店銷售 ' + sg(l.comp) + '%（前一年 ' + sg(p.comp) + '%）、來客數 ' + sg(l.tx) + '%；營業利益率 ' + pc(l.om) + '（FY' + b.fy + ' 為 ' + pc(b.om) + '）。', 'The Overview\'s answer (inference) is: <b>customers are back, profits are still recovering</b>. In numbers: FY' + l.fy + ' comparable store sales ' + sg(l.comp) + '% (prior year ' + sg(p.comp) + '%), transactions ' + sg(l.tx) + '%; operating margin ' + pc(l.om) + ' (' + pc(b.om) + ' in FY' + b.fy + ').']; }, go: ['overview', 'financials'], src: 'latest' },
+    { id: 'trend', q: ['最近的新聞趨勢是什麼？', 'What are the recent news trends?'],
+      k: [['趨勢', '話題', '討論', '最近', 'trend', 'topic']],
+      a: ['到「06 最新動態」的<b>三、每季趨勢</b>，選一個季度，就能看到那一季新聞集中在哪些類別（財報、門市、員工與工會…），以及跟上一季比增加或減少。目前保存的新聞還不多，趨勢僅供參考。', 'Go to <b>3. Quarterly trend</b> on "06 Latest Updates" and pick a quarter to see which categories the news focused on (earnings, stores, employees & unions…) and how that changed from the previous quarter. Only a small number of news items are saved so far, so treat the trend as indicative.'], go: ['updates'] },
+    { id: 'week', q: ['這週有什麼重要新聞？', 'What is the key news this week?'],
+      k: [['本週', '這週', '重點', '新聞', '消息', 'this week', 'news', 'headline']],
+      a: ['「06 最新動態」最上面是<b>本週重點情報</b>（每週最多 5 則）。點一則，下方會用箭頭格顯示它怎麼影響外部環境 → 商業模式 → 財務表現。總覽頁的「三、本週重點」也有摘要。', '<b>Key news of the week</b> (up to 5) is at the top of "06 Latest Updates". Click one to see, in arrow blocks, how it affects the external environment → business model → financial performance. The Overview\'s "3. This week\'s highlights" also has a summary.'], go: ['updates', 'overview'] },
+    { id: 'search', q: ['怎麼搜尋新聞？', 'How do I search the news?'],
+      k: [['搜尋', '查', '找新聞', '關鍵字', 'search', 'find', 'keyword']],
+      a: ['在「06 最新動態」的<b>二、新聞搜尋</b>輸入關鍵字（中英文都可以，例如「財報」和「financial report」結果一樣），可再選日期、類別、來源等級。查不到時，下方有 Google 新聞連結。', 'Type a keyword in <b>2. News search</b> on "06 Latest Updates" (Chinese or English — "財報" and "financial report" give the same results), then optionally pick dates, categories and source tiers. If nothing is found, Google News links appear below.'], go: ['updates'] },
+    { id: 'rivals', q: ['星巴克的競爭對手有哪些？', 'Who are Starbucks\' competitors?'],
+      k: [['競爭', '對手', 'dunkin', 'tim hortons', 'dutch', 'mccaf', '麥當勞', '瑞幸', 'luckin', 'competitor', 'rival']],
+      a: ['主要比較四家：<b>Dunkin\'、Tim Hortons、Dutch Bros、McCafé</b>。瑞幸（Luckin）已進入紐約，目前列在觀察名單。「03 競爭分析」有比較表和市場定位圖：星巴克是唯一「高價 × 高空間體驗」的品牌。', 'We compare four brands: <b>Dunkin\', Tim Hortons, Dutch Bros and McCafé</b>. Luckin has entered New York and is on the watch list. "03 Competition" has a comparison table and a positioning map: Starbucks is the only "high price × high space experience" brand.'], go: ['competition'] },
+    { id: 'price', q: ['星巴克的價格比對手貴多少？', 'How much more expensive is Starbucks?'],
+      k: [['價格', '多少錢', '貴', '便宜', '拿鐵', 'price', 'latte', 'expensive', 'cheap']],
+      a: ['以中杯熱拿鐵（美國全國估計價）比較：Starbucks 約 <b>$5.47</b> 最高，Dutch Bros $5.20，McCafé $4.39，Tim Hortons 約 $4.2–4.6，Dunkin\' $4.29 最低。價格是第三方估計（C 級），只適合比較高低。', 'Medium hot latte (U.S. national estimate): Starbucks about <b>$5.47</b> (highest), Dutch Bros $5.20, McCafé $4.39, Tim Hortons about $4.2–4.6, Dunkin\' $4.29 (lowest). Prices are third-party estimates (tier C), useful only for relative comparison.'], go: ['competition'] },
+    { id: 'pestel', q: ['外部環境（PESTEL）要看什麼？', 'What does the external environment (PESTEL) page show?'],
+      k: [['pestel', '外部', '環境', '政治', '經濟', '社會', '科技', '法律', '關稅', '通膨', 'external', 'environment', 'tariff', 'inflation']],
+      a: ['「02 外部環境」用 PESTEL 六個面向（政治、經濟、社會、科技、環境、法律）看外部壓力。點一個色塊，會看到一句洞察、它影響商業模式哪一格，以及資料佐證。目前重點：關稅、氣候與勞動法規推高成本，通膨讓顧客更在意價格。', '"02 External Environment" looks at outside pressure through the six PESTEL factors. Click a tile to see a one-line insight, which business-model block it affects, and the evidence. Current focus: tariffs, climate and labor rules push up costs; inflation makes customers more price-sensitive.'], go: ['environment'] },
+    { id: 'bmc', q: ['商業模式畫布（BMC）怎麼看？', 'How do I read the Business Model Canvas?'],
+      k: [['bmc', '商業模式', '畫布', '價值主張', '目標客群', 'canvas', 'business model', 'value proposition']],
+      a: ['建議先看<b>價值主張（VP）</b>和<b>目標客群（TA）</b>，再看其他七格。點任一格，下方會展開說明。上方可以切換「自營門市／授權門市」，授權只有四格不同。', 'Start with the <b>Value Proposition (VP)</b> and <b>Target Audience (TA)</b>, then the other seven blocks. Click any block to expand its details below. The switch at the top toggles company-operated / licensed stores; only four blocks differ for licensed.'], go: ['business-model'] },
+    { id: 'license', q: ['自營門市和授權門市差在哪？', 'What is the difference between company-operated and licensed stores?'],
+      k: [['自營', '授權', '加盟', 'licensed', 'company-operated', 'franchise']],
+      a: function () { var c = Math.round(LT().coShare); return ['<b>自營</b>是星巴克自己開店、自己賺營收也自己付成本；<b>授權</b>是由其他公司（例如機場、超市）經營，星巴克收授權收入。北美營收約 ' + c + '% 來自自營門市，所以本站以自營為主。', '<b>Company-operated</b> stores are run by Starbucks, which keeps the revenue and pays the costs; <b>licensed</b> stores are run by other companies (e.g., airports, supermarkets), and Starbucks earns licensing revenue. About ' + c + '% of North America revenue comes from company-operated stores, so the site focuses on them.']; }, go: ['business-model'], src: 'latest' },
+    { id: 'light', q: ['BMC 上的紅黃綠燈是什麼意思？', 'What do the red, yellow and green lights mean?'],
+      k: [['燈', '紅燈', '黃燈', '綠燈', 'light', 'red', 'yellow', 'green']],
+      a: ['燈號表示「這一格最近因為新消息而更新」：● 紅＝重大、● 黃＝特定、● 綠＝一般；沒有燈＝近期沒有變化。<b>燈號不代表好壞</b>。紅燈至少要有 1 個 A 級來源或 2 個獨立來源，否則自動降為黃燈。', 'A light means "this block was recently updated because of new news": ● red = major, ● yellow = specific, ● green = routine; no light = no recent change. <b>Lights do not mean good or bad.</b> A red light needs at least one tier A source or two independent sources, otherwise it becomes yellow.'], go: ['business-model', 'how-it-works'] },
+    { id: 'tier', q: ['[A1]、[C3] 這些引用是什麼意思？', 'What do citations like [A1] and [C3] mean?'],
+      k: [['a1', 'c3', '引用', '來源', '等級', '可信', 'citation', 'source', 'tier', 'reliable']],
+      a: ['字母是來源等級，數字是該頁的編號，點一下就會打開原文。<b>A</b>＝星巴克與政府官方資料、<b>B</b>＝主流媒體、研究報告與對手官網、<b>C</b>＝社群與其他網站（僅供參考）。', 'The letter is the source tier and the number is its order on that page; click it to open the original. <b>A</b> = Starbucks and government official sources, <b>B</b> = mainstream media, research reports and competitor websites, <b>C</b> = social media and other sites (reference only).'], go: ['how-it-works'] },
+    { id: 'infer', q: ['「事實」和「推論」有什麼不同？', 'What is the difference between "Fact" and "Inference"?'],
+      k: [['事實', '推論', '判斷', 'fact', 'inference']],
+      a: ['<b>事實</b>是來源直接寫出的內容（附引用）；<b>推論</b>是根據事實做出的判斷，例如「為什麼會這樣」。推論可能不對，所以都會清楚標示，讓你自己點引用回去判斷。', 'A <b>fact</b> is stated directly by a source (with a citation); an <b>inference</b> is a judgment based on facts, such as "why this happened". Inferences may be wrong, so they are always labeled and you can follow the citations to judge for yourself.'], go: ['how-it-works'] },
+    { id: 'how', q: ['網站多久更新？是怎麼運作的？', 'How often is the site updated and how does it work?'],
+      k: [['更新', '多久', '運作', '自動', 'agent', '流程', 'update', 'how does', 'work', 'automatic']],
+      a: ['Agent 每天早上自動執行 6 個步驟：定時啟動 → 抓資料 → 整理資料 → AI 分析 → 程式檢查 → 發布。新聞每天更新、重點情報每週、財報數字每季。「07 運作方式」有最近的執行紀錄。', 'The Agent runs 6 steps automatically every morning: scheduled start → fetch data → organize data → AI analysis → program checks → publish. News updates daily, key news weekly, financial figures quarterly. "07 How It Works" shows the recent run log.'], go: ['how-it-works'] },
+    { id: 'review', q: ['內容有人工審核嗎？可信嗎？', 'Is the content reviewed by people? Can I trust it?'],
+      k: [['審核', '人工', '檢查', '正確', '可信嗎', 'review', 'check', 'trust', 'accurate']],
+      a: ['例行內容由 AI 產生，<b>不逐筆人工審核</b>，改由程式在發布前做 6 項檢查（引用對得到來源、數字與財報一致、分級正確等），沒通過就不發布。程式只檢查格式、引用和數字，不保證推論正確，所以推論都有標示。', 'Routine content is generated by AI and <b>not reviewed item by item by people</b>. Instead, 6 program checks run before publishing (citations resolve, numbers match the reports, tiers are correct, etc.); anything that fails is not published. The checks cover format, citations and numbers, not whether an inference is right, so inferences are labeled.'], go: ['how-it-works'] },
+    { id: 'term', q: ['看不懂名詞（例如 bps、同店銷售）怎麼辦？', 'I don\'t understand a term (e.g., bps, comparable store sales).'],
+      k: [['名詞', '看不懂', '術語', 'bps', '基點', 'term', 'jargon', 'define', 'glossary']],
+      a: ['有虛線底線的名詞可以直接點開小卡；「09 名詞解釋」可以搜尋所有名詞。例如 <b>bps</b>＝基點，1 bps＝0.01 個百分點，所以 +780 bps＝+7.8 個百分點；<b>同店銷售</b>＝開了一段時間的門市，今年賣得比去年多或少。', 'Terms with a dotted underline open a small card when clicked; "09 Glossary" lets you search all terms. For example, <b>bps</b> = basis points, 1 bps = 0.01 percentage point, so +780 bps = +7.8 points; <b>comparable store sales</b> = whether established stores sold more or less than last year.'], go: ['glossary'] },
+    { id: 'team', q: ['這個網站是誰做的？', 'Who made this website?'],
+      k: [['組員', '團隊', '誰做', '作者', '分工', 'team', 'who made', 'member', 'author']],
+      a: ['第 1 組（Group 1）Daily Grind 的 5 位組員，課程是 Business News Analysis（BNA）。「08 團隊分工」有每位組員的資料與分工。', 'The 5 members of Group 1, Daily Grind, for the Business News Analysis (BNA) course. "08 Team" has each member\'s details and tasks.'], go: ['team'] },
+    { id: 'start', q: ['第一次來，應該從哪裡開始看？', 'First time here — where should I start?'],
+      k: [['開始', '第一次', '新手', '從哪', '怎麼看', '順序', 'start', 'first time', 'begin', 'where']],
+      a: ['建議順序：先看「01 總覽」的影片和核心問題 → 02 外部環境 → 03 競爭分析 → 04 商業模式 → 05 財務表現（由外到內）→ 最後看 06 最新動態了解本週變化。', 'Suggested order: start with the video and core question on "01 Overview" → 02 External Environment → 03 Competition → 04 Business Model → 05 Financial Performance (outside in) → then 06 Latest Updates for this week\'s changes.'], go: ['overview', 'environment'] },
+    { id: 'tools', q: ['怎麼切換英文、暗夜模式或朗讀？', 'How do I switch to English, dark mode or read-aloud?'],
+      k: [['英文', '中文', '語言', '暗夜', '深色', '朗讀', '聲音', 'english', 'chinese', 'language', 'dark', 'read aloud', 'speak']],
+      a: ['都在右上角：<b>中｜EN</b> 切換語言、半黑半白圓形切換明亮／暗夜、喇叭圖示朗讀本頁（再按一次停止）。換頁後設定會保留。', 'All in the top-right corner: <b>中｜EN</b> switches language, the half-black/half-white circle switches light/dark, and the speaker reads the page aloud (press again to stop). Settings are kept when you change pages.'], go: [] }
+  ];
+  var SUGGEST = ['core', 'qmargin', 'trend', 'rivals', 'start', 'term'];
+  var S2T = '營营 業业 獲获 門门 競竞 爭争 對对 價价 聞闻 趨趋 勢势 銷销 數数 費费 運运 財财 報报 員员 組组 詞词 釋释 燈灯 號号 級级 來来 時时 間间 審审 會会 麼么 為为 這这 裡里 讀读 樣样 環环 經经 濟济 權权 實实 論论 尋寻 語语 潤润 東东 長长 億亿 萬万 體体 製制 題题 關关 稅税 務务 應应 該该 從从 問问 嗎吗 麥麦 當当 勞劳 幾几 開开 現现 進进 態态 績绩 歲岁 設设 計计 說说 話话 們们 個个 點点 還还 沒没 變变 誰谁 團团 隊队 項项 與与 單单 搜搜 討讨 錢钱 貴贵 宜宜 鐵铁 畫画 劃划 調调 號号 紅红 黃黄 綠绿 審审 檢检 確确 碼码 參参 動动 夠够 頁页 順顺 換换 聲声 張张 戶户 臺台 灣湾 稱称 續续 傳传 線线 標标 準准 營营'.split(' ');
+  var T = {}; S2T.forEach(function (p) { if (p.length === 2 && p[0] !== p[1]) T[p[1]] = p[0]; });
+  function norm(s) { return s.toLowerCase().replace(/[一-鿿]/g, function (c) { return T[c] || c; }); }
+  function score(it, q) {
+    var tot = 0;
+    for (var g = 0; g < it.k.length; g++) {
+      var hit = 0; it.k[g].forEach(function (w) { if (q.indexOf(w) >= 0) hit = Math.max(hit, w.length); });
+      if (!hit) return 0; tot += 10 + hit;
+    }
+    return tot + it.k.length * 5;
+  }
+  function find(q) {
+    q = norm(q); var best = null, bs = 0;
+    QA.forEach(function (it) { var s = score(it, q); if (s > bs) { bs = s; best = it; } });
+    return best;
+  }
+  var root, body, input, opened = false;
+  function en() { return document.documentElement.lang === 'en'; }
+  function L(pair) { return en() ? pair[1] : pair[0]; }
+  function dark() { return !!document.querySelector('#app .dk'); }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function chips(ids) {
+    return '<div class="dgq-chips">' + ids.map(function (id) { var it = QA.filter(function (x) { return x.id === id; })[0]; return '<button type="button" class="dgq-chip" data-q="' + id + '">' + esc(L(it.q)) + '</button>'; }).join('') + '</div>';
+  }
+  function add(html, who) { var d = document.createElement('div'); d.className = 'dgq-msg dgq-' + who; d.innerHTML = html; body.appendChild(d); body.scrollTop = body.scrollHeight; }
+  function answer(it) {
+    var a = typeof it.a === 'function' ? it.a() : it.a, sr = it.src === 'latest' ? SRCU() : it.src;
+    var h = '<div>' + L(a) + (sr ? ' <a class="dgq-ref" href="' + sr[1] + '" target="_blank" rel="noopener">[' + sr[0] + ']</a>' : '') + '</div>';
+    if (it.go.length) h += '<div class="dgq-go">' + it.go.map(function (p) { return '<a href="#' + p + '">' + (en() ? 'Go to → ' : '去看 → ') + L(PG[p]) + '</a>'; }).join('') + '</div>';
+    add(h, 'bot');
+  }
+  function ask(text, it) {
+    add(esc(text), 'me');
+    it = it || find(text);
+    if (it) answer(it);
+    else add((en() ? 'Sorry, I can only answer questions about this site\'s content. Try one of these, or use <a href="#updates">News search</a> / <a href="#glossary">Glossary</a>:' : '抱歉，我只能回答本站內容相關的問題。可以試試下面的問題，或到<a href="#updates">新聞搜尋</a>、<a href="#glossary">名詞解釋</a>找找看：') + chips(['start', 'core', 'term']), 'bot');
+  }
+  function greet() {
+    body.innerHTML = '';
+    add((en() ? 'Hi! I can help you find your way around Daily Grind. Pick a question or type your own:' : '嗨！我是導覽小幫手，可以告訴你數字、帶你找到對的頁面。點一個問題，或自己輸入：') + chips(SUGGEST), 'bot');
+  }
+  function labels() {
+    root.querySelector('.dgq-title').textContent = en() ? 'Site Guide' : '導覽小幫手';
+    root.querySelector('.dgq-note').textContent = en() ? 'Answers come from this site\'s saved data, not live AI.' : '答案來自本站已整理的資料，不是即時 AI。';
+    input.placeholder = en() ? 'e.g. latest quarter operating margin' : '例如：最新一季營業利益率';
+    root.querySelector('.dgq-send').textContent = en() ? 'Ask' : '送出';
+    root.querySelector('.dgq-fab').setAttribute('aria-label', en() ? 'Open site guide' : '開啟導覽小幫手');
+    root.querySelector('.dgq-x').setAttribute('aria-label', en() ? 'Close' : '關閉');
+    root.classList.toggle('dgq-dk', dark());
+  }
+  var lastLang = null;
+  function sync() { if (!root) return; labels(); var l = en(); if (l !== lastLang) { lastLang = l; greet(); } }
+  function build() {
+    root = document.createElement('div'); root.id = 'dgq';
+    root.innerHTML = '<button type="button" class="dgq-fab"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9.5 9.2a2.5 2.5 0 1 1 3.3 2.4c-.5.2-.8.6-.8 1.1v.3"/><circle cx="12" cy="15" r=".6" fill="#FFFFFF"/></svg></button>' +
+      '<section class="dgq-panel" role="dialog" aria-modal="false"><header><strong class="dgq-title"></strong><button type="button" class="dgq-x">✕</button></header><div class="dgq-body" aria-live="polite"></div>' +
+      '<form class="dgq-form"><input type="text" class="dgq-in" autocomplete="off"><button type="submit" class="dgq-send"></button></form><div class="dgq-note"></div></section>';
+    document.body.appendChild(root);
+    body = root.querySelector('.dgq-body'); input = root.querySelector('.dgq-in');
+    root.querySelector('.dgq-fab').addEventListener('click', function () { opened = !opened; root.classList.toggle('dgq-open', opened); sync(); if (opened && window.innerWidth > 700) input.focus(); });
+    root.querySelector('.dgq-x').addEventListener('click', function () { opened = false; root.classList.remove('dgq-open'); });
+    var composing = false;
+    input.addEventListener('compositionstart', function () { composing = true; });
+    input.addEventListener('compositionend', function () { composing = false; });
+    root.querySelector('.dgq-form').addEventListener('submit', function (e) { e.preventDefault(); if (composing) return; var v = input.value.trim(); if (!v) return; input.value = ''; ask(v); });
+    body.addEventListener('click', function (e) {
+      var c = e.target.closest('.dgq-chip'); if (c) { var it = QA.filter(function (x) { return x.id === c.getAttribute('data-q'); })[0]; ask(L(it.q), it); return; }
+      var a = e.target.closest('a[href^="#"]'); if (a && window.innerWidth <= 700) { opened = false; root.classList.remove('dgq-open'); }
+    });
+    new MutationObserver(sync).observe(document.getElementById('app'), { childList: true });
+    sync();
+  }
+  window.DGGuide = { find: function (q) { var it = find(q); return it ? it.id : null; } };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
 })();
 
 </script>
