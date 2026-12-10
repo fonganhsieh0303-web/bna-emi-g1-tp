@@ -10,7 +10,7 @@
 .fitwrap{container-type:inline-size;overflow:hidden}
 @container (max-width:720px){.fitwrap table{font-size:12px !important}.fitwrap th,.fitwrap td{padding:8px 5px !important}.tmx thead th{word-break:keep-all}}
 .bmcwrap{container-type:inline-size}
-@container (max-width:760px){.bmchd{display:none !important}.bmcg{grid-template-columns:1fr 1fr !important}.bmcg>button{grid-column:auto !important;grid-row:auto !important;min-height:0 !important}.bmcg>button:nth-last-child(-n+2){grid-column:1 / -1 !important}}
+@container (max-width:760px){.bmchd{display:none !important}.bmcg{grid-template-columns:1fr 1fr !important}.bmcg>button{grid-column:auto !important;grid-row:auto !important;min-height:0 !important}.bmcg>button:nth-last-child(-n+2){grid-column:1 / -1 !important}.bmcg>button:nth-child(7){grid-column:1 / -1 !important}}
 @media (pointer:coarse){a.ref{display:inline-block;padding:10px 6px;margin:-10px -4px}}
 #dgq{position:fixed;right:18px;bottom:18px;z-index:60;font-family:'Noto Sans TC',system-ui,sans-serif}
 #dgq .dgq-fab{width:56px;height:56px;border-radius:50%;border:none;background:#1E5A43;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer;display:flex;align-items:center;justify-content:center}
@@ -41,6 +41,8 @@
 #dgq.dgq-dk .dgq-go a{color:#BFE0CE;border-color:#7FB39A}
 #dgq.dgq-dk a{color:#BFE0CE}#dgq.dgq-dk .dgq-ref,#dgq.dgq-dk .dgq-note{color:#9FB2A9}
 #dgq.dgq-dk .dgq-form{border-color:#34443D}#dgq.dgq-dk .dgq-in{background:#141C19;color:#E6EFEA;border-color:#34443D}
+@container (max-width:520px){.bmcg{grid-template-columns:1fr !important}.bmcg>button{grid-column:1 / -1 !important}}
+@media (max-width:700px){.bmchd{display:none !important}.bmcg{grid-template-columns:1fr !important}.bmcg>button{grid-column:1 / -1 !important;grid-row:auto !important;min-height:0 !important}main{padding-bottom:72px}}
 @media (max-width:700px){#dgq{right:12px;bottom:12px}#dgq .dgq-panel{position:fixed;left:8px;right:8px;bottom:8px;width:auto;max-width:none;height:72vh}}
 @media print{#dgq{display:none}}</style>
 <style id="page-style"></style>
@@ -3308,7 +3310,11 @@ window.DG_EN = {
 "這是第一季資料，沒有上一季可比較；由 Agent 依保存的新聞自動計算。": "This is the first quarter of data, so there is no previous quarter to compare; calculated automatically by the Agent from saved news.",
 "價格：依中杯熱拿鐵排序，以 $5 為左右分界。空間體驗：每符合一項加 1 分，以 2 分為上下分界，並以「典型門市」為準：① 有內用座位 ② 座位區占門市主要空間 ③ 提供免費 Wi-Fi 或插座 ④ 品牌主打可以久坐或社交。分數由 Agent 依官網或年報逐項查證。": "Price: ranked by medium hot latte, split left/right at $5. Space experience: 1 point per item met, split top/bottom at 2 points, based on a typical store: ① dine-in seating ② seating is the main area ③ free Wi-Fi or outlets ④ the brand promotes staying or socializing. The Agent verifies each score item against official sites or annual reports.",
 "每週最多 5 則，依「與北美門市的關聯、對營運的影響、證據充分程度」選出。點選一則，下方顯示它影響到的分析頁面。": "Up to 5 a week, chosen by relevance to North American stores, effect on operations, and strength of evidence. Click one to see which analysis pages it affects.",
-"）相比的則數變化，由 Agent 依保存的新聞自動計算。": ") in item count, calculated automatically by the Agent from saved news."
+"）相比的則數變化，由 Agent 依保存的新聞自動計算。": ") in item count, calculated automatically by the Agent from saved news.",
+"Starbucks Rewards 是星巴克的會員集點計畫：會員消費可累積「星星」，用來兌換飲料或餐點。": "Starbucks Rewards is Starbucks' loyalty program: members earn \"Stars\" on purchases and redeem them for drinks or food.",
+"Starbucks Rewards 會員": "Starbucks Rewards members",
+"星巴克的會員集點計畫。會員用 App 點餐或付款時累積「星星」，可以兌換飲料或餐點，App 也會依消費紀錄推送個人化優惠。星巴克用它留住常客，是商業模式畫布「顧客關係（CR）」的核心。": "Starbucks' loyalty program. Members earn \"Stars\" when they order or pay in the app and can redeem them for drinks or food; the app also sends personalized offers based on purchase history. Starbucks uses it to keep regular customers, and it is the core of Customer Relationships (CR) on the Business Model Canvas.",
+"2026 財年第二季起，美國與加拿大的 Rewards 改為三個等級：Green、Gold、Reserve，消費越多等級越高。": "From FY2026 Q2, Rewards in the U.S. and Canada has three tiers — Green, Gold and Reserve; the more members spend, the higher their tier."
 };
 /* EN mode: translate remaining Chinese text using the site dictionary */
 (function () {
@@ -3520,25 +3526,8 @@ PAGES["overview"].Comp = class extends DCLogic {
     const shItems = __NV.map((x) => x.length === 2 ? { head: true, link: false, label: __en ? x[1] : x[0] } : { head: false, link: true, href: x[0] === __ME ? '#' : x[3], cur: x[0] === __ME ? 'page' : 'false', label: x[0] + '　' + (__en ? x[2] : x[1]),
       style: 'text-decoration:none;border-radius:8px;font-size:14px;padding:9px 12px;' + (x[0] === __ME ? 'color:#1E5A43;background:#DCEBE2;font-weight:700;' : 'color:#2F3D37;') });
     const __speak = () => {
-      try {
-        const sy = typeof window !== 'undefined' ? window.speechSynthesis : null;
-        if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { this.setState({ shRdErr: true }); return; }
-        if (__rd) { sy.cancel(); this.setState({ shRd: false }); return; }
-        const m = document.querySelector('main'); const txt = (m ? m.innerText : document.body.innerText).replace(/\s+/g, ' ').trim();
-        const parts = txt.match(/[^。！？.!?]{1,180}[。！？.!?]?/g) || [];
-        const vs = sy.getVoices() || [];
-        const pref = __en ? vs.find((v) => /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name)) : vs.find((v) => /yating/i.test(v.name));
-        const any = vs.find((v) => (v.lang || '').toLowerCase().indexOf(__en ? 'en' : 'zh') === 0);
-        sy.cancel();
-        parts.slice(0, 60).forEach((t, k, arr) => {
-          const u = new SpeechSynthesisUtterance(t); u.lang = __en ? 'en-GB' : 'zh-TW';
-          if (pref || any) u.voice = pref || any;
-          if (k === arr.length - 1) u.onend = () => this.setState({ shRd: false });
-          sy.speak(u);
-        });
-        sy.resume();
-        this.setState({ shRd: true, shRdErr: false });
-      } catch (e) { this.setState({ shRdErr: true }); }
+      if (typeof window !== 'undefined' && window.DGSpeak) window.DGSpeak(__en, !!__rd, (on, err) => this.setState({ shRd: on, shRdErr: !!err }));
+      else this.setState({ shRdErr: true });
     };
     const __sh = { shExp: __open ? 'true' : 'false', shToggle: () => this.setState({ shNav: !__open }), shItems: shItems,
       shNavStyle: __open ? 'flex:0 0 220px;background:#ECEEEC;border-right:1px solid #D6DDD9;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;position:sticky;top:60px;align-self:flex-start;height:calc(100vh - 60px);overflow-y:auto;z-index:20;' : 'display:none;',
@@ -3637,25 +3626,8 @@ PAGES["environment"].Comp = class extends DCLogic {
     const shItems = __NV.map((x) => x.length === 2 ? { head: true, link: false, label: __en ? x[1] : x[0] } : { head: false, link: true, href: x[0] === __ME ? '#' : x[3], cur: x[0] === __ME ? 'page' : 'false', label: x[0] + '　' + (__en ? x[2] : x[1]),
       style: 'text-decoration:none;border-radius:8px;font-size:14px;padding:9px 12px;' + (x[0] === __ME ? 'color:#1E5A43;background:#DCEBE2;font-weight:700;' : 'color:#2F3D37;') });
     const __speak = () => {
-      try {
-        const sy = typeof window !== 'undefined' ? window.speechSynthesis : null;
-        if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { this.setState({ shRdErr: true }); return; }
-        if (__rd) { sy.cancel(); this.setState({ shRd: false }); return; }
-        const m = document.querySelector('main'); const txt = (m ? m.innerText : document.body.innerText).replace(/\s+/g, ' ').trim();
-        const parts = txt.match(/[^。！？.!?]{1,180}[。！？.!?]?/g) || [];
-        const vs = sy.getVoices() || [];
-        const pref = __en ? vs.find((v) => /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name)) : vs.find((v) => /yating/i.test(v.name));
-        const any = vs.find((v) => (v.lang || '').toLowerCase().indexOf(__en ? 'en' : 'zh') === 0);
-        sy.cancel();
-        parts.slice(0, 60).forEach((t, k, arr) => {
-          const u = new SpeechSynthesisUtterance(t); u.lang = __en ? 'en-GB' : 'zh-TW';
-          if (pref || any) u.voice = pref || any;
-          if (k === arr.length - 1) u.onend = () => this.setState({ shRd: false });
-          sy.speak(u);
-        });
-        sy.resume();
-        this.setState({ shRd: true, shRdErr: false });
-      } catch (e) { this.setState({ shRdErr: true }); }
+      if (typeof window !== 'undefined' && window.DGSpeak) window.DGSpeak(__en, !!__rd, (on, err) => this.setState({ shRd: on, shRdErr: !!err }));
+      else this.setState({ shRdErr: true });
     };
     const __sh = { shExp: __open ? 'true' : 'false', shToggle: () => this.setState({ shNav: !__open }), shItems: shItems,
       shNavStyle: __open ? 'flex:0 0 220px;background:#ECEEEC;border-right:1px solid #D6DDD9;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;position:sticky;top:60px;align-self:flex-start;height:calc(100vh - 60px);overflow-y:auto;z-index:20;' : 'display:none;',
@@ -3757,25 +3729,8 @@ PAGES["competition"].Comp = class extends DCLogic {
     const shItems = __NV.map((x) => x.length === 2 ? { head: true, link: false, label: __en ? x[1] : x[0] } : { head: false, link: true, href: x[0] === __ME ? '#' : x[3], cur: x[0] === __ME ? 'page' : 'false', label: x[0] + '　' + (__en ? x[2] : x[1]),
       style: 'text-decoration:none;border-radius:8px;font-size:14px;padding:9px 12px;' + (x[0] === __ME ? 'color:#1E5A43;background:#DCEBE2;font-weight:700;' : 'color:#2F3D37;') });
     const __speak = () => {
-      try {
-        const sy = typeof window !== 'undefined' ? window.speechSynthesis : null;
-        if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { this.setState({ shRdErr: true }); return; }
-        if (__rd) { sy.cancel(); this.setState({ shRd: false }); return; }
-        const m = document.querySelector('main'); const txt = (m ? m.innerText : document.body.innerText).replace(/\s+/g, ' ').trim();
-        const parts = txt.match(/[^。！？.!?]{1,180}[。！？.!?]?/g) || [];
-        const vs = sy.getVoices() || [];
-        const pref = __en ? vs.find((v) => /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name)) : vs.find((v) => /yating/i.test(v.name));
-        const any = vs.find((v) => (v.lang || '').toLowerCase().indexOf(__en ? 'en' : 'zh') === 0);
-        sy.cancel();
-        parts.slice(0, 60).forEach((t, k, arr) => {
-          const u = new SpeechSynthesisUtterance(t); u.lang = __en ? 'en-GB' : 'zh-TW';
-          if (pref || any) u.voice = pref || any;
-          if (k === arr.length - 1) u.onend = () => this.setState({ shRd: false });
-          sy.speak(u);
-        });
-        sy.resume();
-        this.setState({ shRd: true, shRdErr: false });
-      } catch (e) { this.setState({ shRdErr: true }); }
+      if (typeof window !== 'undefined' && window.DGSpeak) window.DGSpeak(__en, !!__rd, (on, err) => this.setState({ shRd: on, shRdErr: !!err }));
+      else this.setState({ shRdErr: true });
     };
     const __sh = { shExp: __open ? 'true' : 'false', shToggle: () => this.setState({ shNav: !__open }), shItems: shItems,
       shNavStyle: __open ? 'flex:0 0 220px;background:#ECEEEC;border-right:1px solid #D6DDD9;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;position:sticky;top:60px;align-self:flex-start;height:calc(100vh - 60px);overflow-y:auto;z-index:20;' : 'display:none;',
@@ -3833,25 +3788,8 @@ PAGES["business-model"].Comp = class extends DCLogic {
     const shItems = __NV.map((x) => x.length === 2 ? { head: true, link: false, label: __en ? x[1] : x[0] } : { head: false, link: true, href: x[0] === __ME ? '#' : x[3], cur: x[0] === __ME ? 'page' : 'false', label: x[0] + '　' + (__en ? x[2] : x[1]),
       style: 'text-decoration:none;border-radius:8px;font-size:14px;padding:9px 12px;' + (x[0] === __ME ? 'color:#1E5A43;background:#DCEBE2;font-weight:700;' : 'color:#2F3D37;') });
     const __speak = () => {
-      try {
-        const sy = typeof window !== 'undefined' ? window.speechSynthesis : null;
-        if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { this.setState({ shRdErr: true }); return; }
-        if (__rd) { sy.cancel(); this.setState({ shRd: false }); return; }
-        const m = document.querySelector('main'); const txt = (m ? m.innerText : document.body.innerText).replace(/\s+/g, ' ').trim();
-        const parts = txt.match(/[^。！？.!?]{1,180}[。！？.!?]?/g) || [];
-        const vs = sy.getVoices() || [];
-        const pref = __en ? vs.find((v) => /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name)) : vs.find((v) => /yating/i.test(v.name));
-        const any = vs.find((v) => (v.lang || '').toLowerCase().indexOf(__en ? 'en' : 'zh') === 0);
-        sy.cancel();
-        parts.slice(0, 60).forEach((t, k, arr) => {
-          const u = new SpeechSynthesisUtterance(t); u.lang = __en ? 'en-GB' : 'zh-TW';
-          if (pref || any) u.voice = pref || any;
-          if (k === arr.length - 1) u.onend = () => this.setState({ shRd: false });
-          sy.speak(u);
-        });
-        sy.resume();
-        this.setState({ shRd: true, shRdErr: false });
-      } catch (e) { this.setState({ shRdErr: true }); }
+      if (typeof window !== 'undefined' && window.DGSpeak) window.DGSpeak(__en, !!__rd, (on, err) => this.setState({ shRd: on, shRdErr: !!err }));
+      else this.setState({ shRdErr: true });
     };
     const __sh = { shExp: __open ? 'true' : 'false', shToggle: () => this.setState({ shNav: !__open }), shItems: shItems,
       shNavStyle: __open ? 'flex:0 0 220px;background:#ECEEEC;border-right:1px solid #D6DDD9;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;position:sticky;top:60px;align-self:flex-start;height:calc(100vh - 60px);overflow-y:auto;z-index:20;' : 'display:none;',
@@ -3892,7 +3830,7 @@ PAGES["business-model"].Comp = class extends DCLogic {
       VP: { s: '第三空間、客製化飲品與便利服務', l: 'g', ins: '星巴克賣的是「星巴克體驗」：舒適的第三空間、客製化飲品，加上 App 帶來的便利。', pts: [], pe: ['社會（健康偏好）'],
         nw: [['2026-07-29', 'g', '第三季財報重申第三空間與顧客服務是策略核心。', 'A3']] },
       CR: { s: '分級 Rewards 會員與 App 個人化', l: 'y', ins: '星巴克用分級會員和 App 個人化綁住常客，讓顧客更常回來。',
-        pts: [['f', 'Rewards 於 FY2026 第二季改為分級制（Green、Gold、Reserve），包括美國與加拿大。', 'A1'], ['f', '透過 App 個人化與儲值，提高來店頻率。', 'A1'], ['i', '分級制讓常客有更多理由集中在星巴克消費。', 'A1']], pe: ['科技（數位平台）'],
+        pts: [['f', 'Starbucks Rewards 是星巴克的會員集點計畫：會員消費可累積「星星」，用來兌換飲料或餐點。', 'A1'], ['f', 'Rewards 於 FY2026 第二季改為分級制（Green、Gold、Reserve），包括美國與加拿大。', 'A1'], ['f', '透過 App 個人化與儲值，提高來店頻率。', 'A1'], ['i', '分級制讓常客有更多理由集中在星巴克消費。', 'A1']], pe: ['科技（數位平台）'],
         nw: [['FY2026 Q2', 'y', 'Rewards 改為三級會員制。', 'A1']] },
       CH: { s: '自營門市為主，加上 App 預點、得來速、外送', l: '', ins: '門市仍是主通路，App 與得來速負責「快」。',
         pts: [['f', '透過 App 行動點餐與支付和顧客互動。', 'A1'], ['f', '計畫運用 AI 強化數位與得來速通路。', 'A1'], ['i', '行動訂單太多時，可能擠壓門市內用的體驗。', 'A1']], pe: ['科技（AI）'], nw: [] },
@@ -3966,25 +3904,8 @@ PAGES["financials"].Comp = class extends DCLogic {
     const shItems = __NV.map((x) => x.length === 2 ? { head: true, link: false, label: __en ? x[1] : x[0] } : { head: false, link: true, href: x[0] === __ME ? '#' : x[3], cur: x[0] === __ME ? 'page' : 'false', label: x[0] + '　' + (__en ? x[2] : x[1]),
       style: 'text-decoration:none;border-radius:8px;font-size:14px;padding:9px 12px;' + (x[0] === __ME ? 'color:#1E5A43;background:#DCEBE2;font-weight:700;' : 'color:#2F3D37;') });
     const __speak = () => {
-      try {
-        const sy = typeof window !== 'undefined' ? window.speechSynthesis : null;
-        if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { this.setState({ shRdErr: true }); return; }
-        if (__rd) { sy.cancel(); this.setState({ shRd: false }); return; }
-        const m = document.querySelector('main'); const txt = (m ? m.innerText : document.body.innerText).replace(/\s+/g, ' ').trim();
-        const parts = txt.match(/[^。！？.!?]{1,180}[。！？.!?]?/g) || [];
-        const vs = sy.getVoices() || [];
-        const pref = __en ? vs.find((v) => /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name)) : vs.find((v) => /yating/i.test(v.name));
-        const any = vs.find((v) => (v.lang || '').toLowerCase().indexOf(__en ? 'en' : 'zh') === 0);
-        sy.cancel();
-        parts.slice(0, 60).forEach((t, k, arr) => {
-          const u = new SpeechSynthesisUtterance(t); u.lang = __en ? 'en-GB' : 'zh-TW';
-          if (pref || any) u.voice = pref || any;
-          if (k === arr.length - 1) u.onend = () => this.setState({ shRd: false });
-          sy.speak(u);
-        });
-        sy.resume();
-        this.setState({ shRd: true, shRdErr: false });
-      } catch (e) { this.setState({ shRdErr: true }); }
+      if (typeof window !== 'undefined' && window.DGSpeak) window.DGSpeak(__en, !!__rd, (on, err) => this.setState({ shRd: on, shRdErr: !!err }));
+      else this.setState({ shRdErr: true });
     };
     const __sh = { shExp: __open ? 'true' : 'false', shToggle: () => this.setState({ shNav: !__open }), shItems: shItems,
       shNavStyle: __open ? 'flex:0 0 220px;background:#ECEEEC;border-right:1px solid #D6DDD9;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;position:sticky;top:60px;align-self:flex-start;height:calc(100vh - 60px);overflow-y:auto;z-index:20;' : 'display:none;',
@@ -4228,25 +4149,8 @@ PAGES["updates"].Comp = class extends DCLogic {
     const shItems = __NV.map((x) => x.length === 2 ? { head: true, link: false, label: __en ? x[1] : x[0] } : { head: false, link: true, href: x[0] === __ME ? '#' : x[3], cur: x[0] === __ME ? 'page' : 'false', label: x[0] + '　' + (__en ? x[2] : x[1]),
       style: 'text-decoration:none;border-radius:8px;font-size:14px;padding:9px 12px;' + (x[0] === __ME ? 'color:#1E5A43;background:#DCEBE2;font-weight:700;' : 'color:#2F3D37;') });
     const __speak = () => {
-      try {
-        const sy = typeof window !== 'undefined' ? window.speechSynthesis : null;
-        if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { this.setState({ shRdErr: true }); return; }
-        if (__rd) { sy.cancel(); this.setState({ shRd: false }); return; }
-        const m = document.querySelector('main'); const txt = (m ? m.innerText : document.body.innerText).replace(/\s+/g, ' ').trim();
-        const parts = txt.match(/[^。！？.!?]{1,180}[。！？.!?]?/g) || [];
-        const vs = sy.getVoices() || [];
-        const pref = __en ? vs.find((v) => /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name)) : vs.find((v) => /yating/i.test(v.name));
-        const any = vs.find((v) => (v.lang || '').toLowerCase().indexOf(__en ? 'en' : 'zh') === 0);
-        sy.cancel();
-        parts.slice(0, 60).forEach((t, k, arr) => {
-          const u = new SpeechSynthesisUtterance(t); u.lang = __en ? 'en-GB' : 'zh-TW';
-          if (pref || any) u.voice = pref || any;
-          if (k === arr.length - 1) u.onend = () => this.setState({ shRd: false });
-          sy.speak(u);
-        });
-        sy.resume();
-        this.setState({ shRd: true, shRdErr: false });
-      } catch (e) { this.setState({ shRdErr: true }); }
+      if (typeof window !== 'undefined' && window.DGSpeak) window.DGSpeak(__en, !!__rd, (on, err) => this.setState({ shRd: on, shRdErr: !!err }));
+      else this.setState({ shRdErr: true });
     };
     const __sh = { shExp: __open ? 'true' : 'false', shToggle: () => this.setState({ shNav: !__open }), shItems: shItems,
       shNavStyle: __open ? 'flex:0 0 220px;background:#ECEEEC;border-right:1px solid #D6DDD9;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;position:sticky;top:60px;align-self:flex-start;height:calc(100vh - 60px);overflow-y:auto;z-index:20;' : 'display:none;',
@@ -4395,25 +4299,8 @@ PAGES["how-it-works"].Comp = class extends DCLogic {
     const shItems = __NV.map((x) => x.length === 2 ? { head: true, link: false, label: __en ? x[1] : x[0] } : { head: false, link: true, href: x[0] === __ME ? '#' : x[3], cur: x[0] === __ME ? 'page' : 'false', label: x[0] + '　' + (__en ? x[2] : x[1]),
       style: 'text-decoration:none;border-radius:8px;font-size:14px;padding:9px 12px;' + (x[0] === __ME ? 'color:#1E5A43;background:#DCEBE2;font-weight:700;' : 'color:#2F3D37;') });
     const __speak = () => {
-      try {
-        const sy = typeof window !== 'undefined' ? window.speechSynthesis : null;
-        if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { this.setState({ shRdErr: true }); return; }
-        if (__rd) { sy.cancel(); this.setState({ shRd: false }); return; }
-        const m = document.querySelector('main'); const txt = (m ? m.innerText : document.body.innerText).replace(/\s+/g, ' ').trim();
-        const parts = txt.match(/[^。！？.!?]{1,180}[。！？.!?]?/g) || [];
-        const vs = sy.getVoices() || [];
-        const pref = __en ? vs.find((v) => /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name)) : vs.find((v) => /yating/i.test(v.name));
-        const any = vs.find((v) => (v.lang || '').toLowerCase().indexOf(__en ? 'en' : 'zh') === 0);
-        sy.cancel();
-        parts.slice(0, 60).forEach((t, k, arr) => {
-          const u = new SpeechSynthesisUtterance(t); u.lang = __en ? 'en-GB' : 'zh-TW';
-          if (pref || any) u.voice = pref || any;
-          if (k === arr.length - 1) u.onend = () => this.setState({ shRd: false });
-          sy.speak(u);
-        });
-        sy.resume();
-        this.setState({ shRd: true, shRdErr: false });
-      } catch (e) { this.setState({ shRdErr: true }); }
+      if (typeof window !== 'undefined' && window.DGSpeak) window.DGSpeak(__en, !!__rd, (on, err) => this.setState({ shRd: on, shRdErr: !!err }));
+      else this.setState({ shRdErr: true });
     };
     const __sh = { shExp: __open ? 'true' : 'false', shToggle: () => this.setState({ shNav: !__open }), shItems: shItems,
       shNavStyle: __open ? 'flex:0 0 220px;background:#ECEEEC;border-right:1px solid #D6DDD9;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;position:sticky;top:60px;align-self:flex-start;height:calc(100vh - 60px);overflow-y:auto;z-index:20;' : 'display:none;',
@@ -4502,25 +4389,8 @@ PAGES["team"].Comp = class extends DCLogic {
     const shItems = __NV.map((x) => x.length === 2 ? { head: true, link: false, label: __en ? x[1] : x[0] } : { head: false, link: true, href: x[0] === __ME ? '#' : x[3], cur: x[0] === __ME ? 'page' : 'false', label: x[0] + '　' + (__en ? x[2] : x[1]),
       style: 'text-decoration:none;border-radius:8px;font-size:14px;padding:9px 12px;' + (x[0] === __ME ? 'color:#1E5A43;background:#DCEBE2;font-weight:700;' : 'color:#2F3D37;') });
     const __speak = () => {
-      try {
-        const sy = typeof window !== 'undefined' ? window.speechSynthesis : null;
-        if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { this.setState({ shRdErr: true }); return; }
-        if (__rd) { sy.cancel(); this.setState({ shRd: false }); return; }
-        const m = document.querySelector('main'); const txt = (m ? m.innerText : document.body.innerText).replace(/\s+/g, ' ').trim();
-        const parts = txt.match(/[^。！？.!?]{1,180}[。！？.!?]?/g) || [];
-        const vs = sy.getVoices() || [];
-        const pref = __en ? vs.find((v) => /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name)) : vs.find((v) => /yating/i.test(v.name));
-        const any = vs.find((v) => (v.lang || '').toLowerCase().indexOf(__en ? 'en' : 'zh') === 0);
-        sy.cancel();
-        parts.slice(0, 60).forEach((t, k, arr) => {
-          const u = new SpeechSynthesisUtterance(t); u.lang = __en ? 'en-GB' : 'zh-TW';
-          if (pref || any) u.voice = pref || any;
-          if (k === arr.length - 1) u.onend = () => this.setState({ shRd: false });
-          sy.speak(u);
-        });
-        sy.resume();
-        this.setState({ shRd: true, shRdErr: false });
-      } catch (e) { this.setState({ shRdErr: true }); }
+      if (typeof window !== 'undefined' && window.DGSpeak) window.DGSpeak(__en, !!__rd, (on, err) => this.setState({ shRd: on, shRdErr: !!err }));
+      else this.setState({ shRdErr: true });
     };
     const __sh = { shExp: __open ? 'true' : 'false', shToggle: () => this.setState({ shNav: !__open }), shItems: shItems,
       shNavStyle: __open ? 'flex:0 0 220px;background:#ECEEEC;border-right:1px solid #D6DDD9;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;position:sticky;top:60px;align-self:flex-start;height:calc(100vh - 60px);overflow-y:auto;z-index:20;' : 'display:none;',
@@ -4592,25 +4462,8 @@ PAGES["glossary"].Comp = class extends DCLogic {
     const shItems = __NV.map((x) => x.length === 2 ? { head: true, link: false, label: __en ? x[1] : x[0] } : { head: false, link: true, href: x[0] === __ME ? '#' : x[3], cur: x[0] === __ME ? 'page' : 'false', label: x[0] + '　' + (__en ? x[2] : x[1]),
       style: 'text-decoration:none;border-radius:8px;font-size:14px;padding:9px 12px;' + (x[0] === __ME ? 'color:#1E5A43;background:#DCEBE2;font-weight:700;' : 'color:#2F3D37;') });
     const __speak = () => {
-      try {
-        const sy = typeof window !== 'undefined' ? window.speechSynthesis : null;
-        if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { this.setState({ shRdErr: true }); return; }
-        if (__rd) { sy.cancel(); this.setState({ shRd: false }); return; }
-        const m = document.querySelector('main'); const txt = (m ? m.innerText : document.body.innerText).replace(/\s+/g, ' ').trim();
-        const parts = txt.match(/[^。！？.!?]{1,180}[。！？.!?]?/g) || [];
-        const vs = sy.getVoices() || [];
-        const pref = __en ? vs.find((v) => /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name)) : vs.find((v) => /yating/i.test(v.name));
-        const any = vs.find((v) => (v.lang || '').toLowerCase().indexOf(__en ? 'en' : 'zh') === 0);
-        sy.cancel();
-        parts.slice(0, 60).forEach((t, k, arr) => {
-          const u = new SpeechSynthesisUtterance(t); u.lang = __en ? 'en-GB' : 'zh-TW';
-          if (pref || any) u.voice = pref || any;
-          if (k === arr.length - 1) u.onend = () => this.setState({ shRd: false });
-          sy.speak(u);
-        });
-        sy.resume();
-        this.setState({ shRd: true, shRdErr: false });
-      } catch (e) { this.setState({ shRdErr: true }); }
+      if (typeof window !== 'undefined' && window.DGSpeak) window.DGSpeak(__en, !!__rd, (on, err) => this.setState({ shRd: on, shRdErr: !!err }));
+      else this.setState({ shRdErr: true });
     };
     const __sh = { shExp: __open ? 'true' : 'false', shToggle: () => this.setState({ shNav: !__open }), shItems: shItems,
       shNavStyle: __open ? 'flex:0 0 220px;background:#ECEEEC;border-right:1px solid #D6DDD9;padding:18px 14px;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;position:sticky;top:60px;align-self:flex-start;height:calc(100vh - 60px);overflow-y:auto;z-index:20;' : 'display:none;',
@@ -4652,6 +4505,7 @@ PAGES["glossary"].Comp = class extends DCLogic {
       [1, '財年（FY）', '公司自訂的會計年度。星巴克的財年大約在每年 9 月底結束，所以「2026 財年」大致是 2025 年 10 月到 2026 年 9 月。', '', '', ['pf']],
       [2, '自營門市', '由星巴克自己經營的門市，營收與成本都算在星巴克。', '', '2026 財年北美自營門市 10,902 家。', ['bm', 'pf']],
       [2, '授權門市', '由其他公司（例如超市、機場業者）經營、使用星巴克品牌的門市，星巴克主要收取授權收入與供貨收入。', '', '2026 財年北美授權門市 7,274 家。', ['bm', 'pf']],
+      [2, 'Starbucks Rewards 會員', '星巴克的會員集點計畫。會員用 App 點餐或付款時累積「星星」，可以兌換飲料或餐點，App 也會依消費紀錄推送個人化優惠。星巴克用它留住常客，是商業模式畫布「顧客關係（CR）」的核心。', '', '2026 財年第二季起，美國與加拿大的 Rewards 改為三個等級：Green、Gold、Reserve，消費越多等級越高。', ['bm']],
       [2, '第三空間', '家與工作場所之外，讓人可以停留、社交的空間，是星巴克長期的品牌定位。', '', '', ['bm', 'co']],
       [2, 'Back to Starbucks', '執行長 Brian Niccol 2024 年上任後推動的改革計畫，重點是回到咖啡館體驗與門市服務。', '', '', ['bm', 'in']],
       [3, '來源等級（A／B／C）', 'A 星巴克與政府官方資料、B 主流媒體、研究報告與對手官網、C 社群媒體與其他網站（僅供參考）。引用編號的字母就是等級。', '', '', ['pe', 'in']],
@@ -4778,6 +4632,9 @@ PAGES["glossary"].Comp = class extends DCLogic {
     { id: 'license', q: ['自營門市和授權門市差在哪？', 'What is the difference between company-operated and licensed stores?'],
       k: [['自營', '授權', '加盟', 'licensed', 'company-operated', 'franchise']],
       a: function () { var c = Math.round(LT().coShare); return ['<b>自營</b>是星巴克自己開店、自己賺營收也自己付成本；<b>授權</b>是由其他公司（例如機場、超市）經營，星巴克收授權收入。北美營收約 ' + c + '% 來自自營門市，所以本站以自營為主。', '<b>Company-operated</b> stores are run by Starbucks, which keeps the revenue and pays the costs; <b>licensed</b> stores are run by other companies (e.g., airports, supermarkets), and Starbucks earns licensing revenue. About ' + c + '% of North America revenue comes from company-operated stores, so the site focuses on them.']; }, go: ['business-model'], src: 'latest' },
+    { id: 'rewards', q: ['Rewards 會員是什麼？', 'What is Starbucks Rewards?'],
+      k: [['rewards', 'reward', '會員', '集點', '星星', 'loyalty', 'member', 'stars']],
+      a: ['<b>Starbucks Rewards</b> 是星巴克的會員集點計畫：會員用 App 點餐或付款時累積「星星」，可以兌換飲料或餐點，App 也會依消費紀錄推送個人化優惠。2026 財年第二季起，美國與加拿大改為三個等級（Green、Gold、Reserve）。它是商業模式畫布「顧客關係（CR）」的核心。', '<b>Starbucks Rewards</b> is Starbucks\' loyalty program: members earn "Stars" when they order or pay in the app and redeem them for drinks or food, and the app sends personalized offers. From FY2026 Q2, the U.S. and Canada program has three tiers (Green, Gold, Reserve). It is the core of Customer Relationships (CR) on the Business Model Canvas.'], go: ['business-model', 'glossary'] },
     { id: 'light', q: ['BMC 上的紅黃綠燈是什麼意思？', 'What do the red, yellow and green lights mean?'],
       k: [['燈', '紅燈', '黃燈', '綠燈', 'light', 'red', 'yellow', 'green']],
       a: ['燈號表示「這一格最近因為新消息而更新」：● 紅＝重大、● 黃＝特定、● 綠＝一般；沒有燈＝近期沒有變化。<b>燈號不代表好壞</b>。紅燈至少要有 1 個 A 級來源或 2 個獨立來源，否則自動降為黃燈。', 'A light means "this block was recently updated because of new news": ● red = major, ● yellow = specific, ● green = routine; no light = no recent change. <b>Lights do not mean good or bad.</b> A red light needs at least one tier A source or two independent sources, otherwise it becomes yellow.'], go: ['business-model', 'how-it-works'] },
@@ -4881,6 +4738,57 @@ PAGES["glossary"].Comp = class extends DCLogic {
   }
   window.DGGuide = { find: function (q) { var it = find(q); return it ? it.id : null; } };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
+})();
+
+/* Read-aloud: speaks the page one short sentence at a time (avoids mobile/Chrome cut-offs) */
+window.DGSpeak = (function () {
+  var sy = window.speechSynthesis, q = [], i = 0, on = false, cb = null, en = false, token = 0;
+  function voices() { try { return sy.getVoices() || []; } catch (e) { return []; } }
+  function pick() {
+    var vs = voices();
+    var pref = en ? vs.filter(function (v) { return /en-GB/i.test(v.lang) && /male|daniel|george|arthur|ryan/i.test(v.name); })[0]
+      : vs.filter(function (v) { return /yating|mei-?jia/i.test(v.name); })[0];
+    var same = vs.filter(function (v) { return en ? /^en/i.test(v.lang) : /^zh[-_](tw|hant)/i.test(v.lang); })[0];
+    var any = vs.filter(function (v) { return (v.lang || '').toLowerCase().indexOf(en ? 'en' : 'zh') === 0; })[0];
+    return pref || same || any || null;
+  }
+  function clean(t) {
+    return t.replace(/\[(?:[ABC]\d+|10-K)\]/g, ' ').replace(/[→↑↓▲▼●★☆☐✓✕⌂①②③④⑤⑥]/g, ' ').replace(/[／|｜]/g, '，').replace(/\s+/g, ' ').trim();
+  }
+  function chunks(t) {
+    var out = [];
+    t.replace(/([。！？；!?;]|\.(?=\s|$))/g, '$1\n').split('\n').forEach(function (p) {
+      p = p.trim();
+      while (p.length > 110) { var k = Math.max(p.lastIndexOf('，', 110), p.lastIndexOf(', ', 110), p.lastIndexOf('、', 110)); if (k < 20) k = 110; out.push(p.slice(0, k + 1)); p = p.slice(k + 1).trim(); }
+      if (p) out.push(p);
+    });
+    return out.filter(function (s) { return /[\w\u4e00-\u9fff]/.test(s); });
+  }
+  function stop(silent) { token++; on = false; q = []; try { sy.cancel(); } catch (e) {} if (!silent && cb) cb(false); }
+  function next(tk) {
+    if (tk !== token) return;
+    if (i >= q.length) { on = false; if (cb) cb(false); return; }
+    var u = new SpeechSynthesisUtterance(q[i++]);
+    u.lang = en ? 'en-GB' : 'zh-TW'; var v = pick(); if (v) u.voice = v;
+    u.onend = function () { next(tk); };
+    u.onerror = function (e) { if (e && (e.error === 'interrupted' || e.error === 'canceled')) return; next(tk); };
+    sy.speak(u);
+  }
+  if (sy && sy.addEventListener) sy.addEventListener('voiceschanged', function () {});
+  window.addEventListener('hashchange', function () { if (on) stop(true); });
+  window.addEventListener('pagehide', function () { if (on) stop(true); });
+  return function (isEn, isOn, callback) {
+    cb = callback; en = isEn;
+    if (!sy || typeof SpeechSynthesisUtterance === 'undefined') { callback(false, true); return; }
+    if (isOn || on) { stop(); return; }
+    var m = document.querySelector('main');
+    q = chunks(clean(m ? m.innerText : document.body.innerText)).slice(0, 200); i = 0;
+    if (!q.length) { callback(false, false); return; }
+    if (sy.speaking || sy.pending) sy.cancel();
+    on = true; token++; var tk = token;
+    next(tk);           /* speak first sentence inside the tap (required on iPhone) */
+    callback(true, false);
+  };
 })();
 
 </script>
